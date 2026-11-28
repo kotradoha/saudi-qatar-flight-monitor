@@ -1,19 +1,7 @@
 {
- "updated_at": "2026-11-28T17:50:00+03:00",
+ "updated_at": "2026-11-28T18:50:00+03:00",
  "window_start": "2026-11-28",
  "pills": [
-  {
-   "text": {
-    "ko": "<b>11/26(목) 지잔 정유시설 피격 — 1명 사망</b>: 공중 발사체가 지잔 정유시설을 타격해 화재(진화)와 일부 운영 일시 중단, 근로자 1명 사망·여러 명 부상 (사우디 에너지부 발표, 후티 공격은 연합군 발표, 공항·항공편 영향 언급 없음)",
-    "en": "<b>26 Nov (Thu) Jazan refinery hit — 1 killed</b>: an aerial projectile struck the Jazan refinery, causing a fire (brought under control) and a temporary halt to some operations; 1 worker killed and several injured (Saudi Ministry of Energy statement; Houthi attack per coalition statement; no mention of airport or flight impact)",
-    "ar": "<b>26 نوفمبر (الخميس) استهداف مصفاة جازان — وفاة شخص واحد</b>: أصاب مقذوف جوي مصفاة جازان وتسبب في حريق (جرت السيطرة عليه) وتوقف مؤقت لبعض العمليات، ووفاة عامل واحد وإصابة عدد من العمال (بيان وزارة الطاقة السعودية، والهجوم الحوثي وفق بيان التحالف، دون ذكر أي تأثير على المطار أو الرحلات)"
-   },
-   "refs": [
-    105,
-    106,
-    107
-   ]
-  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -449,14 +437,15 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 요격·경보가 이어지고 있음(최근 11/28 연합군이 남부 지역을 향한 탄도미사일 1발 요격을 발표, 피해 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Interceptions and alerts concerning the Southern Region continue (most recently, on 28 Nov the coalition announced it had intercepted a ballistic missile targeting the Southern Region; no damage mentioned).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل عمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها إعلان التحالف في 28 نوفمبر اعتراض صاروخ باليستي استهدف المنطقة الجنوبية، دون ذكر أضرار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 요격·경보가 이어지고 있음(최근 11/28 연합군이 남부 지역(알슈카이크 포함)을 향한 탄도미사일 4발 요격을 발표, 알슈카이크 쪽은 요격 파편이 떨어졌으나 민간인 사상자 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Interceptions and alerts concerning the Southern Region continue (most recently, on 28 Nov the coalition announced it had intercepted four ballistic missiles targeting the Southern Region, including Al-Shuqaiq; debris fell near Al-Shuqaiq, but there were no civilian casualties).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل عمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها إعلان التحالف في 28 نوفمبر اعتراض أربعة صواريخ باليستية استهدفت المنطقة الجنوبية، ومنها الشقيق؛ وسقطت شظايا في جهة الشقيق دون وقوع إصابات بين المدنيين)."
    },
    "refs": [
     61,
     84,
-    110
+    110,
+    111
    ]
   }
  ],
@@ -1906,16 +1895,16 @@
   {
    "n": 61,
    "name": {
-    "ko": "카타르항공 Travel Alerts (11/28 17:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 17:40, 28 Nov)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:40 يوم 28 نوفمبر)"
+    "ko": "카타르항공 Travel Alerts (11/28 18:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 18:40, 28 Nov)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:40 يوم 28 نوفمبر)"
    },
    "date": "2026-11-28",
    "kind": "항공사 공지",
    "what": {
-    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 11/27~11/28 en 페이지에서 거듭 재확인, 최근 11/28 17:40경): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(리야드·담맘·아브하 일시 중단)이 번갈아 표시됨(더 새 버전이 있어 옛 버전으로 판단). 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음. 11/27 17:40경·18:40경·19:40경, 11/28 15:40경 en 페이지 재확인 때는 옛 10/12 16:54 버전(아브하·담맘·리야드 일시 중단)이 표시됨(더 새 버전이 있어 옛 버전으로 판단).",
-    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, repeatedly reconfirmed on the en page on 27–28 Nov, most recently around 17:40 on 28 Nov): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Riyadh, Dammam and Abha temporarily suspended), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version. When the en page was rechecked around 17:40, 18:40 and 19:40 on 27 Nov and around 15:40 on 28 Nov, the older 12 Oct 16:54 version (Abha, Dammam and Riyadh temporarily suspended) was displayed (judged to be the older version because a newer one exists).",
-    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها مرارًا على صفحة en يومي 27 و28 نوفمبر، وآخرها نحو الساعة 17:40 يوم 28 نوفمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت للرياض والدمام وأبها)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ. وعند إعادة التحقق من صفحة en نحو الساعة 17:40 والساعة 18:40 والساعة 19:40 يوم 27 نوفمبر ونحو الساعة 15:40 يوم 28 نوفمبر، ظهرت النسخة الأقدم بتاريخ 12 أكتوبر 16:54 (تعليق مؤقت لرحلات أبها والدمام والرياض) (اعتُبرت نسخة قديمة لوجود نسخة أحدث)."
+    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 11/27~11/28 en 페이지에서 거듭 재확인, 최근 11/28 18:40경): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(리야드·담맘·아브하 일시 중단)이 번갈아 표시됨(더 새 버전이 있어 옛 버전으로 판단). 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음. 11/27 17:40경·18:40경·19:40경, 11/28 15:40경 en 페이지 재확인 때는 옛 10/12 16:54 버전(아브하·담맘·리야드 일시 중단)이 표시됨(더 새 버전이 있어 옛 버전으로 판단). 11/28 18:40경 재확인 때는 다시 최신 11/15 16:54 버전(아브하·타이프만 일시 중단)이 표시됨.",
+    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, repeatedly reconfirmed on the en page on 27–28 Nov, most recently around 18:40 on 28 Nov): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Riyadh, Dammam and Abha temporarily suspended), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version. When the en page was rechecked around 17:40, 18:40 and 19:40 on 27 Nov and around 15:40 on 28 Nov, the older 12 Oct 16:54 version (Abha, Dammam and Riyadh temporarily suspended) was displayed (judged to be the older version because a newer one exists). When rechecked around 18:40 on 28 Nov, the latest 15 Nov 16:54 version (only Abha and Taif temporarily suspended) was displayed again.",
+    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها مرارًا على صفحة en يومي 27 و28 نوفمبر، وآخرها نحو الساعة 18:40 يوم 28 نوفمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت للرياض والدمام وأبها)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ. وعند إعادة التحقق من صفحة en نحو الساعة 17:40 والساعة 18:40 والساعة 19:40 يوم 27 نوفمبر ونحو الساعة 15:40 يوم 28 نوفمبر، ظهرت النسخة الأقدم بتاريخ 12 أكتوبر 16:54 (تعليق مؤقت لرحلات أبها والدمام والرياض) (اعتُبرت نسخة قديمة لوجود نسخة أحدث). وعند إعادة التحقق نحو الساعة 18:40 يوم 28 نوفمبر، ظهرت مجددًا أحدث نسخة بتاريخ 15 نوفمبر 16:54 (تعليق مؤقت لرحلات أبها والطائف فقط)."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2693,14 +2682,30 @@
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/air-defenses-intercept-houthi-ballistic-missile-targeting-saudi-arabias-southern-region-3014357",
    "name": {
-    "ko": "아랍뉴스 (Arab News, 11/28 12:43 게재)",
-    "en": "Arab News (published 28 Nov 12:43)",
-    "ar": "عرب نيوز (نُشر في 28 نوفمبر الساعة 12:43)"
+    "ko": "아랍뉴스 (Arab News, 11/28 12:43 게재·17:56 갱신)",
+    "en": "Arab News (published 28 Nov 12:43, updated 17:56)",
+    "ar": "عرب نيوز (نُشر في 28 نوفمبر الساعة 12:43 وحُدّث الساعة 17:56)"
    },
    "what": {
-    "ko": "11/28(토) 12:43 게재·13:01 갱신(사이트 표시 시각): 연합군 대변인 투르키 알말리키 소장이 SNS에서 방공망이 토요일 사우디 남부 지역을 겨냥한 후티 탄도미사일 1발을 요격·파괴했다고 발표. 사우디 민방위청은 앞서 카미스무샤이트·지잔주에 위험 경보를 냈다가 곧 해제. 이번 요격에 따른 피해·사상자·공항 언급 없음",
-    "en": "Published 28 Nov (Sat) 12:43, updated 13:01 (site time): coalition spokesman Maj. Gen. Turki Al-Maliki said on social media that air defences on Saturday intercepted and destroyed a Houthi ballistic missile targeting Saudi Arabia’s Southern Region. Saudi Civil Defense had earlier issued danger alerts for Khamis Mushait and Jazan Province, lifting them shortly afterwards. No damage, casualties or airport mentioned for this interception",
-    "ar": "نُشر يوم السبت 28 نوفمبر الساعة 12:43 وحُدّث الساعة 13:01 (بتوقيت الموقع): أعلن المتحدث باسم التحالف اللواء تركي المالكي عبر وسائل التواصل الاجتماعي أن الدفاعات الجوية اعترضت ودمّرت يوم السبت صاروخًا باليستيًا حوثيًا استهدف المنطقة الجنوبية في السعودية. وكان الدفاع المدني السعودي قد أصدر في وقت سابق إنذارات بالخطر في محافظة خميس مشيط ومنطقة جازان ثم رفعها بعد قليل. ولم تُذكر أضرار أو إصابات أو مطار في ما يخص هذا الاعتراض"
+    "ko": "11/28(토) 12:43 게재·17:56 갱신(사이트 표시 시각): 연합군이 토요일 사우디를 향해 발사된 후티 탄도미사일 4발을 요격했다고 발표(남부 지역을 향한 미사일과 남서부 알슈카이크를 향한 1발 포함). 알슈카이크 쪽 요격으로 파편이 떨어졌으나 민간인 사상자·부상자 없음. 리야드주를 향한 순항미사일 요격도 함께 언급. 아브하·카미스무샤이트·지잔 경보는 곧 해제. 공항·항공편 언급 없음",
+    "en": "Published 28 Nov (Sat) 12:43, updated 17:56 (site time): the coalition announced it had intercepted four Houthi ballistic missiles fired at Saudi Arabia on Saturday (including missiles toward the Southern Region and one toward Al-Shuqaiq in the southwest). Debris fell from the Al-Shuqaiq interception, but there were no civilian casualties or injuries. An intercepted cruise missile toward Riyadh Province is also mentioned. Alerts in Abha, Khamis Mushait and Jazan were lifted shortly afterwards. No airport or flights mentioned",
+    "ar": "نُشر يوم السبت 28 نوفمبر الساعة 12:43 وحُدّث الساعة 17:56 (بتوقيت الموقع): أعلن التحالف اعتراض أربعة صواريخ باليستية حوثية أُطلقت نحو السعودية يوم السبت (منها صواريخ نحو المنطقة الجنوبية وصاروخ نحو الشقيق في الجنوب الغربي). وسقطت شظايا جراء الاعتراض في جهة الشقيق دون وقوع وفيات أو إصابات بين المدنيين. كما يُذكر اعتراض صاروخ جوال نحو منطقة الرياض. ورُفعت الإنذارات في أبها وخميس مشيط وجازان بعد قليل. ولا ذكر للمطار أو الرحلات"
+   }
+  },
+  {
+   "n": 111,
+   "date": "2026-11-28",
+   "kind": "언론 보도",
+   "url": "https://www.anews.com.tr/world/2026/11/28/saudi-led-coalition-says-it-intercepted-5-houthi-missiles-since-dawn",
+   "name": {
+    "ko": "아나돌루통신 (Anadolu Agency, aNews 게재, 11/28 18:16)",
+    "en": "Anadolu Agency (via aNews, 28 Nov 18:16)",
+    "ar": "وكالة الأناضول (عبر aNews، 28 نوفمبر الساعة 18:16)"
+   },
+   "what": {
+    "ko": "11/28(토) 게재: 연합군이 새벽부터 후티 미사일 5발을 요격·파괴했다고 발표 — 남서부 알슈카이크를 향한 탄도미사일 1발, 남부 지역을 향한 탄도미사일 3발, 리야드 지역을 향한 순항미사일 1발. 요격 후 파편이 떨어졌으나 민간인 부상 없음(연합군 발표). 민방위청은 경보 7건 발령(카미스무샤이트 2건, 아브하, 지잔, 알카르즈, 동부주 등). 공항·항공편 언급 없음",
+    "en": "Published 28 Nov (Sat): the coalition said it had intercepted and destroyed five Houthi missiles since dawn — one ballistic missile toward Al-Shuqaiq in the southwest, three ballistic missiles toward the Southern Region and one cruise missile toward the Riyadh region. Debris fell after the interception, but no civilians were injured (coalition statement). Civil Defense issued seven alerts (two for Khamis Mushait, plus Abha, Jazan, Al-Kharj, the Eastern Province and others). No airport or flights mentioned",
+    "ar": "نُشر يوم السبت 28 نوفمبر: أعلن التحالف أنه اعترض ودمّر منذ الفجر خمسة صواريخ حوثية — صاروخًا باليستيًا نحو الشقيق في الجنوب الغربي، وثلاثة صواريخ باليستية نحو المنطقة الجنوبية، وصاروخًا جوالًا نحو منطقة الرياض. وسقطت شظايا بعد الاعتراض دون إصابة أي مدني (بيان التحالف). وأصدر الدفاع المدني سبعة إنذارات (اثنان لخميس مشيط، إضافة إلى أبها وجازان والخرج والمنطقة الشرقية وغيرها). ولا ذكر للمطار أو الرحلات"
    }
   }
  ]

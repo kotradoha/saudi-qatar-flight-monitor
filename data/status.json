@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-01T14:40:00+03:00",
+ "updated_at": "2026-12-01T15:55:00+03:00",
  "window_start": "2026-12-01",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>11/30(월) 밤 아시르 국경 마을 예멘 정부군 기지 미사일 피격</b>: 사우디 남서부 아시르 지역 국경 마을 알투와일라의 예멘 정부군 기지가 후티 미사일 공격을 받아 사상자가 났으며, 사망자 수는 보도마다 엇갈림(AFP 60명 사망·150명 이상 부상, 신화통신 최소 10명 사망·100명 이상 부상) (두 보도 모두 예멘군 소식통 인용, 사우디·연합군 확인 없음, 공항·항공편 영향 언급 없음)",
+    "en": "<b>30 Nov (Mon) night: missile strike on a Yemeni government forces’ base in a border village in Asir</b>: a Houthi missile attack hit a base of Yemeni government forces in the border village of Al-Thuwaylah in Saudi Arabia’s southwestern Asir region, causing casualties; reported death tolls differ (AFP: 60 killed and more than 150 wounded; Xinhua: at least 10 killed and more than 100 wounded) (both reports cite Yemeni military sources; no Saudi or coalition confirmation; no airport or flight impact mentioned)",
+    "ar": "<b>30 نوفمبر (الاثنين) ليلًا: قصف صاروخي على قاعدة لقوات الحكومة اليمنية في قرية حدودية بمنطقة عسير</b>: أصاب هجوم صاروخي حوثي قاعدة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير جنوب غربي السعودية، ما أسفر عن سقوط قتلى وجرحى، وتتباين حصيلة القتلى بين التقارير (وكالة فرانس برس: 60 قتيلًا وأكثر من 150 جريحًا؛ وكالة شينخوا: 10 قتلى على الأقل وأكثر من 100 جريح) (نقل التقريران عن مصادر عسكرية يمنية، دون تأكيد سعودي أو من التحالف، ودون ذكر أي تأثير على المطارات أو الرحلات)"
+   },
+   "refs": [
+    109,
+    110,
+    111
+   ]
+  },
   {
    "text": {
     "ko": "<b>11/30(월) 카미스무샤이트 가스충전소 드론 공격</b>: 후티 드론 공격 시도로 남서부 카미스무샤이트의 민간 가스충전소에 제한적인 화재가 났으나 부상자는 없고 충전소 운영에도 영향이 없음 (연합군 발표, 공항·항공편 영향 언급 없음)",
@@ -446,9 +458,9 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(11/30 후티 드론 공격 시도로 카미스무샤이트의 민간 가스충전소에 제한적인 화재, 부상자 없음, 연합군 발표, 공항 영향 언급 없음). 11/30~12/1 밤사이 아시르 지역 국경 마을 알투와일라의 예멘 정부군 숙소가 후티 미사일 3발에 맞아 예멘 정부군 60명이 숨지고 150명 이상 다쳤다는 보도가 있음(예멘군 소식통을 인용한 AFP 보도, 사우디·연합군 확인 없음, 공항 영향 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (on 30 Nov an attempted Houthi drone attack caused a limited fire at a civilian gas station in Khamis Mushait, with no injuries, according to the coalition; no airport impact mentioned). During the night of 30 Nov–1 Dec, three Houthi missiles reportedly hit the quarters of Yemeni government forces in the border village of Al-Thuwaylah in the Asir region, killing 60 Yemeni government soldiers and wounding more than 150 (AFP report citing Yemeni military sources; no Saudi or coalition confirmation; no airport impact mentioned).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (في 30 نوفمبر تسببت محاولة هجوم حوثي بطائرة مسيّرة في حريق محدود بمحطة غاز مدنية في خميس مشيط دون إصابات، وفق التحالف، دون ذكر أي تأثير على المطار). وأفادت تقارير بأن ثلاثة صواريخ حوثية أصابت ليل 30 نوفمبر - 1 ديسمبر مقر إقامة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير، ما أسفر عن مقتل 60 جنديًا من قوات الحكومة اليمنية وإصابة أكثر من 150 (تقرير لوكالة فرانس برس نقلًا عن مصادر عسكرية يمنية، دون تأكيد سعودي أو من التحالف، ودون ذكر أي تأثير على المطار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(11/30 후티 드론 공격 시도로 카미스무샤이트의 민간 가스충전소에 제한적인 화재, 부상자 없음, 연합군 발표, 공항 영향 언급 없음). 11/30 밤 아시르 지역 국경 마을 알투와일라의 예멘 정부군 기지가 후티 미사일 공격을 받아 사상자가 났으며, 사망자 수는 보도마다 엇갈림(AFP 60명, 신화통신 최소 10명; 두 보도 모두 예멘군 소식통 인용, 사우디·연합군 확인 없음, 공항 영향 언급 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (on 30 Nov an attempted Houthi drone attack caused a limited fire at a civilian gas station in Khamis Mushait, with no injuries, according to the coalition; no airport impact mentioned). On the night of 30 Nov, a Houthi missile attack hit a base of Yemeni government forces in the border village of Al-Thuwaylah in the Asir region, causing casualties; reported death tolls differ (AFP: 60; Xinhua: at least 10; both reports cite Yemeni military sources; no Saudi or coalition confirmation; no airport impact mentioned).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (في 30 نوفمبر تسببت محاولة هجوم حوثي بطائرة مسيّرة في حريق محدود بمحطة غاز مدنية في خميس مشيط دون إصابات، وفق التحالف، دون ذكر أي تأثير على المطار). وفي ليل 30 نوفمبر أصاب هجوم صاروخي حوثي قاعدة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير، ما أسفر عن سقوط قتلى وجرحى، وتتباين حصيلة القتلى بين التقارير (وكالة فرانس برس: 60؛ وكالة شينخوا: 10 على الأقل؛ نقل التقريران عن مصادر عسكرية يمنية، دون تأكيد سعودي أو من التحالف، ودون ذكر أي تأثير على المطار)."
    },
    "refs": [
     61,
@@ -457,7 +469,8 @@
     105,
     106,
     109,
-    110
+    110,
+    111
    ]
   }
  ],
@@ -1907,16 +1920,16 @@
   {
    "n": 61,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/1 14:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 14:40, 1 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 14:40، 1 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/1 15:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 15:40 on 1 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 15:40 في 1 ديسمبر)"
    },
    "date": "2026-12-01",
    "kind": "항공사 공지",
    "what": {
-    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/1 14:40경 en 페이지에서 재확인): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 확인 때 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단)이 번갈아 표시됨. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en page around 14:40 on 1 Dec): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. In checks since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحة en نحو الساعة 14:40 يوم 1 ديسمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات عند التحقق بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/1 15:40경 en 페이지에서 재확인): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 확인 때 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단)이 번갈아 표시됨. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en page around 15:40 on 1 Dec): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. In checks since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحة en نحو الساعة 15:40 يوم 1 ديسمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات عند التحقق بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2703,6 +2716,22 @@
     "en": "Published 1 Dec (Tue), citing AFP: just after midnight on Monday night, three Houthi missiles hit the quarters of Yemeni government forces in the border village of Al-Thuwaylah on the Saudi side, in the Asir region, killing 60 and wounding more than 150 (three Yemeni military sources). No Saudi or coalition confirmation; no mention of airports, flights or civilians.",
     "ar": "نُشر في 1 ديسمبر (الثلاثاء) نقلًا عن فرانس برس: بُعيد منتصف ليل الاثنين أصابت ثلاثة صواريخ حوثية مقر إقامة لقوات الحكومة اليمنية في قرية الثويلة الحدودية من الجانب السعودي في منطقة عسير، ما أسفر عن مقتل 60 وإصابة أكثر من 150 (وفق ثلاثة مصادر عسكرية يمنية). دون تأكيد سعودي أو من التحالف، ودون ذكر المطارات أو الرحلات أو المدنيين."
    }
+  },
+  {
+   "n": 111,
+   "name": {
+    "ko": "신화통신 (Xinhua, 12/1 게재)",
+    "en": "Xinhua (published 1 Dec)",
+    "ar": "وكالة شينخوا (نُشر في 1 ديسمبر)"
+   },
+   "date": "2026-12-01",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/1(화) 사나발: 익명의 예멘군 관계자에 따르면 월요일(11/30) 밤 후티 미사일 공격(약 3발)이 사우디 남서부 아시르 지역 국경 마을 알투와일라의 예멘 정부군 기지를 맞혀 최소 10명이 숨지고 100명 이상 다침(AFP 보도 수치 60명 사망과 엇갈림). 후티는 공식 발표하지 않았으나 후티 측 군 소식통이 공격을 확인. 사우디·연합군 확인, 공항·항공편 언급 없음.",
+    "en": "Dateline Sanaa, 1 Dec (Tue): according to an anonymous Yemeni military official, a Houthi missile attack (about three missiles) on Monday night (30 Nov) hit a base of Yemeni government forces in the border village of Al-Thuwaylah in Saudi Arabia's southwestern Asir region, killing at least 10 and wounding more than 100 (differs from the 60 deaths reported by AFP). The Houthis made no official claim, but a Houthi military source confirmed the attack. No Saudi or coalition confirmation; no mention of airports or flights.",
+    "ar": "صنعاء، 1 ديسمبر (الثلاثاء): بحسب مسؤول عسكري يمني لم يُكشف عن اسمه، أصاب هجوم صاروخي حوثي (نحو ثلاثة صواريخ) ليل الاثنين (30 نوفمبر) قاعدة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير جنوب غربي السعودية، ما أسفر عن مقتل 10 أشخاص على الأقل وإصابة أكثر من 100 (يختلف عن حصيلة 60 قتيلًا التي أوردتها وكالة فرانس برس). ولم يعلن الحوثيون رسميًا مسؤوليتهم، لكن مصدرًا عسكريًا حوثيًا أكّد الهجوم. لا تأكيد سعوديًا أو من التحالف، ولا ذكر للمطارات أو الرحلات."
+   },
+   "url": "https://english.news.cn/20261201/fe3852092bd84dc18b8b6b4b4506e31d/c.html"
   }
  ]
 }

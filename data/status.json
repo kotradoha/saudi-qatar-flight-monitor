@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-03T02:38:00+03:00",
+ "updated_at": "2026-12-03T03:41:00+03:00",
  "window_start": "2026-12-03",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>12/3(목) 리야드 요격 미사일 파편이 사무용 타워에 떨어짐</b>: 후티가 리야드를 향해 쏜 순항미사일 1발을 요격했고 파편이 사무용 타워 1동에 떨어짐, 피해·사상자 규모 미발표 (연합군 발표, 공항·항공편 영향 언급 없음)",
+    "en": "<b>3 Dec (Thu) Riyadh: debris from intercepted missile falls on office tower</b>: one Houthi cruise missile fired toward Riyadh was intercepted and its debris fell on an office tower; extent of damage and casualties not announced (coalition statement; no mention of airport or flight impact)",
+    "ar": "<b>3 ديسمبر (الخميس) الرياض: سقوط شظايا صاروخ تم اعتراضه على برج مكاتب</b>: اعتُرض صاروخ كروز واحد أطلقه الحوثيون باتجاه الرياض وسقطت شظاياه على برج مكاتب، ولم يُعلَن حجم الأضرار أو الإصابات (بيان التحالف، دون ذكر أي تأثير على المطار أو الرحلات)"
+   },
+   "refs": [
+    122,
+    123,
+    124
+   ]
+  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -35,9 +47,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='red'>리야드→도하 직항은 아직 불안정합니다.</span> 카타르항공은 11/11 공지에서 11/13부터 리야드 노선 매일 운항 재개를 밝혔고(11/15 갱신 공지는 사우디에서 아브하·타이프만 중단으로 명시), QR1173편은 11/13~11/30 매일 운항한 기록이 있으나 12/3 편(1곳 기준)과 다른 편(QR1165·QR1167)은 결항으로 표시됩니다(항공편 추적 사이트 기준, 일부는 1곳 기준, 항공사 공식 발표 아님). 사우디아 SV540편은 불규칙하게 운항하며(항공편 추적 사이트 기준, 일부 1곳 기준, 항공사 공식 발표 아님) 운항 재개 발표는 확인되지 않았습니다. 리야드를 향한 미사일·드론 요격이 11/6부터 이어지고 있고(최근 12/2 리야드 지역을 향한 드론 1기 요격, 연합군 발표, 피해 언급 없음), 11/24에는 리야드 금융지구의 타워 1동이 후티 공격을 받아 11명이 부상했습니다(사우디 민방위청 발표, 사망자 발표 없음, 공항 영향 언급 없음). 후티는 리야드 공항 공격을 거듭 주장하며(후티 측 주장, 확인되지 않음) 11/20에는 항공사들에 메카·메디나 상공을 제외한 사우디 영공을 피하라고 경고했습니다(후티 측 경고). 예약했더라도 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>Direct flights from Riyadh to Doha remain unstable.</span> Qatar Airways’ notice of 11 Nov said daily flights on the Riyadh route would resume from 13 Nov (the notice updated on 15 Nov lists only Abha and Taif as suspended in Saudi Arabia), and flight QR1173 has records of operating every day from 13 to 30 Nov, but its 3 Dec flight is shown as cancelled (based on one site), and other flights (QR1165, QR1167) are shown as cancelled (according to flight-tracking sites, partly based on one site; not an official airline announcement). Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official airline announcement), and no announcement of resumed flights has been confirmed. Interceptions of missiles and drones heading for Riyadh have continued since 6 Nov (most recently one drone heading for the Riyadh region intercepted on 2 Dec, coalition statement, no damage mentioned), and on 24 Nov a tower in Riyadh’s financial district was attacked by the Houthis, injuring 11 people (Saudi Civil Defense statement; no deaths announced; no mention of airport impact). The Houthis repeatedly claim attacks on Riyadh airport (Houthi claims, not confirmed), and on 20 Nov warned airlines to avoid Saudi airspace except over Makkah and Madinah (Houthi warning). Even if you have a booking, always check with the airline that the flight will operate.",
-    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض إلى الدوحة غير مستقرة.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية على خط الرياض اعتبارًا من 13 نوفمبر (ولا يذكر الإشعار المحدَّث في 15 نوفمبر من المدن السعودية معلَّقةً سوى أبها والطائف)، وسُجّل تسيير الرحلة QR1173 يوميًا من 13 إلى 30 نوفمبر، غير أن رحلتها ليوم 3 ديسمبر تظهر ملغاة (وفق موقع واحد)، كما أن رحلات أخرى (QR1165 وQR1167) تظهر ملغاة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران). وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران)، ولم يتأكّد صدور إعلان باستئناف الرحلات. وتتواصل منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض طائرة مسيّرة واحدة متجهة إلى منطقة الرياض في 2 ديسمبر، بيان التحالف، دون ذكر أضرار)، وفي 24 نوفمبر تعرّض أحد أبراج الحي المالي في الرياض لهجوم حوثي أسفر عن إصابة 11 شخصًا (بيان الدفاع المدني السعودي، دون الإعلان عن وفيات، ودون ذكر أي تأثير على المطار). ويكرّر الحوثيون ادعاء مهاجمة مطار الرياض (ادعاءات حوثية لم تتأكّد)، وفي 20 نوفمبر دعوا شركات الطيران إلى تجنّب الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة (تحذير حوثي). وحتى إن كان لديك حجز، يُرجى التأكد لدى شركة الطيران من تسيير الرحلة."
+    "ko": "<span class='red'>리야드→도하 직항은 아직 불안정합니다.</span> 카타르항공은 11/11 공지에서 11/13부터 리야드 노선 매일 운항 재개를 밝혔고(11/15 갱신 공지는 사우디에서 아브하·타이프만 중단으로 명시), QR1173편은 11/13~11/30 매일 운항한 기록이 있으나 12/3 편(1곳 기준)과 다른 편(QR1165·QR1167)은 결항으로 표시됩니다(항공편 추적 사이트 기준, 일부는 1곳 기준, 항공사 공식 발표 아님). 사우디아 SV540편은 불규칙하게 운항하며(항공편 추적 사이트 기준, 일부 1곳 기준, 항공사 공식 발표 아님) 운항 재개 발표는 확인되지 않았습니다. 리야드를 향한 미사일·드론 요격이 11/6부터 이어지고 있고(최근 12/3 리야드를 향한 순항미사일 1발 요격, 파편이 사무용 타워 1동에 떨어짐, 연합군 발표, 피해·사상자 규모 미발표), 11/24에는 리야드 금융지구의 타워 1동이 후티 공격을 받아 11명이 부상했습니다(사우디 민방위청 발표, 사망자 발표 없음, 공항 영향 언급 없음). 후티는 리야드 공항 공격을 거듭 주장하며(후티 측 주장, 확인되지 않음) 11/20에는 항공사들에 메카·메디나 상공을 제외한 사우디 영공을 피하라고 경고했습니다(후티 측 경고). 예약했더라도 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>Direct flights from Riyadh to Doha remain unstable.</span> Qatar Airways’ notice of 11 Nov said daily flights on the Riyadh route would resume from 13 Nov (the notice updated on 15 Nov lists only Abha and Taif as suspended in Saudi Arabia), and flight QR1173 has records of operating every day from 13 to 30 Nov, but its 3 Dec flight is shown as cancelled (based on one site), and other flights (QR1165, QR1167) are shown as cancelled (according to flight-tracking sites, partly based on one site; not an official airline announcement). Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official airline announcement), and no announcement of resumed flights has been confirmed. Interceptions of missiles and drones heading for Riyadh have continued since 6 Nov (most recently one cruise missile heading for Riyadh intercepted on 3 Dec, with debris falling on an office tower, coalition statement, extent of damage and casualties not announced), and on 24 Nov a tower in Riyadh’s financial district was attacked by the Houthis, injuring 11 people (Saudi Civil Defense statement; no deaths announced; no mention of airport impact). The Houthis repeatedly claim attacks on Riyadh airport (Houthi claims, not confirmed), and on 20 Nov warned airlines to avoid Saudi airspace except over Makkah and Madinah (Houthi warning). Even if you have a booking, always check with the airline that the flight will operate.",
+    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض إلى الدوحة غير مستقرة.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية على خط الرياض اعتبارًا من 13 نوفمبر (ولا يذكر الإشعار المحدَّث في 15 نوفمبر من المدن السعودية معلَّقةً سوى أبها والطائف)، وسُجّل تسيير الرحلة QR1173 يوميًا من 13 إلى 30 نوفمبر، غير أن رحلتها ليوم 3 ديسمبر تظهر ملغاة (وفق موقع واحد)، كما أن رحلات أخرى (QR1165 وQR1167) تظهر ملغاة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران). وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران)، ولم يتأكّد صدور إعلان باستئناف الرحلات. وتتواصل منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ كروز واحد متجه إلى الرياض في 3 ديسمبر وسقوط شظاياه على برج مكاتب، بيان التحالف، ولم يُعلَن حجم الأضرار أو الإصابات)، وفي 24 نوفمبر تعرّض أحد أبراج الحي المالي في الرياض لهجوم حوثي أسفر عن إصابة 11 شخصًا (بيان الدفاع المدني السعودي، دون الإعلان عن وفيات، ودون ذكر أي تأثير على المطار). ويكرّر الحوثيون ادعاء مهاجمة مطار الرياض (ادعاءات حوثية لم تتأكّد)، وفي 20 نوفمبر دعوا شركات الطيران إلى تجنّب الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة (تحذير حوثي). وحتى إن كان لديك حجز، يُرجى التأكد لدى شركة الطيران من تسيير الرحلة."
    },
    "refs": [
     13,
@@ -67,8 +79,9 @@
     89,
     90,
     100,
-    116,
-    117
+    122,
+    123,
+    124
    ]
   },
   {
@@ -99,8 +112,8 @@
     101,
     102,
     103,
-    121,
-    122
+    120,
+    121
    ]
   },
   {
@@ -189,8 +202,8 @@
     101,
     102,
     103,
-    121,
-    122
+    120,
+    121
    ]
   },
   {
@@ -232,8 +245,8 @@
     61,
     114,
     115,
-    121,
-    122
+    120,
+    121
    ]
   },
   {
@@ -383,9 +396,9 @@
     "ar": "الموعد المقرر لرحلة الخطوط السعودية SV540: الإقلاع من الرياض 12:40 والوصول إلى الدوحة 14:00 · أُعيد فتح المطار جزئيًا اعتبارًا من 25 أكتوبر للرحلات الداخلية وبعض الرحلات الدولية لشركات الطيران السعودية فقط (وفق إعلان المطار) · تُسيَّر بعض الرحلات التي تتخذ من الرياض مقرًا لها من مطار القصيم (وفق السفارة الأمريكية في السعودية)"
    },
    "note": {
-    "ko": "후티는 10/24 리야드 공항을 ‘군사 목표’로 지칭하며 이용하지 말라고 경고했고, 이후 공격을 거듭 주장(후티 측 주장, 확인되지 않음). 리야드를 향한 미사일·드론 요격이 11/6부터 이어지고 있음(최근 12/2 리야드 지역을 향한 드론 1기 요격, 연합군 발표, 피해 언급 없음). 11/24 리야드 금융지구 타워 1동이 후티 공격을 받아 11명 부상(사우디 민방위청 발표, 사망자 발표 없음, 공항 영향 언급 없음). 후티는 11/20 항공사들에 메카·메디나 상공을 제외한 사우디 영공을 피하라고 경고(후티 측 경고). 예약 사이트 판매편도 항공사에 운항 여부를 꼭 확인. 대안: 육로 또는 국내선으로 제다 이동",
-    "en": "On 24 Oct the Houthis called Riyadh airport a ‘military target’ and warned against using it, and have since repeatedly claimed attacks on it (Houthi claims, not confirmed). Interceptions of missiles and drones heading for Riyadh have continued since 6 Nov (most recently one drone heading for the Riyadh region intercepted on 2 Dec, coalition statement, no damage mentioned). On 24 Nov a tower in Riyadh’s financial district was attacked by the Houthis, injuring 11 people (Saudi Civil Defense statement; no deaths announced; no mention of airport impact). On 20 Nov the Houthis warned airlines to avoid Saudi airspace except over Makkah and Madinah (Houthi warning). Even for flights on sale on booking sites, always check with the airline that they will operate. Alternatives: travel by road, or take a domestic flight to Jeddah",
-    "ar": "وصف الحوثيون في 24 أكتوبر مطار الرياض بأنه ‘هدف عسكري’ وحذّروا من استخدامه، ثم كرّروا ادعاء مهاجمته (ادعاءات حوثية لم تتأكّد). وتتوالى منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض طائرة مسيّرة واحدة متجهة إلى منطقة الرياض في 2 ديسمبر، بيان التحالف، دون ذكر أضرار). وفي 24 نوفمبر تعرّض أحد أبراج الحي المالي في الرياض لهجوم حوثي أسفر عن إصابة 11 شخصًا (بيان الدفاع المدني السعودي، دون الإعلان عن وفيات، ودون ذكر أي تأثير على المطار). وفي 20 نوفمبر دعا الحوثيون شركات الطيران إلى تجنّب الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة (تحذير حوثي). ويُرجى التأكد لدى شركة الطيران من تسيير الرحلات حتى لو كانت معروضة للبيع في مواقع الحجز. البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
+    "ko": "후티는 10/24 리야드 공항을 ‘군사 목표’로 지칭하며 이용하지 말라고 경고했고, 이후 공격을 거듭 주장(후티 측 주장, 확인되지 않음). 리야드를 향한 미사일·드론 요격이 11/6부터 이어지고 있음(최근 12/3 리야드를 향한 순항미사일 1발 요격, 파편이 사무용 타워 1동에 떨어짐, 연합군 발표, 피해·사상자 규모 미발표). 11/24 리야드 금융지구 타워 1동이 후티 공격을 받아 11명 부상(사우디 민방위청 발표, 사망자 발표 없음, 공항 영향 언급 없음). 후티는 11/20 항공사들에 메카·메디나 상공을 제외한 사우디 영공을 피하라고 경고(후티 측 경고). 예약 사이트 판매편도 항공사에 운항 여부를 꼭 확인. 대안: 육로 또는 국내선으로 제다 이동",
+    "en": "On 24 Oct the Houthis called Riyadh airport a ‘military target’ and warned against using it, and have since repeatedly claimed attacks on it (Houthi claims, not confirmed). Interceptions of missiles and drones heading for Riyadh have continued since 6 Nov (most recently one cruise missile heading for Riyadh intercepted on 3 Dec, with debris falling on an office tower, coalition statement, extent of damage and casualties not announced). On 24 Nov a tower in Riyadh’s financial district was attacked by the Houthis, injuring 11 people (Saudi Civil Defense statement; no deaths announced; no mention of airport impact). On 20 Nov the Houthis warned airlines to avoid Saudi airspace except over Makkah and Madinah (Houthi warning). Even for flights on sale on booking sites, always check with the airline that they will operate. Alternatives: travel by road, or take a domestic flight to Jeddah",
+    "ar": "وصف الحوثيون في 24 أكتوبر مطار الرياض بأنه ‘هدف عسكري’ وحذّروا من استخدامه، ثم كرّروا ادعاء مهاجمته (ادعاءات حوثية لم تتأكّد). وتتوالى منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ كروز واحد متجه إلى الرياض في 3 ديسمبر وسقوط شظاياه على برج مكاتب، بيان التحالف، ولم يُعلَن حجم الأضرار أو الإصابات). وفي 24 نوفمبر تعرّض أحد أبراج الحي المالي في الرياض لهجوم حوثي أسفر عن إصابة 11 شخصًا (بيان الدفاع المدني السعودي، دون الإعلان عن وفيات، ودون ذكر أي تأثير على المطار). وفي 20 نوفمبر دعا الحوثيون شركات الطيران إلى تجنّب الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة (تحذير حوثي). ويُرجى التأكد لدى شركة الطيران من تسيير الرحلات حتى لو كانت معروضة للبيع في مواقع الحجز. البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
    },
    "refs": [
     10,
@@ -416,8 +429,9 @@
     89,
     90,
     100,
-    116,
-    117
+    122,
+    123,
+    124
    ]
   },
   {
@@ -457,8 +471,8 @@
     109,
     110,
     111,
-    118,
-    119
+    117,
+    118
    ]
   }
  ],
@@ -873,8 +887,8 @@
     97,
     98,
     99,
-    117,
-    120
+    116,
+    119
    ]
   },
   {
@@ -1398,16 +1412,16 @@
   {
    "n": 29,
    "name": {
-    "ko": "Trip.com 항공편 현황 (QR1175, 11/30 15:40경 확인)",
-    "en": "Trip.com flight status (QR1175, checked around 15:40, 30 Nov)",
-    "ar": "حالة الرحلات على Trip.com (QR1175، تم التحقق نحو الساعة 15:40 يوم 30 نوفمبر)"
+    "ko": "Trip.com 항공편 현황 (QR1175, 12/3 03:50경 확인)",
+    "en": "Trip.com flight status (QR1175, checked around 03:50 on 3 Dec)",
+    "ar": "حالة الرحلات على Trip.com (QR1175، تم التحقق نحو الساعة 03:50 في 3 ديسمبر)"
    },
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 10/31·11/1, 11/8~11/17 매일 ‘도착’, 11/20~11/23 ‘도착’, 11/24(화)도 ‘도착’(예정 04:50·실제 04:52 출발, 예정 06:55·실제 06:48 도착). 결항 표시 없음. 항공사 공식 발표 아님. 11/25 04:40경 미국판(us.trip.com) 확인 때 11/22 ‘도착’(04:51·06:39), 11/23(월) ‘도착’(실제 04:44 출발·06:36 도착), 11/24(화) ‘도착’(실제 04:52 출발·06:48 도착) 표시. 11/26 10:40경 확인 때 11/25(수) 편 ‘도착’(실제 05:00 출발·06:51 도착), 11/26(목) 편 ‘도착’(예정 04:50·실제 04:47 출발, 예정 06:55·실제 06:44 도착) 표시. 11/27 16:40경 확인 때 11/27(금) 편 ‘도착’(예정 04:50·실제 04:53 출발, 예정 06:55·실제 06:40 도착) 표시. 항공사 공식 발표 아님. 11/30 15:40경 확인 때 11/28 편 ‘도착’(이력표), 11/29(일) 편 ‘도착’(예정 04:50·실제 04:55 출발, 예정 06:55·실제 06:58 도착), 11/30(월) 편 ‘도착’(예정 04:50·실제 04:59 출발, 예정 06:55·실제 06:43 도착), 12/1 편 ‘예정’ 표시(같은 때 aviability는 11/30 편을 아직 ‘예정’으로 표시해 11/30 편 운항 기록은 1곳 기준). 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, flights on 31 Oct, 1 Nov and every day from 8 to 17 Nov and from 20 to 23 Nov were ‘Arrived’; Tue 24 Nov also ‘Arrived’ (departed 04:52, scheduled 04:50; arrived 06:48, scheduled 06:55). No cancellations shown. Not an official airline announcement. When the US site (us.trip.com) was checked around 04:40 on 25 Nov, it showed 22 Nov ‘Arrived’ (04:51 and 06:39), 23 Nov (Mon) ‘Arrived’ (actual departure 04:44, arrival 06:36) and 24 Nov (Tue) ‘Arrived’ (actual departure 04:52, arrival 06:48). At the 26 Nov 10:40 check: the 25 Nov (Wed) flight ‘arrived’ (actual 05:00 departure, 06:51 arrival) and the 26 Nov (Thu) flight ‘arrived’ (scheduled 04:50, actual 04:47 departure; scheduled 06:55, actual 06:44 arrival). At a check around 16:40 on 27 Nov, the 27 Nov (Fri) flight was shown as ‘Arrived’ (scheduled 04:50, actual 04:53 departure; scheduled 06:55, actual 06:40 arrival). Not an official airline announcement. At a check around 15:40 on 30 Nov, the 28 Nov flight was shown as ‘Arrived’ (history table), the 29 Nov (Sun) flight as ‘Arrived’ (scheduled 04:50, actual 04:55 departure; scheduled 06:55, actual 06:58 arrival), the 30 Nov (Mon) flight as ‘Arrived’ (scheduled 04:50, actual 04:59 departure; scheduled 06:55, actual 06:43 arrival), and the 1 Dec flight as ‘Scheduled’ (at the same time aviability still showed the 30 Nov flight as ‘Planned’, so the record of the 30 Nov flight operating is based on one site). Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، «وصلت» رحلتا 31 أكتوبر و1 نوفمبر والرحلات يوميًا من 8 إلى 17 نوفمبر ومن 20 إلى 23 نوفمبر، ورحلة الثلاثاء 24 نوفمبر أيضًا «وصلت» (أقلعت الساعة 04:52 والموعد المجدول 04:50، ووصلت الساعة 06:48 والموعد المجدول 06:55). لا تظهر أي إلغاءات. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الأمريكية (us.trip.com) نحو الساعة 04:40 يوم 25 نوفمبر، ظهرت رحلة 22 نوفمبر بحالة «وصلت» (04:51 و06:39)، ورحلة 23 نوفمبر (الاثنين) بحالة «وصلت» (الإقلاع الفعلي 04:44 والوصول 06:36)، ورحلة 24 نوفمبر (الثلاثاء) بحالة «وصلت» (الإقلاع الفعلي 04:52 والوصول 06:48). عند التحقق في 26 نوفمبر نحو الساعة 10:40: رحلة 25 نوفمبر (الأربعاء) «وصلت» (المغادرة الفعلية 05:00 والوصول 06:51)، ورحلة 26 نوفمبر (الخميس) «وصلت» (المغادرة المقررة 04:50 والفعلية 04:47، والوصول المقرر 06:55 والفعلي 06:44). وعند التحقق نحو الساعة 16:40 يوم 27 نوفمبر، ظهرت رحلة 27 نوفمبر (الجمعة) بحالة «وصلت» (المغادرة المقررة 04:50 والفعلية 04:53، والوصول المقرر 06:55 والفعلي 06:40). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 15:40 يوم 30 نوفمبر، ظهرت رحلة 28 نوفمبر بحالة «وصلت» (جدول السجل)، ورحلة 29 نوفمبر (الأحد) بحالة «وصلت» (المغادرة المقررة 04:50 والفعلية 04:55، والوصول المقرر 06:55 والفعلي 06:58)، ورحلة 30 نوفمبر (الاثنين) بحالة «وصلت» (المغادرة المقررة 04:50 والفعلية 04:59، والوصول المقرر 06:55 والفعلي 06:43)، ورحلة 1 ديسمبر بحالة «مقررة» (وفي الوقت نفسه كان موقع aviability لا يزال يعرض رحلة 30 نوفمبر بحالة «مخطط لها»، لذا فإن سجل تسيير رحلة 30 نوفمبر يستند إلى موقع واحد). ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 10/31·11/1, 11/8~11/17 매일 ‘도착’, 11/20~11/23 ‘도착’, 11/24(화)도 ‘도착’(예정 04:50·실제 04:52 출발, 예정 06:55·실제 06:48 도착). 결항 표시 없음. 항공사 공식 발표 아님. 11/25 04:40경 미국판(us.trip.com) 확인 때 11/22 ‘도착’(04:51·06:39), 11/23(월) ‘도착’(실제 04:44 출발·06:36 도착), 11/24(화) ‘도착’(실제 04:52 출발·06:48 도착) 표시. 11/26 10:40경 확인 때 11/25(수) 편 ‘도착’(실제 05:00 출발·06:51 도착), 11/26(목) 편 ‘도착’(예정 04:50·실제 04:47 출발, 예정 06:55·실제 06:44 도착) 표시. 11/27 16:40경 확인 때 11/27(금) 편 ‘도착’(예정 04:50·실제 04:53 출발, 예정 06:55·실제 06:40 도착) 표시. 항공사 공식 발표 아님. 11/30 15:40경 확인 때 11/28 편 ‘도착’(이력표), 11/29(일) 편 ‘도착’(예정 04:50·실제 04:55 출발, 예정 06:55·실제 06:58 도착), 11/30(월) 편 ‘도착’(예정 04:50·실제 04:59 출발, 예정 06:55·실제 06:43 도착), 12/1 편 ‘예정’ 표시(같은 때 aviability는 11/30 편을 아직 ‘예정’으로 표시해 11/30 편 운항 기록은 1곳 기준). 항공사 공식 발표 아님. 12/3 03:50경 확인 때 12/1(화) 편 ‘도착’(05:27 출발·07:48 도착), 12/2(수) 편도 ‘도착’(05:17 출발·06:59 도착), 12/3 편 ‘예정’ 표시. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, flights on 31 Oct, 1 Nov and every day from 8 to 17 Nov and from 20 to 23 Nov were ‘Arrived’; Tue 24 Nov also ‘Arrived’ (departed 04:52, scheduled 04:50; arrived 06:48, scheduled 06:55). No cancellations shown. Not an official airline announcement. When the US site (us.trip.com) was checked around 04:40 on 25 Nov, it showed 22 Nov ‘Arrived’ (04:51 and 06:39), 23 Nov (Mon) ‘Arrived’ (actual departure 04:44, arrival 06:36) and 24 Nov (Tue) ‘Arrived’ (actual departure 04:52, arrival 06:48). At the 26 Nov 10:40 check: the 25 Nov (Wed) flight ‘arrived’ (actual 05:00 departure, 06:51 arrival) and the 26 Nov (Thu) flight ‘arrived’ (scheduled 04:50, actual 04:47 departure; scheduled 06:55, actual 06:44 arrival). At a check around 16:40 on 27 Nov, the 27 Nov (Fri) flight was shown as ‘Arrived’ (scheduled 04:50, actual 04:53 departure; scheduled 06:55, actual 06:40 arrival). Not an official airline announcement. At a check around 15:40 on 30 Nov, the 28 Nov flight was shown as ‘Arrived’ (history table), the 29 Nov (Sun) flight as ‘Arrived’ (scheduled 04:50, actual 04:55 departure; scheduled 06:55, actual 06:58 arrival), the 30 Nov (Mon) flight as ‘Arrived’ (scheduled 04:50, actual 04:59 departure; scheduled 06:55, actual 06:43 arrival), and the 1 Dec flight as ‘Scheduled’ (at the same time aviability still showed the 30 Nov flight as ‘Planned’, so the record of the 30 Nov flight operating is based on one site). Not an official airline announcement. When checked around 03:50 on 3 Dec, the 1 Dec (Tue) flight showed ‘Arrived’ (05:27 departure, 07:48 arrival), the 2 Dec (Wed) flight also ‘Arrived’ (05:17 departure, 06:59 arrival), and the 3 Dec flight ‘Scheduled’. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، «وصلت» رحلتا 31 أكتوبر و1 نوفمبر والرحلات يوميًا من 8 إلى 17 نوفمبر ومن 20 إلى 23 نوفمبر، ورحلة الثلاثاء 24 نوفمبر أيضًا «وصلت» (أقلعت الساعة 04:52 والموعد المجدول 04:50، ووصلت الساعة 06:48 والموعد المجدول 06:55). لا تظهر أي إلغاءات. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الأمريكية (us.trip.com) نحو الساعة 04:40 يوم 25 نوفمبر، ظهرت رحلة 22 نوفمبر بحالة «وصلت» (04:51 و06:39)، ورحلة 23 نوفمبر (الاثنين) بحالة «وصلت» (الإقلاع الفعلي 04:44 والوصول 06:36)، ورحلة 24 نوفمبر (الثلاثاء) بحالة «وصلت» (الإقلاع الفعلي 04:52 والوصول 06:48). عند التحقق في 26 نوفمبر نحو الساعة 10:40: رحلة 25 نوفمبر (الأربعاء) «وصلت» (المغادرة الفعلية 05:00 والوصول 06:51)، ورحلة 26 نوفمبر (الخميس) «وصلت» (المغادرة المقررة 04:50 والفعلية 04:47، والوصول المقرر 06:55 والفعلي 06:44). وعند التحقق نحو الساعة 16:40 يوم 27 نوفمبر، ظهرت رحلة 27 نوفمبر (الجمعة) بحالة «وصلت» (المغادرة المقررة 04:50 والفعلية 04:53، والوصول المقرر 06:55 والفعلي 06:40). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 15:40 يوم 30 نوفمبر، ظهرت رحلة 28 نوفمبر بحالة «وصلت» (جدول السجل)، ورحلة 29 نوفمبر (الأحد) بحالة «وصلت» (المغادرة المقررة 04:50 والفعلية 04:55، والوصول المقرر 06:55 والفعلي 06:58)، ورحلة 30 نوفمبر (الاثنين) بحالة «وصلت» (المغادرة المقررة 04:50 والفعلية 04:59، والوصول المقرر 06:55 والفعلي 06:43)، ورحلة 1 ديسمبر بحالة «مقررة» (وفي الوقت نفسه كان موقع aviability لا يزال يعرض رحلة 30 نوفمبر بحالة «مخطط لها»، لذا فإن سجل تسيير رحلة 30 نوفمبر يستند إلى موقع واحد). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 03:50 في 3 ديسمبر، ظهرت رحلة 1 ديسمبر (الثلاثاء) بحالة «وصلت» (المغادرة 05:27 والوصول 07:48)، ورحلة 2 ديسمبر (الأربعاء) أيضًا بحالة «وصلت» (المغادرة 05:17 والوصول 06:59)، ورحلة 3 ديسمبر بحالة «مقررة». ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://us.trip.com/flights/status-qr1175/"
   },
@@ -2790,22 +2804,6 @@
   {
    "n": 116,
    "name": {
-    "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 12/2 11:50 UTC)",
-    "en": "Saudi Press Agency (SPA) statement (as carried by Defcon Level, 11:50 UTC on 2 Dec)",
-    "ar": "بيان وكالة الأنباء السعودية (واس) (كما نشره موقع Defcon Level، الساعة 11:50 بتوقيت UTC في 2 ديسمبر)"
-   },
-   "date": "2026-12-02",
-   "kind": "정부 발표",
-   "what": {
-    "ko": "12/2(수) 게재, SPA(현지 14:50) 인용: 연합군 대변인 투르키 알말리키가 후티가 리야드 지역을 향해 발사한 드론 1기를 방공망이 요격·파괴했다고 발표. 피해·사상자·공항 언급 없음.",
-    "en": "Published 2 Dec (Wed), citing SPA (14:50 local time): coalition spokesman Turki Al-Maliki said air defences intercepted and destroyed one drone launched by the Houthis toward the Riyadh region. No damage, casualties or airport mentioned.",
-    "ar": "نُشر في 2 ديسمبر (الأربعاء) نقلًا عن واس (الساعة 14:50 بالتوقيت المحلي): أعلن المتحدث باسم التحالف تركي المالكي أن الدفاعات الجوية اعترضت طائرة مسيّرة واحدة أطلقها الحوثيون باتجاه منطقة الرياض ودمّرتها. ولم تُذكر أضرار أو إصابات أو أي إشارة إلى المطار."
-   },
-   "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-press-agency-saudi-led-coalition-spokesman-reports-air-defenses-intercepted-drone-launched-toward-riyadh-region"
-  },
-  {
-   "n": 117,
-   "name": {
     "ko": "아랍뉴스 (Arab News, 12/2 15:26 게재·19:31 갱신)",
     "en": "Arab News (published 15:26, updated 19:31 on 2 Dec)",
     "ar": "عرب نيوز (Arab News، نُشر 15:26 وحُدّث 19:31 في 2 ديسمبر)"
@@ -2820,7 +2818,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3014898"
   },
   {
-   "n": 118,
+   "n": 117,
    "name": {
     "ko": "알샤르크 (Al-Sharq, 카타르 일간지, 12/2 16:48 게재)",
     "en": "Al-Sharq (Qatari daily, published 16:48, 2 Dec)",
@@ -2836,7 +2834,7 @@
    "url": "https://al-sharq.com/article/02/12/2026/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
   },
   {
-   "n": 119,
+   "n": 118,
    "name": {
     "ko": "아샤르크 비즈니스 (Asharq Business, 12/2 12:40 UTC)",
     "en": "Asharq Business (12:40 UTC, 2 Dec)",
@@ -2852,7 +2850,7 @@
    "url": "https://asharqbusiness.com/sub-live/economics/10238/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A3-%D8%B7%D9%84%D9%82%D8%AA-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/"
   },
   {
-   "n": 120,
+   "n": 119,
    "kind": "정부 발표",
    "date": "2026-12-02",
    "name": {
@@ -2868,7 +2866,7 @@
    }
   },
   {
-   "n": 121,
+   "n": 120,
    "name": {
     "ko": "DEFCON Level (사우디 국영통신 SPA 인용)",
     "en": "DEFCON Level (citing Saudi Press Agency)",
@@ -2884,7 +2882,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-led-coalition-cruise-missile-launched-by-houthi-group-toward-western-region-intercepted"
   },
   {
-   "n": 122,
+   "n": 121,
    "name": {
     "ko": "Middle East Eye",
     "en": "Middle East Eye",
@@ -2898,6 +2896,54 @@
     "ar": "نُشر في 2 ديسمبر (الأربعاء) 19:30 بتوقيت غرينتش: أعلن المتحدث باسم التحالف تركي المالكي اعتراض وتدمير صاروخ كروز واحد أطلقه الحوثيون نحو المنطقة الغربية في السعودية (مع الإشارة إلى اعتراض صاروخ باليستي استهدف المنطقة الجنوبية في اليوم نفسه). دون ذكر أضرار أو إصابات أو المطار."
    },
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-western"
+  },
+  {
+   "n": 122,
+   "kind": "정부 발표",
+   "date": "2026-12-03",
+   "url": "https://www.argaam.com/ar/article/articledetail/id/1958413",
+   "name": {
+    "ko": "사우디 국영통신(SPA) 발표 (아르감 Argaam 인용 게재, 12/3)",
+    "en": "Saudi Press Agency (SPA) statement (carried by Argaam, 3 Dec)",
+    "ar": "بيان وكالة الأنباء السعودية (واس) (نشره موقع أرقام، 3 ديسمبر)"
+   },
+   "what": {
+    "ko": "12/3 게재, SPA 인용: 연합군 대변인 투르키 알말리키가 후티가 리야드를 향해 발사한 순항미사일 1발을 방공망이 요격·파괴했고, 요격 파편이 사무용 타워 1동에 떨어졌으며 관계 당국이 현장에 있다고 발표. 피해 규모·사상자·공항 언급 없음.",
+    "en": "Published 3 Dec, citing SPA: coalition spokesman Turki Al-Maliki said air defences intercepted and destroyed a cruise missile launched by the Houthis toward Riyadh, that debris from the interception fell on an office tower, and that the relevant authorities are at the site. No mention of the extent of damage, casualties or the airport.",
+    "ar": "نُشر في 3 ديسمبر نقلًا عن واس: أعلن المتحدث باسم التحالف تركي المالكي أن الدفاعات الجوية اعترضت ودمّرت صاروخ كروز أطلقه الحوثيون باتجاه الرياض، وأن شظايا الاعتراض سقطت على برج مكاتب، وأن الجهات المختصة موجودة في الموقع. دون ذكر حجم الأضرار أو الإصابات أو المطار."
+   }
+  },
+  {
+   "n": 123,
+   "kind": "언론 보도",
+   "date": "2026-12-03",
+   "url": "https://www.devdiscourse.com/article/international/4015578-saudi-led-coalition-says-shrapnel-from-intercepted-missile-fell-on-riyadh-office-tower",
+   "name": {
+    "ko": "로이터 (Reuters, Devdiscourse 게재, 12/3 05:40 IST)",
+    "en": "Reuters (via Devdiscourse, 3 Dec 05:40 IST)",
+    "ar": "رويترز (عبر Devdiscourse، 3 ديسمبر 05:40 بتوقيت الهند)"
+   },
+   "what": {
+    "ko": "12/3(목) 게재: 연합군이 후티가 리야드를 향해 발사한 순항미사일을 요격·파괴했고 그 파편이 사무용 타워에 떨어졌으며 관계 당국이 현장 대응 중이라고 발표. 피해·사상자·공항 언급 없음.",
+    "en": "Published Thu 3 Dec: the coalition said it intercepted and destroyed a cruise missile launched by the Houthis toward Riyadh, that its shrapnel fell on an office tower, and that the relevant authorities were responding at the site. No mention of damage, casualties or the airport.",
+    "ar": "نُشر الخميس 3 ديسمبر: أعلن التحالف أنه اعترض ودمّر صاروخ كروز أطلقه الحوثيون باتجاه الرياض، وأن شظاياه سقطت على برج مكاتب، وأن الجهات المختصة تتعامل مع الموقع. دون ذكر أضرار أو إصابات أو المطار."
+   }
+  },
+  {
+   "n": 124,
+   "kind": "언론 보도",
+   "date": "2026-12-03",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-intercepted-houthi-missile-falls-over-riyadh-office-tower",
+   "name": {
+    "ko": "미들이스트아이 (Middle East Eye, 12/3 00:12 GMT)",
+    "en": "Middle East Eye (3 Dec 00:12 GMT)",
+    "ar": "ميدل إيست آي (3 ديسمبر 00:12 بتوقيت غرينتش)"
+   },
+   "what": {
+    "ko": "12/3 00:12 GMT 게재: 연합군 대변인 투르키 알말리키가 X에서 후티가 리야드를 향해 발사한 순항미사일 1발을 요격·파괴했고 파편이 사무용 타워에 떨어졌으며 관계 당국이 현장에 있다고 발표. 로이터는 리야드에서 큰 폭발음이 들리고 중심가 올라야 지역 건물 근처에서 연기가 올랐다고 보도. 피해·사상자·공항 언급 없음.",
+    "en": "Published 3 Dec 00:12 GMT: coalition spokesman Turki Al-Maliki said on X that air defences intercepted and destroyed a cruise missile launched by the Houthis toward Riyadh, that debris fell on an office tower, and that the relevant authorities are on site. Reuters reported a loud boom in Riyadh and smoke rising near a building in the central Olaya area. No mention of damage, casualties or the airport.",
+    "ar": "نُشر في 3 ديسمبر 00:12 بتوقيت غرينتش: أعلن المتحدث باسم التحالف تركي المالكي عبر منصة إكس أن الدفاعات الجوية اعترضت ودمّرت صاروخ كروز أطلقه الحوثيون باتجاه الرياض، وأن الشظايا سقطت على برج مكاتب، وأن الجهات المختصة في الموقع. وأفادت رويترز بسماع دويّ انفجار قوي في الرياض وتصاعد دخان قرب مبنى في حي العليا وسط المدينة. دون ذكر أضرار أو إصابات أو المطار."
+   }
   }
  ]
 }

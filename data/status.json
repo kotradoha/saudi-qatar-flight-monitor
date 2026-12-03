@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T00:50:00+03:00",
+ "updated_at": "2026-12-04T01:55:00+03:00",
  "window_start": "2026-12-04",
  "pills": [
   {
@@ -16,13 +16,14 @@
   },
   {
    "text": {
-    "ko": "<b>12/3(목) 사우디 해군 기지에서 시리아 군인 사망</b>: 사우디·시리아 국방부는 합동군사훈련 중 오류로 시리아 장교 여러 명이 숨지고 다른 이들이 다쳤다고 발표(기지 위치·사망자 수 미발표), AP는 익명의 관리를 인용해 후티 공격으로 최소 4명이 숨졌다고 보도해 엇갈림 (공항·항공편 영향 언급 없음)",
-    "en": "<b>3 Dec (Thu): Syrian military personnel killed at a Saudi naval base</b>: the Saudi and Syrian defence ministries said several Syrian officers were killed and others wounded due to an error in a joint military exercise (base location and death toll not given), while AP, citing anonymous officials, reported that at least four were killed in a Houthi attack, so accounts conflict (no mention of airport or flight impact)",
-    "ar": "<b>3 ديسمبر (الخميس): مقتل عسكريين سوريين في قاعدة بحرية سعودية</b>: أعلنت وزارتا الدفاع السعودية والسورية مقتل عدد من الضباط السوريين وإصابة آخرين نتيجة خطأ في تمرين عسكري مشترك (دون تحديد موقع القاعدة أو عدد القتلى)، فيما أفادت وكالة أسوشيتد برس، نقلًا عن مسؤولين لم تكشف هويتهم، بمقتل أربعة على الأقل في هجوم حوثي، فالروايات متضاربة (دون ذكر أي تأثير على المطار أو الرحلات)"
+    "ko": "<b>12/3(목) 사우디 해군 기지에서 시리아 장교 4명 사망</b>: 시리아 해군 사령관 등 장교 4명이 사우디 해군 기지(위치 미발표)에서 숨지고 다른 이들이 다쳤으며, 시리아 국방장관이 X에서 사망을 확인하고 시리아 국방부는 합동훈련 중 사고로 설명했고, 사우디 국방부는 부상자 치료와 공동조사위원회 구성을 발표. 로이터·AP는 시리아 관리 등을 인용해 후티 공격 때문이라고 보도했고 후티 측도 공격을 주장해(후티 측 주장, 확인되지 않음) 엇갈림 (공항·항공편 영향 언급 없음)",
+    "en": "<b>3 Dec (Thu): four Syrian officers killed at a Saudi naval base</b>: four Syrian officers, including the navy commander, were killed and others wounded at a Saudi naval base (location not given); Syria's defence minister confirmed the deaths on X and Syria's Defence Ministry described it as an accident during a joint exercise, while Saudi Arabia's Defence Ministry said the injured were receiving care and announced a joint investigation committee. Reuters and AP, citing Syrian and other officials, reported a Houthi attack was responsible, and the Houthis also claimed the attack (Houthi claim, not confirmed), so accounts conflict (no mention of airport or flight impact)",
+    "ar": "<b>3 ديسمبر (الخميس): مقتل أربعة ضباط سوريين في قاعدة بحرية سعودية</b>: قُتل أربعة ضباط سوريين، بينهم قائد القوات البحرية، وأُصيب آخرون في قاعدة بحرية سعودية (دون تحديد موقعها)، وأكد وزير الدفاع السوري مقتلهم عبر منصة إكس، ووصفت وزارة الدفاع السورية ما جرى بأنه حادث خلال تمرين مشترك، فيما أعلنت وزارة الدفاع السعودية أن المصابين يتلقون الرعاية وأنه جرى تشكيل لجنة تحقيق مشتركة. وأفادت رويترز وأسوشيتد برس، نقلًا عن مسؤولين سوريين وغيرهم، بأن هجومًا حوثيًا هو السبب، كما ادّعى الحوثيون تنفيذ الهجوم (ادعاء حوثي، لم يُتحقَّق منه)، فالروايات متضاربة (دون ذكر أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
     124,
-    125
+    129,
+    130
    ]
   },
   {
@@ -94,8 +95,8 @@
     121,
     122,
     123,
-    128,
-    129
+    127,
+    128
    ]
   },
   {
@@ -447,8 +448,8 @@
     121,
     122,
     123,
-    128,
-    129
+    127,
+    128
    ]
   },
   {
@@ -488,8 +489,8 @@
     109,
     110,
     111,
-    126,
-    127
+    125,
+    126
    ]
   }
  ],
@@ -2965,22 +2966,6 @@
   {
    "n": 125,
    "name": {
-    "ko": "뉴아랍 (The New Arab, 12/3 11:10 UTC)",
-    "en": "The New Arab (11:10 UTC, 3 Dec)",
-    "ar": "العربي الجديد (The New Arab، الساعة 11:10 بالتوقيت العالمي، 3 ديسمبر)"
-   },
-   "date": "2026-12-03",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/3 게재: 시리아 국방부가 사우디의 해군 기지에서 일어난 사고로 시리아 장교 여러 명이 숨지고 다른 이들이 다쳤다고 발표(사망자 수·사고 원인 미발표). 공항·항공편 언급 없음.",
-    "en": "Published 3 Dec: Syria’s defence ministry announced that several Syrian officers were killed and others injured in an accident at a naval base in Saudi Arabia (number of deaths and cause not given). No mention of airports or flights.",
-    "ar": "نُشر في 3 ديسمبر: أعلنت وزارة الدفاع السورية مقتل عدد من الضباط السوريين وإصابة آخرين في حادث وقع في قاعدة بحرية في السعودية (دون ذكر عدد القتلى أو سبب الحادث). دون ذكر المطارات أو الرحلات."
-   },
-   "url": "https://newarab.com/news/several-syrian-officers-killed-military-exercise-saudi"
-  },
-  {
-   "n": 126,
-   "name": {
     "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 12/3 17:59 UTC)",
     "en": "Saudi Press Agency (SPA) statement (as carried by Defcon Level, 17:59 UTC on 3 Dec)",
     "ar": "بيان وكالة الأنباء السعودية (واس) (كما نشره موقع Defcon Level، 17:59 بتوقيت غرينتش في 3 ديسمبر)"
@@ -2995,7 +2980,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-03-saudi-press-agency-saudi-led-coalition-uav-launched-by-houthi-militia-toward-southern-region-intercepted-destroyed"
   },
   {
-   "n": 127,
+   "n": 126,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/3 18:13 GMT)",
     "en": "Middle East Eye (18:13 GMT on 3 Dec)",
@@ -3011,7 +2996,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia"
   },
   {
-   "n": 128,
+   "n": 127,
    "name": {
     "ko": "뉴아랍 (The New Arab, 12/3 16:56 UTC)",
     "en": "The New Arab (3 Dec, 16:56 UTC)",
@@ -3027,7 +3012,7 @@
    "url": "https://newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
   },
   {
-   "n": 129,
+   "n": 128,
    "name": {
     "ko": "아나돌루 통신 (Anadolu Agency, 12/3)",
     "en": "Anadolu Agency (3 Dec)",
@@ -3041,6 +3026,38 @@
     "ar": "نُشر في 3 ديسمبر: ادّعى المتحدث باسم الحوثيين يحيى سريع عبر منصة X مهاجمة مطار الملك خالد الدولي وهدف ‘حساس’ آخر في الرياض، ومحطة الضخ رقم 10 على خط أنابيب شرق-غرب، ومحطة الشقيق لتوليد الكهرباء في منطقة جازان، ومعسكرات للقوات السعودية في جازان وعسير. لا تأكيد سعودي للأهداف المزعومة. لم يُبلَّغ عن أي اضطراب في المطار أو الرحلات."
    },
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117"
+  },
+  {
+   "n": 129,
+   "date": "2026-12-03",
+   "kind": "언론 보도",
+   "url": "https://gulfnews.com/world/gulf/saudi/syrias-navy-chief-killed-in-saudi-arabia-naval-exercise-accident-or-houthi-strike-1.500770554",
+   "name": {
+    "ko": "걸프뉴스 (Gulf News, 12/3 21:12 갱신)",
+    "en": "Gulf News (updated 21:12, 3 Dec)",
+    "ar": "غلف نيوز (Gulf News، حُدِّث في 3 ديسمبر الساعة 21:12)"
+   },
+   "what": {
+    "ko": "12/3(목) 갱신: 시리아 해군 사령관 무함마드 알사우드 준장 등 시리아 장교 4명이 사우디의 해군 기지(위치 미기재)에서 숨졌고, 시리아 국방장관 무르하프 아부 카스라가 X에서 사망을 확인. 시리아 국방부는 사고성 오류로 설명했고, 사우디 국방부 대변인 투르키 알말리키는 애도를 표하며 부상자 치료와 공동조사위원회 구성을 발표. 로이터(시리아 관리 4명)·AP(시리아 관리 2명·지역 관리 1명)는 후티 공격 때문이라고 보도했으나 두 정부는 공식적으로 후티 공격으로 규정하지 않음. 게재 시점 기준 후티의 책임 주장 없음. 공항·항공편 언급 없음.",
+    "en": "Updated 3 Dec (Thu): four Syrian officers, including Syrian navy commander Brig. Gen. Mohammed Al Saud, were killed at a naval base in Saudi Arabia (location not given); Syrian Defence Minister Murhaf Abu Qasra confirmed the deaths on X. Syria's Defence Ministry attributed it to an accidental error; Saudi Defence Ministry spokesman Turki Al Maliki offered condolences and said the injured were receiving care and a joint investigation committee had been formed. Reuters (four Syrian officials) and AP (two Syrian officials and a regional official) reported a Houthi strike was responsible, but neither government has officially attributed the deaths to a Houthi attack. No Houthi claim of responsibility at the time of publication. No mention of airports or flights.",
+    "ar": "حُدِّث في 3 ديسمبر (الخميس): قُتل أربعة ضباط سوريين، بينهم قائد القوات البحرية السورية العميد محمد السعود، في قاعدة بحرية في السعودية (دون تحديد موقعها)، وأكد وزير الدفاع السوري مرهف أبو قصرة مقتلهم عبر منصة إكس. وعزت وزارة الدفاع السورية الحادث إلى خطأ عرضي، فيما قدّم المتحدث باسم وزارة الدفاع السعودية تركي المالكي التعازي وأعلن أن المصابين يتلقون الرعاية وأنه جرى تشكيل لجنة تحقيق مشتركة. وأفادت رويترز (نقلًا عن أربعة مسؤولين سوريين) وأسوشيتد برس (نقلًا عن مسؤولَين سوريَّين ومسؤول إقليمي) بأن ضربة حوثية هي السبب، لكن أيًّا من الحكومتين لم ينسب الوفيات رسميًا إلى هجوم حوثي. ولم يكن الحوثيون قد أعلنوا مسؤوليتهم وقت النشر. لا ذكر للمطارات أو الرحلات."
+   }
+  },
+  {
+   "n": 130,
+   "date": "2026-12-04",
+   "kind": "언론 보도",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008877162",
+   "name": {
+    "ko": "SBS 뉴스 (12/4 07:30 KST)",
+    "en": "SBS News (07:30 KST, 4 Dec)",
+    "ar": "أخبار SBS (4 ديسمبر الساعة 07:30 بتوقيت كوريا)"
+   },
+   "what": {
+    "ko": "12/4 07:30(한국시간) 게재: 후티 군사고문 아베드 무함마드 알타우르가 12/3 AFP에 시리아군이 있는 사우디 군 기지를 겨냥했다며, 시리아군 사망은 아시르·지잔 지역 등 사우디 영토 깊숙한 곳에서 벌인 작전의 결과라고 주장. 로이터·AP는 시리아 관리를 인용해 시리아 고위 장교 4명이 후티 공격으로 숨졌다고 보도했고, 시리아 정부는 군사훈련 중 숨졌다고 밝혀 엇갈림. 기지 이름·공항·항공편 언급 없음.",
+    "en": "Published 07:30 KST on 4 Dec: Houthi military adviser Abed Mohammed Al-Thawr told AFP on 3 Dec that they targeted a Saudi military base housing Syrian troops, claiming the Syrian deaths resulted from operations deep inside Saudi territory, including in the Asir and Jizan regions. Reuters and AP, citing Syrian officials, reported that four senior Syrian officers were killed in a Houthi attack, while the Syrian government said they died during military training, so accounts conflict. No mention of the base name, airports or flights.",
+    "ar": "نُشر في 4 ديسمبر الساعة 07:30 بتوقيت كوريا: قال المستشار العسكري الحوثي عابد محمد الثور لوكالة فرانس برس في 3 ديسمبر إنهم استهدفوا قاعدة عسكرية سعودية تضم قوات سورية، زاعمًا أن مقتل العسكريين السوريين جاء نتيجة عمليات في عمق الأراضي السعودية، بما في ذلك منطقتا عسير وجازان. وأفادت رويترز وأسوشيتد برس، نقلًا عن مسؤولين سوريين، بمقتل أربعة ضباط سوريين كبار في هجوم حوثي، في حين قالت الحكومة السورية إنهم قُتلوا خلال تدريب عسكري، فالروايات متضاربة. لا ذكر لاسم القاعدة أو المطارات أو الرحلات."
+   }
   }
  ]
 }

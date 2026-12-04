@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:50:00+03:00",
+ "updated_at": "2026-12-04T22:50:00+03:00",
  "window_start": "2026-12-04",
  "pills": [
   {
@@ -9,9 +9,9 @@
     "ar": "<b>3 ديسمبر (الخميس) الرياض: إصابة 4 أشخاص بشظايا صاروخ تم اعتراضه</b>: اعتُرض صاروخ كروز واحد أطلقه الحوثيون باتجاه الرياض وسقطت شظاياه على برج مكاتب فأُصيب 4 أشخاص بإصابات تراوحت بين طفيفة ومتوسطة، ولم يُعلَن حجم الأضرار في المبنى (أعلن التحالف الاعتراض، وأعلن الدفاع المدني السعودي الإصابات، دون ذكر أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
-    120,
-    121,
-    123
+    112,
+    113,
+    115
    ]
   },
   {
@@ -21,9 +21,9 @@
     "ar": "<b>3 ديسمبر (الخميس): مقتل أربعة ضباط سوريين في قاعدة بحرية سعودية</b>: قُتل أربعة ضباط سوريين، بينهم قائد القوات البحرية، وأُصيب آخرون في قاعدة بحرية سعودية (دون تحديد موقعها)، وأكد وزير الدفاع السوري مقتلهم عبر منصة إكس، ووصفت وزارة الدفاع السورية ما جرى بأنه حادث خلال تمرين مشترك، فيما أعلنت وزارة الدفاع السعودية أن المصابين يتلقون الرعاية وأنه جرى تشكيل لجنة تحقيق مشتركة. وأفادت رويترز وأسوشيتد برس، نقلًا عن مسؤولين سوريين وغيرهم، بأن هجومًا حوثيًا هو السبب، كما ادّعى الحوثيون تنفيذ الهجوم (ادعاء حوثي، لم يُتحقَّق منه)، فالروايات متضاربة (دون ذكر أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
-    124,
-    129,
-    130
+    116,
+    121,
+    122
    ]
   },
   {
@@ -67,38 +67,38 @@
     13,
     14,
     32,
-    40,
-    51,
+    38,
+    48,
+    49,
+    50,
     52,
-    53,
-    56,
-    59,
+    55,
+    57,
+    58,
+    60,
     61,
     62,
+    63,
     64,
-    65,
-    66,
-    67,
     68,
-    72,
+    75,
+    76,
+    77,
     79,
-    80,
     81,
-    83,
+    82,
+    84,
     85,
     86,
-    88,
-    89,
-    90,
-    100,
+    92,
+    112,
+    113,
+    114,
+    115,
+    119,
     120,
-    121,
-    122,
     123,
-    127,
-    128,
-    131,
-    132
+    124
    ]
   },
   {
@@ -116,21 +116,21 @@
     27,
     28,
     29,
-    42,
-    43,
-    44,
+    39,
+    40,
+    41,
+    53,
+    54,
     57,
-    58,
-    61,
-    77,
-    91,
-    92,
+    73,
+    87,
+    88,
+    89,
     93,
-    101,
-    102,
-    103,
-    118,
-    119
+    94,
+    95,
+    110,
+    111
    ]
   },
   {
@@ -143,22 +143,22 @@
     7,
     11,
     12,
+    55,
+    57,
     59,
-    61,
-    63,
+    65,
+    66,
+    67,
     69,
     70,
     71,
+    72,
     73,
     74,
-    75,
-    76,
-    77,
-    78,
-    107,
-    108,
-    112,
-    113
+    99,
+    100,
+    104,
+    105
    ]
   },
   {
@@ -169,7 +169,7 @@
    },
    "refs": [
     7,
-    38
+    37
    ]
   }
  ],
@@ -209,18 +209,18 @@
     27,
     28,
     35,
-    42,
-    44,
+    39,
+    41,
+    53,
     57,
-    61,
-    91,
-    92,
+    87,
+    88,
+    89,
     93,
-    101,
-    102,
-    103,
-    118,
-    119
+    94,
+    95,
+    110,
+    111
    ]
   },
   {
@@ -256,14 +256,14 @@
     22,
     29,
     33,
-    43,
-    56,
-    58,
-    61,
-    114,
-    115,
-    118,
-    119
+    40,
+    52,
+    54,
+    57,
+    106,
+    107,
+    110,
+    111
    ]
   },
   {
@@ -298,24 +298,24 @@
     11,
     12,
     36,
-    47,
-    48,
+    44,
+    45,
+    55,
+    57,
     59,
-    61,
-    63,
+    65,
+    66,
+    67,
     69,
     70,
     71,
+    72,
     73,
     74,
-    75,
-    76,
-    77,
-    78,
-    107,
-    108,
-    112,
-    113
+    99,
+    100,
+    104,
+    105
    ]
   },
   {
@@ -348,9 +348,9 @@
    },
    "refs": [
     2,
-    46,
-    55,
-    61
+    43,
+    51,
+    57
    ]
   },
   {
@@ -384,9 +384,9 @@
    "refs": [
     23,
     31,
-    45,
-    50,
-    61
+    42,
+    47,
+    57
    ]
   },
   {
@@ -423,37 +423,37 @@
     14,
     17,
     32,
+    37,
     38,
-    40,
-    51,
+    48,
+    49,
+    50,
     52,
-    53,
-    56,
-    59,
+    55,
+    57,
+    58,
+    60,
     61,
     62,
+    63,
     64,
-    65,
-    66,
-    67,
     68,
-    72,
+    77,
+    79,
     81,
-    83,
+    82,
+    84,
     85,
     86,
-    88,
-    89,
-    90,
-    100,
+    92,
+    112,
+    113,
+    114,
+    115,
+    119,
     120,
-    121,
-    122,
     123,
-    127,
-    128,
-    131,
-    132
+    124
    ]
   },
   {
@@ -485,16 +485,16 @@
     "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 3 ديسمبر اعتراض طائرة مسيّرة واحدة باتجاه المنطقة الجنوبية، وفق التحالف، دون ذكر أضرار). وفي 30 نوفمبر تسببت محاولة هجوم حوثي بطائرة مسيّرة في حريق محدود بمحطة غاز مدنية في خميس مشيط (دون إصابات، وفق التحالف، ودون ذكر أي تأثير على المطار). وفي ليل 30 نوفمبر أصاب هجوم صاروخي حوثي قاعدة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير، ما أسفر عن سقوط قتلى وجرحى، وتتباين حصيلة القتلى بين التقارير (وكالة فرانس برس: 60؛ وكالة شينخوا: 10 على الأقل؛ نقل التقريران عن مصادر عسكرية يمنية، دون تأكيد سعودي أو من التحالف، ودون ذكر أي تأثير على المطار)."
    },
    "refs": [
-    61,
-    84,
-    104,
-    105,
-    106,
-    109,
-    110,
-    111,
-    125,
-    126
+    57,
+    80,
+    96,
+    97,
+    98,
+    101,
+    102,
+    103,
+    117,
+    118
    ]
   }
  ],
@@ -525,11 +525,11 @@
     "미정"
    ],
    "refs": [
+    57,
     61,
-    65,
-    66,
-    67,
-    68
+    62,
+    63,
+    64
    ]
   },
   {
@@ -559,8 +559,8 @@
    ],
    "refs": [
     32,
-    40,
-    56
+    38,
+    52
    ]
   },
   {
@@ -621,9 +621,9 @@
    "refs": [
     8,
     27,
-    44,
-    57,
-    61
+    41,
+    53,
+    57
    ]
   },
   {
@@ -682,9 +682,9 @@
     "예정"
    ],
    "refs": [
-    43,
-    58,
-    61
+    40,
+    54,
+    57
    ]
   },
   {
@@ -714,12 +714,12 @@
    ],
    "refs": [
     20,
-    61,
+    57,
+    65,
+    66,
+    67,
     69,
-    70,
-    71,
-    73,
-    74
+    70
    ]
   },
   {
@@ -748,9 +748,9 @@
     "예정"
    ],
    "refs": [
-    46,
-    55,
-    61
+    43,
+    51,
+    57
    ]
   },
   {
@@ -779,9 +779,9 @@
     "–"
    ],
    "refs": [
-    45,
-    50,
-    61
+    42,
+    47,
+    57
    ]
   },
   {
@@ -811,7 +811,7 @@
    ],
    "refs": [
     3,
-    61
+    57
    ]
   }
  ],
@@ -832,7 +832,7 @@
     26,
     30,
     34,
-    61
+    57
    ]
   },
   {
@@ -849,7 +849,7 @@
    "refs": [
     5,
     24,
-    61
+    57
    ]
   },
   {
@@ -889,28 +889,18 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 11월 초부터 요격·비상 경보가 잇따르고 있으며(최근 12/2 지잔 지역을 향한 후티 탄도미사일 1발 요격, 연합군 발표, 피해 언급 없음), 연합군 발표에 따르면 11/25에는 후티 발사체가 지잔 항에 떨어져 경미한 피해가 났고(민간인 사상자 없음), 11/26에는 지잔 정유시설이 후티 공격을 받았고(연합군 발표), 같은 날 공중 발사체 공격으로 화재가 나 일부 운영이 일시 중단되고 근로자 1명이 숨지고 여러 명이 다침(사우디 에너지부 발표). 공항 영향 언급 없음 · 후티는 11/2 지잔 공항의 군 수송기를 공격했다고 주장(후티 측 주장, 사우디 확인 안 됨)",
-    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · interceptions and emergency alerts have continued since early November (most recently, a Houthi ballistic missile launched toward the Jazan region was intercepted on 2 Dec, coalition statement, no damage mentioned); according to coalition statements, on 25 Nov a Houthi projectile fell on Jazan port, causing minor damage (no civilian casualties), and on 26 Nov the Jazan refinery was attacked by the Houthis (coalition statement), and the same day an aerial projectile strike caused a fire and a temporary halt to some operations, killing 1 worker and injuring several (Saudi Ministry of Energy statement); no mention of airport impact · the Houthis claimed an attack on a military transport aircraft at Jazan airport on 2 Nov (Houthi claim, not confirmed by Saudi Arabia)",
-    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتوالى عمليات الاعتراض وإنذارات الطوارئ منذ أوائل نوفمبر (آخرها اعتراض صاروخ باليستي حوثي أُطلق باتجاه منطقة جازان في 2 ديسمبر، بيان التحالف، دون ذكر أضرار)؛ ووفق بيانات التحالف، سقط في 25 نوفمبر مقذوف أطلقه الحوثيون في ميناء جازان وأحدث أضرارًا طفيفة (دون إصابات بين المدنيين)، وفي 26 نوفمبر تعرّضت مصفاة جازان لهجوم حوثي (بيان التحالف)، وفي اليوم نفسه أسفر هجوم بمقذوف جوي عن حريق وتوقف مؤقت لبعض العمليات ووفاة عامل واحد وإصابة عدد من العمال (بيان وزارة الطاقة السعودية)؛ دون ذكر أي تأثير على المطار · ادّعى الحوثيون مهاجمة طائرة نقل عسكرية في مطار جازان في 2 نوفمبر (ادعاء حوثي لم تؤكده السعودية)"
+    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 요격·경보가 이어지고 있음(최근 12/2 지잔 지역을 향한 후티 탄도미사일 1발 요격, 연합군 발표, 피해 언급 없음) · 11/26 지잔 정유시설이 공중 발사체 공격을 받아 근로자 1명이 숨지고 여러 명이 다침(사우디 에너지부 발표), 공항 영향 언급 없음",
+    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · interceptions and alerts are continuing (most recently, a Houthi ballistic missile launched toward the Jazan region was intercepted on 2 Dec, coalition statement, no damage mentioned) · on 26 Nov an aerial projectile strike on the Jazan refinery killed 1 worker and injured several (Saudi Ministry of Energy statement); no mention of airport impact",
+    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل عمليات الاعتراض والإنذارات (آخرها اعتراض صاروخ باليستي حوثي أُطلق باتجاه منطقة جازان في 2 ديسمبر، بيان التحالف، دون ذكر أضرار) · في 26 نوفمبر أسفر هجوم بمقذوف جوي على مصفاة جازان عن وفاة عامل واحد وإصابة عدد من العمال (بيان وزارة الطاقة السعودية)؛ دون ذكر أي تأثير على المطار"
    },
    "refs": [
     4,
-    36,
-    37,
-    39,
-    41,
-    54,
-    81,
-    82,
-    84,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    116,
-    117
+    78,
+    80,
+    90,
+    91,
+    108,
+    109
    ]
   },
   {
@@ -927,13 +917,13 @@
    "refs": [
     4,
     21,
-    49,
-    53,
-    59,
-    60,
-    81,
-    82,
-    87
+    46,
+    50,
+    55,
+    56,
+    77,
+    78,
+    83
    ]
   },
   {
@@ -978,7 +968,7 @@
     "ar": "لا تشمل هذه الأرقام وقت الانتظار عند الحدود. وذكرت السفارة الأمريكية في السعودية في 10 نوفمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى/أبو سمرة بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى/أبو سمرة."
    },
    "refs": [
-    38
+    37
    ]
   }
  ],
@@ -1562,22 +1552,6 @@
   {
    "n": 37,
    "name": {
-    "ko": "비즈니스레코더 (Business Recorder, 로이터 기사, 11/2)",
-    "en": "Business Recorder (Reuters report, 2 Nov)",
-    "ar": "بزنس ريكوردر (Business Recorder، تقرير رويترز، 2 نوفمبر)"
-   },
-   "date": "2026-11-02",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/2 게재(21:18 파키스탄 시각 갱신), 로이터: 후티는 사우디 담맘 공항, 지잔의 조기경보 레이더, 지잔 공항의 군 수송기를 향해 드론을 발사했다고 밝힘. “사우디의 즉각적인 확인은 없었다” (후티 측 주장)",
-    "en": "Published 2 Nov (updated 21:18 Pakistan time), Reuters: the Houthis said they launched drones towards Saudi Arabia’s Dammam airport, an early-warning radar in Jazan and a military transport aircraft at Jazan airport. “There was no immediate Saudi confirmation” (Houthi claim)",
-    "ar": "نُشر يوم 2 نوفمبر (حُدّث الساعة 21:18 بتوقيت باكستان)، رويترز: قال الحوثيون إنهم أطلقوا طائرات مسيّرة باتجاه مطار الدمام في السعودية، ورادار إنذار مبكر في جازان، وطائرة نقل عسكرية في مطار جازان. «لم يصدر تأكيد سعودي فوري» (ادعاء حوثي)"
-   },
-   "url": "https://www.brecorder.com/news/40447066/yemens-houthis-say-they-launched-drones-towards-saudi-arabias-dammam-airport"
-  },
-  {
-   "n": 38,
-   "name": {
     "ko": "주사우디 미국대사관 보안 경보 (11/10)",
     "en": "US Mission to Saudi Arabia security alert (10 Nov)",
     "ar": "تنبيه أمني من البعثة الأمريكية في السعودية (10 نوفمبر)"
@@ -1592,23 +1566,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-10-2026"
   },
   {
-   "n": 39,
-   "name": {
-    "ko": "JKN 뉴스 아랍어판 (11/4)",
-    "en": "JKN News Arabic edition (4 Nov)",
-    "ar": "أخبار JKN، النسخة العربية (4 نوفمبر)"
-   },
-   "date": "2026-11-04",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/4 게재: 11/4(수) 새벽 사우디 민방위청이 리야드(약 9분 뒤 해제)·나즈란(약 5분 뒤 해제)에 이어 지잔에도 비상 경보를 냈다가 해제했다고 보도. 위협 종류·요격·피해·공항 언급 없음",
-    "en": "Published 4 Nov: reported that in the early hours of Wed 4 Nov Saudi Civil Defense issued emergency alerts for Riyadh (lifted about 9 minutes later) and Najran (lifted about 5 minutes later), then for Jazan, later lifted. No mention of threat type, interception, damage or airports",
-    "ar": "نُشر يوم 4 نوفمبر: أفاد بأن الدفاع المدني السعودي أطلق فجر الأربعاء 4 نوفمبر إنذارات طوارئ في الرياض (رُفع بعد نحو 9 دقائق) ونجران (رُفع بعد نحو 5 دقائق)، ثم في جازان، ورُفعت لاحقًا. دون ذكر نوع التهديد أو اعتراض أو أضرار أو المطارات"
-   },
-   "url": "https://news.jkn.co.kr/editions/arabic/post/1070394"
-  },
-  {
-   "n": 40,
+   "n": 38,
    "name": {
     "ko": "aviability 항공편 현황 (SV540, 11/21 15:40경 확인)",
     "en": "aviability flight status (SV540, checked around 15:40 on 21 Nov)",
@@ -1624,23 +1582,7 @@
    "url": "https://aviability.com/en/flight/sv540-saudia/ruh-doh"
   },
   {
-   "n": 41,
-   "name": {
-    "ko": "걸프뉴스 (Gulf News, 11/4)",
-    "en": "Gulf News (4 Nov)",
-    "ar": "غلف نيوز (Gulf News، 4 نوفمبر)"
-   },
-   "date": "2026-11-04",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/4 18:55 최종 갱신: 사우디 민방위청이 지잔 지역의 위험이 지나갔다며 경보를 해제했다고 보도. 연합군이 메카 지역·동부 지역·남부 방면에서 드론 3기를 요격·파괴했다고 발표했다고 전함(요격 일시 미기재, 11/3 발표된 요격과 같은 내용, 발사 주체 미발표, 요격 관련 피해·공항 언급 없음). 후티의 사우디 남서부 공항·공군기지 공격 주장도 실림(독립 확인 안 됨)",
-    "en": "Last updated 18:55 on 4 Nov: reports that Saudi Civil Defense lifted an alert after declaring the danger in the Jazan region had passed. Reports the coalition’s announcement that it intercepted and destroyed three drones over the Makkah region, the Eastern Province and heading south (interception time not stated; same as the interceptions announced on 3 Nov; launcher not named; no mention of damage or airports in connection with the interceptions). Also carries the Houthi claim of attacks on an airport and an airbase in southwestern Saudi Arabia (not independently verified)",
-    "ar": "آخر تحديث الساعة 18:55 يوم 4 نوفمبر: أفادت بأن الدفاع المدني السعودي رفع التحذير بعد إعلان زوال الخطر في منطقة جازان. ونقلت إعلان التحالف اعتراض ثلاث طائرات مسيّرة وتدميرها فوق منطقة مكة المكرمة والمنطقة الشرقية وباتجاه الجنوب (دون ذكر وقت الاعتراض، وهي الاعتراضات نفسها المُعلنة في 3 نوفمبر، ودون تحديد الجهة المُطلِقة أو ذكر أضرار أو مطارات فيما يتعلق بالاعتراضات). كما أوردت ادعاء الحوثيين مهاجمة مطار وقاعدة جوية في جنوب غرب السعودية (دون تحقق مستقل)"
-   },
-   "url": "https://gulfnews.com/uae/middle-east-war-8-things-uae-residents-need-to-know-tonight-november-4-1.500736088"
-  },
-  {
-   "n": 42,
+   "n": 39,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1185, 11/5 01:40경 확인)",
     "en": "Trip.com flight status (QR1185, checked around 01:40 on 5 Nov)",
@@ -1656,7 +1598,7 @@
    "url": "https://www.trip.com/flights/status-qr1185/"
   },
   {
-   "n": 43,
+   "n": 40,
    "name": {
     "ko": "aviability 항공편 현황 (QR1175, 11/5 06:40경 확인)",
     "en": "aviability flight status (QR1175, checked around 06:40 on 5 Nov)",
@@ -1672,7 +1614,7 @@
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
-   "n": 44,
+   "n": 41,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1183, 12/4 11:40경 확인)",
     "en": "Trip.com flight status (QR1183, checked around 11:40, 4 Dec)",
@@ -1688,7 +1630,7 @@
    "url": "https://us.trip.com/flights/status-qr1183/"
   },
   {
-   "n": 45,
+   "n": 42,
    "name": {
     "ko": "aviability 항공편 현황 (QR1203, 12/4 09:40경 확인)",
     "en": "aviability flight status (QR1203, checked around 09:40, 4 Dec)",
@@ -1704,7 +1646,7 @@
    "url": "https://aviability.com/en/flight/qr1203-qatar-airways"
   },
   {
-   "n": 46,
+   "n": 43,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1228·QR1229, 11/5 19:40경 확인)",
     "en": "Trip.com flight status (QR1228 and QR1229, checked around 19:40 on 5 Nov)",
@@ -1720,7 +1662,7 @@
    "url": "https://www.trip.com/flights/status-qr1228/"
   },
   {
-   "n": 47,
+   "n": 44,
    "name": {
     "ko": "시아사트 (Siasat Daily, 11/5)",
     "en": "Siasat Daily (5 Nov)",
@@ -1736,7 +1678,7 @@
    "url": "https://www.siasat.com/houthis-claim-drone-attack-on-dammam-airport-3570433/"
   },
   {
-   "n": 48,
+   "n": 45,
    "name": {
     "ko": "APA (아제르바이잔 통신, 11/5)",
     "en": "APA (Azerbaijan, 5 Nov)",
@@ -1752,7 +1694,7 @@
    "url": "https://en.apa.az/asia/houthis-claim-drone-attack-on-saudi-arabias-dammam-airport-534394"
   },
   {
-   "n": 49,
+   "n": 46,
    "name": {
     "ko": "아랍뉴스 (Arab News, 11/6)",
     "en": "Arab News (6 Nov)",
@@ -1768,7 +1710,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/coalition-forces-intercept-houthi-ballistic-missiles-targeting-najran-3010126"
   },
   {
-   "n": 50,
+   "n": 47,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1203, 12/1 05:40경 확인)",
     "en": "Trip.com flight status (QR1203, checked around 05:40 on 1 Dec)",
@@ -1784,7 +1726,7 @@
    "url": "https://pk.trip.com/flights/status-qr1203/"
   },
   {
-   "n": 51,
+   "n": 48,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 11/6)",
     "en": "Anadolu Agency (6 Nov)",
@@ -1800,7 +1742,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-destroyed-drone-in-region-of-saudi-capital-riyadh/4114767"
   },
   {
-   "n": 52,
+   "n": 49,
    "name": {
     "ko": "아랍뉴스 (Arab News, 11/7 갱신)",
     "en": "Arab News (updated 7 Nov)",
@@ -1816,7 +1758,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-ballistic-missile-drone-in-riyadh-region-3010236"
   },
   {
-   "n": 53,
+   "n": 50,
    "name": {
     "ko": "타스통신 (TASS, 11/7)",
     "en": "TASS (7 Nov)",
@@ -1832,23 +1774,7 @@
    "url": "https://tass.com/world/2214301"
   },
   {
-   "n": 54,
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 11/7 13:15 갱신)",
-    "en": "Arab News (updated 13:15, 7 Nov)",
-    "ar": "عرب نيوز (حُدّث الساعة 13:15 يوم 7 نوفمبر)"
-   },
-   "date": "2026-11-07",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/7 13:15 갱신(사이트 표시 시각): 사우디 민방위청이 11/7(토) 오후 지잔시에 위험 경보를 발령했다가 곧 해제했다고 보도. 같은 기사에서 11/7 리야드 겨냥 후티 순항미사일 요격(연합군 대변인 발표)도 보도. 피해·공항 영향 언급 없음",
-    "en": "Updated 13:15 on 7 Nov (time as shown on the site): reported that Saudi Civil Defense issued a danger alert for Jazan city on the afternoon of Sat 7 Nov and lifted it shortly afterwards. The same article reported the interception of a Houthi cruise missile targeting Riyadh on 7 Nov (coalition spokesman). No damage or airport impact mentioned",
-    "ar": "حُدّث الساعة 13:15 يوم 7 نوفمبر (وفق التوقيت المعروض على الموقع): أفاد بأن الدفاع المدني السعودي أصدر إنذارًا بالخطر لمدينة جازان بعد ظهر السبت 7 نوفمبر ثم رفعه بعد وقت قصير. وأورد المقال نفسه اعتراض صاروخ كروز حوثي استهدف الرياض يوم 7 نوفمبر (وفق المتحدث باسم التحالف). دون ذكر أضرار أو تأثير على المطارات"
-   },
-   "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-ballistic-missile-drone-in-riyadh-region-3010236"
-  },
-  {
-   "n": 55,
+   "n": 51,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1229, 12/2 20:40경 확인)",
     "en": "Trip.com flight status (QR1229, checked around 20:40, 2 Dec)",
@@ -1864,7 +1790,7 @@
    "url": "https://www.trip.com/flights/status-qr1229/"
   },
   {
-   "n": 56,
+   "n": 52,
    "name": {
     "ko": "Trip.com 항공편 현황 (SV540, 11/27 19:40경 확인)",
     "en": "Trip.com flight status (SV540, checked around 19:40, 27 Nov)",
@@ -1880,7 +1806,7 @@
    "url": "https://us.trip.com/flights/status-sv540/"
   },
   {
-   "n": 57,
+   "n": 53,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1185, 12/4 16:40경 확인)",
     "en": "Trip.com flight status (QR1185, checked around 16:40, 4 Dec)",
@@ -1896,7 +1822,7 @@
    "url": "https://in.trip.com/flights/status-qr1185/"
   },
   {
-   "n": 58,
+   "n": 54,
    "name": {
     "ko": "aviability 항공편 현황 (QR1175, 12/4 09:40경 확인)",
     "en": "aviability flight status (QR1175, checked around 09:40, 4 Dec)",
@@ -1912,7 +1838,7 @@
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
-   "n": 59,
+   "n": 55,
    "name": {
     "ko": "아랍뉴스 (Arab News, 11/8 09:29 갱신)",
     "en": "Arab News (updated 09:29, 8 Nov)",
@@ -1928,7 +1854,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/saudi-defenses-intercept-houthi-missiles-targeting-riyadh-southern-regions-3010424"
   },
   {
-   "n": 60,
+   "n": 56,
    "name": {
     "ko": "데일리 베이루트 (Daily Beirut, 11/8)",
     "en": "Daily Beirut (8 Nov)",
@@ -1944,23 +1870,23 @@
    "url": "https://dailybeirut.com/en/world/saudi-arabia-intercepts-destroys-houthi-missiles-drone/"
   },
   {
-   "n": 61,
+   "n": 57,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/4 21:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 21:40 on 4 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 21:40 في 4 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/4 22:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 22:40 on 4 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 22:40 في 4 ديسمبر)"
    },
    "date": "2026-12-04",
    "kind": "항공사 공지",
    "what": {
-    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/4 21:40경 en-za·en-pl 페이지에서 재확인, 같은 시각 en 페이지는 지난 10/12 버전 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, en-pl 페이지판은 리야드·담맘만 표기)이 번갈아 표시되며, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en-za and en-pl pages around 21:40 on 4 Dec; the en page showed the outdated 12 Oct version at the same time): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; the en-pl page’s version lists only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحتي en-za وen-pl نحو الساعة 21:40 يوم 4 ديسمبر، فيما عرضت صفحة en في الوقت نفسه النسخة القديمة المؤرخة 12 أكتوبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر نسخة صفحة en-pl على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/4 22:40경 en·en-pl 페이지에서 재확인, 같은 시각 en-za·en-sg 페이지는 사우디 공지 미표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, en-pl 페이지판은 리야드·담맘만 표기)이 번갈아 표시되며, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en and en-pl pages around 22:40 on 4 Dec; the en-za and en-sg pages showed no Saudi alert at the same time): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; the en-pl page’s version lists only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحتي en وen-pl نحو الساعة 22:40 يوم 4 ديسمبر، فيما لم تعرض صفحتا en-za وen-sg في الوقت نفسه أي تنبيه بشأن السعودية): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر نسخة صفحة en-pl على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
   {
-   "n": 62,
+   "n": 58,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 11/10)",
     "en": "Anadolu Agency (10 Nov)",
@@ -1976,7 +1902,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-3-houthi-missiles-targeting-saudi-arabia/4118100"
   },
   {
-   "n": 63,
+   "n": 59,
    "date": "2026-11-10",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-led-coalition-says-intercepts-015649777.html",
@@ -1992,7 +1918,7 @@
    }
   },
   {
-   "n": 64,
+   "n": 60,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 11/11 갱신)",
     "en": "Anadolu Agency (11 Nov, updated)",
@@ -2021,7 +1947,7 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1165 من الرياض إلى الدوحة (المغادرة المقررة 16:40 والوصول 18:10): بما في ذلك عمليات التحقق السابقة، جميع الرحلات من 9 إلى 15 نوفمبر معروضة على أنها «ملغاة (Cancelled)»، والرحلات من 13 نوفمبر (موعد الاستئناف) حتى 15 نوفمبر معروضة أيضًا على أنها «ملغاة» دون أي سجل فعلي للمغادرة أو الوصول. وعند التحقق نحو الساعة 02:37 يوم 16 نوفمبر، ظهرت رحلات 16 إلى 19 نوفمبر أيضًا على أنها «ملغاة». وعند التحقق نحو الساعة 00:36 يوم 17 نوفمبر، ظلت رحلات 13 إلى 19 نوفمبر جميعها «ملغاة»، دون أوقات فعلية لرحلة 16 نوفمبر التي مضى موعدها المقرر. وعند التحقق نحو الساعتين 17:40 و18:40 يوم 17 نوفمبر، ظلت رحلات 13 إلى 19 نوفمبر جميعها «ملغاة»، دون أوقات فعلية لرحلة 17 نوفمبر (الثلاثاء) التي مضى موعد إقلاعها المقرر. وعند التحقق نحو الساعة 18:36 يوم 18 نوفمبر، ظلت رحلات 14 إلى 19 نوفمبر جميعها «ملغاة»، دون أوقات فعلية لرحلة 18 نوفمبر (الأربعاء) التي مضى موعد إقلاعها المقرر. وعند التحقق نحو الساعة 04:45 يوم 19 نوفمبر، ظلت رحلات 14 إلى 19 نوفمبر ورحلة 21 نوفمبر جميعها «ملغاة»، دون أوقات فعلية لرحلة 18 نوفمبر (الأربعاء). يتعارض ذلك مع الإشعار الرسمي للخطوط الجوية القطرية (الاستئناف في 13 نوفمبر). ليس إعلانًا رسميًا من شركة الطيران"
    },
    "url": "https://www.trip.com/flights/status-qr1165/",
-   "n": 65
+   "n": 61
   },
   {
    "name": {
@@ -2037,7 +1963,7 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1167 من الرياض إلى الدوحة (الإقلاع المقرر 05:05، والوصول 06:35؛ و05:50 و07:20 لرحلة 15 نوفمبر): بما في ذلك عمليات التحقق السابقة، تظهر رحلات الفترة من 8 إلى 20 نوفمبر جميعها «ملغاة (Canceled)»، دون أي سجل فعلي للإقلاع أو الوصول لأي رحلة من 13 نوفمبر (موعد الاستئناف) حتى 20 نوفمبر (الجمعة) التي مرّت مواعيد إقلاعها المقررة. ويتعارض ذلك مع الإشعار الرسمي للخطوط الجوية القطرية (الاستئناف اعتبارًا من 13 نوفمبر). وعند التحقق نحو الساعة 11:40 يوم 20 نوفمبر، ظهرت رحلات 17 إلى 20 نوفمبر جميعها «ملغاة»، دون أوقات فعلية. ليس إعلانًا رسميًا من شركة الطيران"
    },
    "url": "https://ae.trip.com/flights/status-qr1167/",
-   "n": 66
+   "n": 62
   },
   {
    "name": {
@@ -2053,10 +1979,10 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1173 من الرياض إلى الدوحة (الإقلاع المقرر غالبًا 21:25 والوصول 22:55): تظهر رحلات الفترة من 7 إلى 12 نوفمبر جميعها «ملغاة (Canceled)». وظهرت رحلات الفترة من 13 إلى 27 نوفمبر بحالة «وصلت (Arrived)» عن كل يوم في نسخ trip.com المختلفة (nz وca وph وwww) (ظهرت رحلة 18 نوفمبر واصلةً الساعة 07:24 يوم 19 نوفمبر بتأخير نحو 8 ساعات ونصف في الوصول؛ وعند التحقق نحو الساعة 03:40 يوم 18 نوفمبر أظهرت النسخة الدولية رحلة 13 نوفمبر «ملغاة»، فتتفاوت الصفحات؛ وبعض التواريخ وفق هذا الموقع وحده). وعند التحقق من النسخة الكندية (ca.trip.com) نحو الساعة 01:40 يوم 28 نوفمبر: رحلات 22 إلى 26 نوفمبر «وصلت»، ورحلة 27 نوفمبر (الجمعة) «وصلت» (الإقلاع الفعلي 21:41 والوصول 22:42، مع الإشارة إلى وصولها مبكرًا بـ13 دقيقة)، ورحلة 28 نوفمبر «مجدولة» (وفي الوقت نفسه أظهر موقع aviability، في نسخة محدَّثة الساعة 12:53 بالتوقيت العالمي يوم 27 نوفمبر قبل الإقلاع، رحلة 27 نوفمبر بحالة «مخطط لها»، فسجل تسيير رحلة 27 نوفمبر يستند إلى موقع واحد). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الفلبينية (ph.trip.com) نحو الساعة 05:40 في 29 نوفمبر، ظهرت رحلات 25 إلى 27 نوفمبر بحالة «وصلت» (جدول السجل)، ورحلة 28 نوفمبر (السبت) «وصلت» (المغادرة المقررة 21:25 والفعلية 22:26، والوصول المقرر 22:55 والفعلي 23:26، بتأخير 31 دقيقة)، ورحلتا 29 و30 نوفمبر «مجدولة» (وفي الوقت نفسه أظهر موقع aviability، في نسخة محدَّثة قبل الإقلاع الساعة 15:29 بتوقيت UTC في 28 نوفمبر، رحلة 28 نوفمبر بحالة «المغادرة متوقعة»، لذا فإن سجل تسيير رحلة 28 نوفمبر وفق موقع واحد). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الفلبينية نحو الساعة 18:40 في 30 نوفمبر، ظهرت رحلات 24 إلى 28 نوفمبر بحالة «وصلت» (جدول السجل)، ورحلة 29 نوفمبر (الأحد) «وصلت» (المغادرة المقررة 21:25 والفعلية 22:00، والوصول المقرر 22:55 والفعلي 23:06، بتأخير 11 دقيقة)، ورحلة 30 نوفمبر «مجدولة» (وفي الوقت نفسه أظهر موقع aviability، في نسخة محدَّثة قبل الإقلاع الساعة 18:28 بتوقيت UTC في 29 نوفمبر، رحلة 29 نوفمبر بحالة «لم تتأكد المغادرة»، لذا فإن سجل تسيير رحلة 29 نوفمبر وفق موقع واحد). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الفلبينية نحو الساعة 13:40 يوم 2 ديسمبر، ظهرت رحلتا 28 و29 نوفمبر «واصلة»، ورحلة 30 نوفمبر (الاثنين) «واصلة» (الإقلاع المقرر 21:20 والفعلي 23:43، والوصول المقرر 22:50 والفعلي 00:49 يوم 1 ديسمبر، بتأخير ساعة و59 دقيقة)، ولا توجد بيانات لرحلتي 1 و2 ديسمبر، وظهرت رحلة 3 ديسمبر (الخميس) «ملغاة» (الإقلاع المقرر 17:55 والوصول 19:25). وفي الوقت نفسه لم تتضمن aviability ولا النسختان الكندية والنيوزيلندية أي بيانات لرحلات 1–3 ديسمبر (إلغاء 3 ديسمبر وفق موقع واحد فقط). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الفلبينية نحو الساعة 11:40 يوم 4 ديسمبر، ظهرت رحلات 26 إلى 30 نوفمبر بحالة «وصلت»، ولم تظهر أي بيانات لرحلات 1 و2 و4 ديسمبر، وظهرت رحلتا 3 ديسمبر (الخميس) و5 ديسمبر (السبت) (الإقلاع المقرر 19:25 والوصول 20:55) بحالة «ملغاة» (وفق موقع واحد). ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://ph.trip.com/flights/status-qr1173/",
-   "n": 67
+   "n": 63
   },
   {
-   "n": 68,
+   "n": 64,
    "name": {
     "ko": "aviability 항공편 현황 (QR1173, 12/1 01:50경 확인)",
     "en": "aviability flight status (QR1173, checked around 01:50 on 1 Dec)",
@@ -2072,7 +1998,7 @@
    "url": "https://aviability.com/en/flight/qr1173-qatar-airways/ruh-doh"
   },
   {
-   "n": 69,
+   "n": 65,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1151, 12/4 13:40경 확인)",
     "en": "Trip.com flight status (QR1151, checked around 13:40 on 4 Dec)",
@@ -2088,7 +2014,7 @@
    "url": "https://us.trip.com/flights/status-qr1151/"
   },
   {
-   "n": 70,
+   "n": 66,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1155, 12/4 11:40경 확인)",
     "en": "Trip.com flight status (QR1155, checked around 11:40, 4 Dec)",
@@ -2104,7 +2030,7 @@
    "url": "https://www.trip.com/flights/status-qr1155/"
   },
   {
-   "n": 71,
+   "n": 67,
    "name": {
     "ko": "Trip.com 항공편 현황 (QR1157, 12/3 10:40경 확인)",
     "en": "Trip.com flight status (QR1157, checked around 10:40 on 3 Dec)",
@@ -2120,7 +2046,7 @@
    "url": "https://www.trip.com/flights/status-qr1157/"
   },
   {
-   "n": 72,
+   "n": 68,
    "date": "2026-11-13",
    "kind": "언론 보도",
    "name": {
@@ -2136,7 +2062,7 @@
    }
   },
   {
-   "n": 73,
+   "n": 69,
    "name": {
     "ko": "aviability 항공편 현황 (QR1155, 12/2 03:50경 확인)",
     "en": "aviability flight status (QR1155, checked around 03:50 on 2 Dec)",
@@ -2152,7 +2078,7 @@
    "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh"
   },
   {
-   "n": 74,
+   "n": 70,
    "name": {
     "ko": "aviability 항공편 현황 (QR1151, 12/3 15:40경 확인)",
     "en": "aviability flight status (QR1151, checked around 15:40, 3 Dec)",
@@ -2168,7 +2094,7 @@
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways"
   },
   {
-   "n": 75,
+   "n": 71,
    "name": {
     "ko": "FlightStats 항공편 현황 (QR1151, 11/15 15:40경 확인)",
     "en": "FlightStats flight status (QR1151, checked around 15:40, 15 Nov)",
@@ -2184,7 +2110,7 @@
    "url": "https://www.flightstats.com/v2/flight-tracker/QR/1151"
   },
   {
-   "n": 76,
+   "n": 72,
    "name": {
     "ko": "aviability 항공편 현황 (QR1157, 12/2 10:40경 확인)",
     "en": "aviability flight status (QR1157, checked around 10:40, 2 Dec)",
@@ -2200,7 +2126,7 @@
    "url": "https://aviability.com/en/flight/qr1157-qatar-airways"
   },
   {
-   "n": 77,
+   "n": 73,
    "date": "2026-11-15",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-forces-intercept-2-houthi-missiles-5-drones-targeting-saudi-arabia-3011963",
@@ -2216,7 +2142,7 @@
    }
   },
   {
-   "n": 78,
+   "n": 74,
    "date": "2026-11-15",
    "kind": "언론 보도",
    "url": "https://theprint.in/world/saudi-led-coalition-intercepts-missiles-towards-riyadh-drones-in-eastern-province/3099074/",
@@ -2232,7 +2158,7 @@
    }
   },
   {
-   "n": 79,
+   "n": 75,
    "date": "2026-11-15",
    "kind": "언론 보도",
    "name": {
@@ -2248,7 +2174,7 @@
    }
   },
   {
-   "n": 80,
+   "n": 76,
    "date": "2026-11-15",
    "kind": "언론 보도",
    "name": {
@@ -2264,7 +2190,7 @@
    }
   },
   {
-   "n": 81,
+   "n": 77,
    "name": {
     "ko": "데칸크로니클 (Deccan Chronicle, AFP 기사, 11/18)",
     "en": "Deccan Chronicle (AFP report, 18 Nov)",
@@ -2280,7 +2206,7 @@
    }
   },
   {
-   "n": 82,
+   "n": 78,
    "name": {
     "ko": "시아사트 (Siasat Daily, 11/18)",
     "en": "Siasat Daily (18 Nov)",
@@ -2296,7 +2222,7 @@
    }
   },
   {
-   "n": 83,
+   "n": 79,
    "name": {
     "ko": "알자지라 (Al Jazeera, 11/19)",
     "en": "Al Jazeera (19 Nov)",
@@ -2312,7 +2238,7 @@
    "url": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south"
   },
   {
-   "n": 84,
+   "n": 80,
    "date": "2026-11-20",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-led-coalition-says-intercepted-033321730.html",
@@ -2341,7 +2267,7 @@
     "en": "Published 20 Nov (Fri): Houthi military spokesman Yahya Saree said on X that Jeddah port and all Saudi Red Sea ports would become targets if Hodeidah port were struck, and warned airlines to avoid Saudi airspace, except near Makkah and Madinah, as it ‘will be the scene of our operations in the coming hours’. The coalition said it struck Hodeidah port’s operational capabilities. No airport closure or cancellations mentioned",
     "ar": "نُشر في 20 نوفمبر (الجمعة): هدّد المتحدث العسكري الحوثي يحيى سريع عبر منصة X بأن ميناء جدة وجميع الموانئ السعودية على البحر الأحمر ستصبح أهدافًا إذا قُصف ميناء الحديدة، وحذّر شركات الطيران من الأجواء السعودية باستثناء محيط مكة المكرمة والمدينة المنورة لأنها «ستكون مسرحًا لعملياتنا خلال الساعات المقبلة». وأعلن التحالف استهداف القدرات التشغيلية لميناء الحديدة. دون ذكر إغلاق مطارات أو إلغاء رحلات"
    },
-   "n": 85
+   "n": 81
   },
   {
    "date": "2026-11-20",
@@ -2357,10 +2283,10 @@
     "en": "Published 11:53 GMT on 20 Nov (Fri): Houthi spokesman Saree said ‘Jeddah port and all Saudi ports on the Red Sea coast’ would be targets if the coalition bombed Hodeidah port, urged port staff and nearby residents to evacuate immediately, and said Saudi airspace was ‘unsafe’ and would be an arena for operations in the coming hours (excluding airspace over Makkah and Madinah). No airline or airport reaction mentioned",
     "ar": "نُشر في 20 نوفمبر (الجمعة) الساعة 11:53 بتوقيت غرينتش: قال المتحدث الحوثي سريع إن «ميناء جدة وجميع الموانئ السعودية على ساحل البحر الأحمر» ستكون أهدافًا إذا قصف التحالف ميناء الحديدة، ودعا العاملين في الموانئ والسكان المجاورين إلى الإخلاء فورًا، وقال إن الأجواء السعودية «غير آمنة» وستكون ساحة للعمليات خلال الساعات المقبلة (باستثناء أجواء مكة المكرمة والمدينة المنورة). دون ذكر ردّ من شركات الطيران أو المطارات"
    },
-   "n": 86
+   "n": 82
   },
   {
-   "n": 87,
+   "n": 83,
    "date": "2026-11-21",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-intercept-3-houthi-ballistic-missiles-targeting-riyadh-3013264",
@@ -2376,7 +2302,7 @@
    }
   },
   {
-   "n": 88,
+   "n": 84,
    "name": {
     "ko": "아랍뉴스 (Arab News, 11/24 18:08)",
     "en": "Arab News (24 Nov, 18:08)",
@@ -2392,7 +2318,7 @@
    "url": "https://www.arabnews.pk/saudi-arabia/coalition-says-tower-in-riyadhs-financial-district-subjected-to-terrorist-attack-3007921"
   },
   {
-   "n": 89,
+   "n": 85,
    "kind": "언론 보도",
    "date": "2026-11-24",
    "url": "https://www.arabnews.com/saudi-arabia/11-injured-after-houthi-attack-on-tower-in-riyadhs-financial-district-3013857",
@@ -2408,7 +2334,7 @@
    }
   },
   {
-   "n": 90,
+   "n": 86,
    "kind": "언론 보도",
    "date": "2026-11-24",
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-civil-defence-says-11-injured-in-houthi-attack-on-financial-district-1.500759629",
@@ -2424,7 +2350,7 @@
    }
   },
   {
-   "n": 91,
+   "n": 87,
    "date": "2026-12-04",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1185-qatar-airways",
@@ -2440,7 +2366,7 @@
    }
   },
   {
-   "n": 92,
+   "n": 88,
    "date": "2026-11-25",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-target-jeddah-024339735.html",
@@ -2456,7 +2382,7 @@
    }
   },
   {
-   "n": 93,
+   "n": 89,
    "date": "2026-11-25",
    "kind": "언론 보도",
    "url": "https://www.aljazeera.com/news/2026/11/25/saudi-led-coalition-intercepts-houthi-attacks-after-hodeidah-strike",
@@ -2472,71 +2398,7 @@
    }
   },
   {
-   "n": 94,
-   "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 11/25)",
-    "en": "Anadolu Agency (25 Nov)",
-    "ar": "وكالة الأناضول (25 نوفمبر)"
-   },
-   "date": "2026-11-25",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/25(수) 게재: 연합군 대변인 투르키 알말리키 소장이 X 성명에서 후티 발사체가 지잔 항에 떨어져 경미한 피해가 났고 민간인 부상자는 없으며, 당국이 발사체 종류를 확인 중이라고 발표. 지잔 공항·항공편 영향 언급 없음",
-    "en": "Published Wed 25 Nov: coalition spokesman Maj. Gen. Turki al-Maliki said in a statement on X that a Houthi projectile landed at Jazan port, causing minor damage and no civilian injuries, and that authorities were working to identify the type of projectile. No mention of impact on Jazan airport or flights",
-    "ar": "نُشر الأربعاء 25 نوفمبر: أعلن المتحدث باسم التحالف اللواء تركي المالكي في بيان على منصة X أن مقذوفًا أطلقه الحوثيون سقط في ميناء جازان وأحدث أضرارًا طفيفة دون إصابات بين المدنيين، وأن الجهات المختصة تعمل على تحديد نوع المقذوف. لم يُذكر أي تأثير على مطار جازان أو الرحلات"
-   },
-   "url": "https://www.aa.com.tr/en/middle-east/houthi-projectile-hits-saudi-arabias-jazan-port-causes-minor-damage-coalition/4137807"
-  },
-  {
-   "n": 95,
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 11/25 16:56 UTC 게재)",
-    "en": "Arab News (published 16:56 UTC, 25 Nov)",
-    "ar": "عرب نيوز (نُشر 16:56 بالتوقيت العالمي، 25 نوفمبر)"
-   },
-   "date": "2026-11-25",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/25(수) 게재: 연합군은 후티 발사체가 지잔 항을 타격해 경미한 피해가 났다고 발표했고 피해에 관한 추가 세부 내용은 밝히지 않음. 민간인 사상자 보고 없음. 지잔 공항·항공편 영향 언급 없음",
-    "en": "Published Wed 25 Nov: the coalition said a Houthi projectile hit Jazan port, causing minor damage, and gave no further details of the damage. No civilian casualties were reported. No mention of impact on Jazan airport or flights",
-    "ar": "نُشر الأربعاء 25 نوفمبر: أعلن التحالف أن مقذوفًا حوثيًا أصاب ميناء جازان وأحدث أضرارًا طفيفة، ولم يقدّم تفاصيل إضافية عن الأضرار. ولم يُبلَّغ عن إصابات بين المدنيين. لم يُذكر أي تأثير على مطار جازان أو الرحلات"
-   },
-   "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-hits-saudi-arabias-jazan-port-coalition-says-3014031"
-  },
-  {
-   "n": 96,
-   "name": {
-    "ko": "타임스오브이스라엘 (Times of Israel, AFP 기사, 11/25)",
-    "en": "Times of Israel (AFP report, 25 Nov)",
-    "ar": "تايمز أوف إسرائيل (تقرير وكالة فرانس برس، 25 نوفمبر)"
-   },
-   "date": "2026-11-25",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/25(수) 라이브블로그 ‘6:51 pm’ 게재 표시(시간대 미표시), AFP: 연합군 대변인 투르키 알말리키가 X에서 후티 발사체가 지잔 항에 떨어졌으며 경미한 피해, 민간인 사상자 없음, 발사체 종류를 확인 중이라고 밝힘. 공항 영향 언급 없음",
-    "en": "Liveblog entry marked ‘6:51 pm’ on Wed 25 Nov (time zone not shown), AFP: coalition spokesman Turki al-Maliki wrote on X that a Houthi projectile fell on Jazan port, with minor damage and no civilian casualties, and that efforts were under way to determine the type of projectile. No airport impact mentioned",
-    "ar": "مدخل في مدوّنة مباشرة بتوقيت «6:51 مساءً» يوم الأربعاء 25 نوفمبر (دون ذكر المنطقة الزمنية)، وكالة فرانس برس: كتب المتحدث باسم التحالف تركي المالكي على منصة X أن مقذوفًا أطلقه الحوثيون سقط في ميناء جازان، مع أضرار طفيفة ودون إصابات بين المدنيين، وأن العمل جارٍ لتحديد نوع المقذوف. لم يُذكر أي تأثير على المطار"
-   },
-   "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthi-projectile-hit-jazan-port-no-injuries-reported"
-  },
-  {
-   "n": 97,
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 11/26 18:19)",
-    "en": "Arab News (26 Nov 18:19)",
-    "ar": "عرب نيوز (26 نوفمبر 18:19)"
-   },
-   "date": "2026-11-26",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/26(목) 18:19 게재(18:44 갱신): 연합군은 후티가 사우디 홍해 연안의 지잔 정유시설을 공격했다고 밝힌 직후 예멘 호데이다 항의 후티 미사일 시설을 타격했다고 발표. 정유시설 피해·사상자 언급 없음. 공항·항공편 영향 언급 없음",
-    "en": "Published Thu 26 Nov 18:19 (updated 18:44): the coalition said it struck the Houthi missile site at Yemen's Hodeidah port shortly after saying the Houthis had attacked the Jazan refinery on the Kingdom's Red Sea coast. No mention of refinery damage or casualties. No mention of airport or flight impact",
-    "ar": "نُشر الخميس 26 نوفمبر الساعة 18:19 (حُدّث 18:44): أعلن التحالف أنه استهدف موقع الصواريخ الحوثي في ميناء الحديدة باليمن بعد وقت قصير من إعلانه أن الحوثيين هاجموا مصفاة جازان على ساحل المملكة على البحر الأحمر. لم تُذكر أضرار في المصفاة أو إصابات، ولم يُذكر أي تأثير على المطار أو الرحلات"
-   },
-   "url": "https://www.arabnews.com/saudi-arabia/coalition-strikes-houthi-missile-site-after-attack-on-saudi-arabias-jazan-refinery-3014153"
-  },
-  {
-   "n": 98,
+   "n": 90,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 11/26 23:38 IST)",
     "en": "Reuters (via Devdiscourse, 26 Nov 23:38 IST)",
@@ -2552,7 +2414,7 @@
    "url": "https://www.devdiscourse.com/article/international/4012829-saudi-arabia-says-operations-at-refinery-in-jazan-halted-after-attack"
   },
   {
-   "n": 99,
+   "n": 91,
    "name": {
     "ko": "디스이즈베이루트 (This Is Beirut, 11/26 20:26 리야드 시각)",
     "en": "This Is Beirut (26 Nov 20:26 Riyadh time)",
@@ -2568,7 +2430,7 @@
    "url": "https://thisisbeirut.com.lb/news/politics/saudi-ministry-of-energy-attack-on-jazan-refinery-has-left-1-worker-dead-others-injured"
   },
   {
-   "n": 100,
+   "n": 92,
    "date": "2026-11-29",
    "kind": "언론 보도",
    "name": {
@@ -2584,7 +2446,7 @@
    }
   },
   {
-   "n": 101,
+   "n": 93,
    "name": {
     "ko": "알자지라 (Al Jazeera, 11/29 게재)",
     "en": "Al Jazeera (published 29 Nov)",
@@ -2600,7 +2462,7 @@
    "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
   },
   {
-   "n": 102,
+   "n": 94,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 11/29 게재·11/30 갱신)",
     "en": "Anadolu Agency (published 29 Nov, updated 30 Nov)",
@@ -2616,7 +2478,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-3-houthi-cruise-missiles-drone-in-western-saudi-arabia/4142374"
   },
   {
-   "n": 103,
+   "n": 95,
    "name": {
     "ko": "tafs.uz (11/30 02:05 우즈베키스탄 시각)",
     "en": "tafs.uz (30 Nov, 02:05 Uzbekistan time)",
@@ -2645,7 +2507,7 @@
     "en": "Quoting SPA (23:17 local time, 30 Nov): coalition spokesman Turki Al-Malki said a privately owned gas station in Khamis Mushait was targeted in an attempted Houthi drone attack, resulting in a limited fire without affecting the station’s operational capacity or causing any civilian injuries. No mention of airports or flights.",
     "ar": "نقلًا عن واس (23:17 بالتوقيت المحلي، 30 نوفمبر): أعلن المتحدث باسم التحالف تركي المالكي أن محطة غاز مملوكة للقطاع الخاص في خميس مشيط استُهدفت بمحاولة هجوم بطائرة مسيّرة حوثية، ما أسفر عن حريق محدود دون التأثير على القدرة التشغيلية للمحطة أو وقوع إصابات بين المدنيين. دون ذكر المطارات أو الرحلات."
    },
-   "n": 104
+   "n": 96
   },
   {
    "date": "2026-11-30",
@@ -2661,7 +2523,7 @@
     "en": "Published 22:40 on 30 Nov (time shown on site): coalition spokesman Turki Al-Maliki said an attempted Houthi drone attack on a gas station in Khamis Mushait, southwestern Saudi Arabia, caused a small fire but no injuries; the fire was limited and the station’s operations were not affected. No mention of airports or flights.",
     "ar": "نُشر الساعة 22:40 يوم 30 نوفمبر (التوقيت المعروض على الموقع): أعلن المتحدث باسم التحالف تركي المالكي أن محاولة هجوم حوثي بطائرة مسيّرة على محطة غاز في خميس مشيط جنوب غربي السعودية تسببت في حريق صغير دون إصابات، وأن الحريق كان محدودًا ولم تتأثر عمليات المحطة. دون ذكر المطارات أو الرحلات."
    },
-   "n": 105
+   "n": 97
   },
   {
    "date": "2026-11-30",
@@ -2677,10 +2539,10 @@
     "en": "Published 30 Nov: the coalition said a civilian gas station in Khamis Mushait was targeted in an attempted Houthi drone attack, causing a limited fire with no impact on the station’s operational capacity and no civilian injuries. No mention of airports or flights.",
     "ar": "نُشر في 30 نوفمبر: أعلن التحالف أن محطة غاز مدنية في خميس مشيط استُهدفت بمحاولة هجوم بطائرة مسيّرة حوثية، ما أدى إلى حريق محدود دون التأثير على القدرة التشغيلية للمحطة ودون إصابات بين المدنيين. دون ذكر المطارات أو الرحلات."
    },
-   "n": 106
+   "n": 98
   },
   {
-   "n": 107,
+   "n": 99,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 12/1 08:28 IST)",
     "en": "Reuters (via Devdiscourse, 08:28 IST, 1 Dec)",
@@ -2696,7 +2558,7 @@
    "url": "https://www.devdiscourse.com/article/international/4014328-saudi-led-coalition-says-it-intercepts-houthi-missiles-drones"
   },
   {
-   "n": 108,
+   "n": 100,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, UA.NEWS 인용 게재, 12/1 05:28)",
     "en": "Anadolu Agency (cited by UA.NEWS, 05:28, 1 Dec)",
@@ -2712,7 +2574,7 @@
    "url": "https://ua.news/en/dovkolo-svitu/saudivska-koalitsiia-zaiavila-pro-perekhoplennia-dvokh-raket-i-shesti-droniv-anadolu"
   },
   {
-   "n": 109,
+   "n": 101,
    "date": "2026-12-01",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/world/articles/houthi-strike-kills-60-yemeni-091719722.html",
@@ -2728,7 +2590,7 @@
    }
   },
   {
-   "n": 110,
+   "n": 102,
    "date": "2026-12-01",
    "kind": "언론 보도",
    "url": "https://al-ain.com/article/1796112801",
@@ -2744,7 +2606,7 @@
    }
   },
   {
-   "n": 111,
+   "n": 103,
    "name": {
     "ko": "신화통신 (Xinhua, 12/1 게재)",
     "en": "Xinhua (published 1 Dec)",
@@ -2760,7 +2622,7 @@
    "url": "https://english.news.cn/20261201/fe3852092bd84dc18b8b6b4b4506e31d/c.html"
   },
   {
-   "n": 112,
+   "n": 104,
    "name": {
     "ko": "디펜콘 레벨(Defcon Level, 사우디 국영통신(SPA) 인용, 12/1 14:10 UTC)",
     "en": "Defcon Level (citing the Saudi Press Agency (SPA), 14:10 UTC on 1 Dec)",
@@ -2776,7 +2638,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-01-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-five-uavs-in-eastern-region"
   },
   {
-   "n": 113,
+   "n": 105,
    "name": {
     "ko": "뉴스퀵(Newsquawk, StockNow 게재, 12/1 13:36 UTC)",
     "en": "Newsquawk (via StockNow, 13:36 UTC on 1 Dec)",
@@ -2792,7 +2654,7 @@
    "url": "https://stocknow.ai/en/breaking-news/tw60ueok7xfm9q2jfv9jrivw/saudi-led-coalition-announces-that-its-air-defences-intercepted-and-destroyed-fi"
   },
   {
-   "n": 114,
+   "n": 106,
    "name": {
     "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 12/2 09:22 UTC)",
     "en": "Saudi Press Agency (SPA) statement (as carried by Defcon Level, 09:22 UTC on 2 Dec)",
@@ -2808,7 +2670,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-uav-in-western-region"
   },
   {
-   "n": 115,
+   "n": 107,
    "name": {
     "ko": "뉴스퀵 (Newsquawk, 12/2 09:21 UTC)",
     "en": "Newsquawk (09:21 UTC on 2 Dec)",
@@ -2824,7 +2686,7 @@
    "url": "https://www.newsquawk.com/headlines/saudi-led-coalition-says-air-defenses-intercepted-and-destroyed-a-drone-in-the-western-region"
   },
   {
-   "n": 116,
+   "n": 108,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/2 15:26 게재·19:31 갱신)",
     "en": "Arab News (published 15:26, updated 19:31 on 2 Dec)",
@@ -2840,7 +2702,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3014898"
   },
   {
-   "n": 117,
+   "n": 109,
    "kind": "정부 발표",
    "date": "2026-12-02",
    "name": {
@@ -2856,7 +2718,7 @@
    }
   },
   {
-   "n": 118,
+   "n": 110,
    "name": {
     "ko": "DEFCON Level (사우디 국영통신 SPA 인용)",
     "en": "DEFCON Level (citing Saudi Press Agency)",
@@ -2872,7 +2734,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-led-coalition-cruise-missile-launched-by-houthi-group-toward-western-region-intercepted"
   },
   {
-   "n": 119,
+   "n": 111,
    "name": {
     "ko": "Middle East Eye",
     "en": "Middle East Eye",
@@ -2888,7 +2750,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-western"
   },
   {
-   "n": 120,
+   "n": 112,
    "kind": "정부 발표",
    "date": "2026-12-03",
    "url": "https://www.argaam.com/ar/article/articledetail/id/1958413",
@@ -2904,7 +2766,7 @@
    }
   },
   {
-   "n": 121,
+   "n": 113,
    "kind": "언론 보도",
    "date": "2026-12-03",
    "url": "https://theprint.in/world/four-injured-as-shrapnel-from-intercepted-houthi-missile-hits-riyadh-office-tower/3116120/",
@@ -2920,7 +2782,7 @@
    }
   },
   {
-   "n": 122,
+   "n": 114,
    "kind": "언론 보도",
    "date": "2026-12-03",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-intercepted-houthi-missile-falls-over-riyadh-office-tower",
@@ -2936,7 +2798,7 @@
    }
   },
   {
-   "n": 123,
+   "n": 115,
    "kind": "언론 보도",
    "date": "2026-12-03",
    "url": "https://gulfnews.com/world/gulf/saudi/four-injured-as-debris-from-intercepted-houthi-cruise-missile-hits-riyadh-office-tower-1.500769556",
@@ -2952,7 +2814,7 @@
    }
   },
   {
-   "n": 124,
+   "n": 116,
    "name": {
     "ko": "AP 통신 (WSB-TV 게재, 12/3 12:17 UTC)",
     "en": "Associated Press (published by WSB-TV, 12:17 UTC, 3 Dec)",
@@ -2968,7 +2830,7 @@
    "url": "https://www.wsbtv.com/news/world/least-4-syrian/RFONC4PGFA7RVM4IQQ2HEWB5KM/"
   },
   {
-   "n": 125,
+   "n": 117,
    "name": {
     "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 12/3 17:59 UTC)",
     "en": "Saudi Press Agency (SPA) statement (as carried by Defcon Level, 17:59 UTC on 3 Dec)",
@@ -2984,7 +2846,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-03-saudi-press-agency-saudi-led-coalition-uav-launched-by-houthi-militia-toward-southern-region-intercepted-destroyed"
   },
   {
-   "n": 126,
+   "n": 118,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/3 18:13 GMT)",
     "en": "Middle East Eye (18:13 GMT on 3 Dec)",
@@ -3000,7 +2862,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia"
   },
   {
-   "n": 127,
+   "n": 119,
    "name": {
     "ko": "뉴아랍 (The New Arab, 12/3 16:56 UTC)",
     "en": "The New Arab (3 Dec, 16:56 UTC)",
@@ -3016,7 +2878,7 @@
    "url": "https://newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
   },
   {
-   "n": 128,
+   "n": 120,
    "name": {
     "ko": "아나돌루 통신 (Anadolu Agency, 12/3)",
     "en": "Anadolu Agency (3 Dec)",
@@ -3032,7 +2894,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117"
   },
   {
-   "n": 129,
+   "n": 121,
    "date": "2026-12-03",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/world/gulf/saudi/syrias-navy-chief-killed-in-saudi-arabia-naval-exercise-accident-or-houthi-strike-1.500770554",
@@ -3048,7 +2910,7 @@
    }
   },
   {
-   "n": 130,
+   "n": 122,
    "date": "2026-12-04",
    "kind": "언론 보도",
    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008877162",
@@ -3064,7 +2926,7 @@
    }
   },
   {
-   "n": 131,
+   "n": 123,
    "date": "2026-12-04",
    "kind": "언론 보도",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-intercepted",
@@ -3080,7 +2942,7 @@
    }
   },
   {
-   "n": 132,
+   "n": 124,
    "date": "2026-12-04",
    "kind": "정부 발표",
    "url": "https://www.defconlevel.com/alert/2026-12-04-saudi-led-coalition-air-defenses-intercept-cruise-missile-launched-toward-riyadh-region",

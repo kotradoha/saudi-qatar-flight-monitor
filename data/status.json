@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:37:00+03:00",
+ "updated_at": "2026-12-05T09:50:00+03:00",
  "window_start": "2026-12-05",
  "pills": [
   {
@@ -1816,16 +1816,16 @@
   {
    "n": 54,
    "name": {
-    "ko": "aviability 항공편 현황 (QR1175, 12/4 09:40경 확인)",
-    "en": "aviability flight status (QR1175, checked around 09:40, 4 Dec)",
-    "ar": "حالة الرحلات على aviability (QR1175، تم التحقق نحو الساعة 09:40 يوم 4 ديسمبر)"
+    "ko": "aviability 항공편 현황 (QR1175, 12/5 09:40경 확인)",
+    "en": "aviability flight status (QR1175, checked around 09:40 on 5 Dec)",
+    "ar": "حالة الرحلات على aviability (QR1175، تم التحقق نحو الساعة 09:40 في 5 ديسمبر)"
    },
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 11/4~11/22 매일 ‘게이트 도착’(11/20 04:48·06:45, 11/21 04:47·07:14, 11/22 04:52·06:43 표시), 11/24 09:40경 확인 때 11/23(월) 편 ‘출도착 미확인(Departure and arrival unconfirmed)’(04:50·06:55 표시), 11/24·11/25 ‘예정’(04:50 출발·06:55 도착). 결항 표시 없음. 항공사 공식 발표 아님. 11/25 04:40경 확인 때 11/23 편은 여전히 ‘출도착 미확인’, 11/24(화) 편 ‘착륙(Landed)’(04:53·06:48 표시), 11/25·11/26 편 ‘예정’. 11/26 00:40경 확인 때 11/25(수) 편 ‘게이트 도착(Arrived at gate)’(05:06·07:00 표시), 11/26·11/27 편 ‘예정’. 11/27 01:40경 확인 때 11/26(목) 편 ‘게이트 도착’(04:47·06:51 표시), 11/27·11/28 편 ‘예정’. 11/29 01:40경 확인 때 11/27(금) 편 ‘게이트 도착’(04:49·06:44 표시), 11/28(토) 편 ‘게이트 도착’(05:10·07:19 표시), 11/29·11/30 편 ‘예정’. 항공사 공식 발표 아님. 11/30 08:40경 확인 때 11/27·11/28 편 ‘게이트 도착’, 11/29(일) 편 ‘게이트 도착(Arrived at gate)’(04:55·07:03 표시), 11/30·12/1 편 ‘예정’. 항공사 공식 발표 아님. 12/1 09:40경 확인 때 11/28~11/29 편 ‘게이트 도착’, 11/30(월) 편도 ‘게이트 도착’(04:44·06:51 표시)으로 표시해 Trip.com 미국판의 11/30 ‘도착’ 표시와 일치(2곳 기준). 항공사 공식 발표 아님. 12/2 10:40경 확인 때 11/30 편 ‘게이트 도착’, 12/1(화) 편도 ‘게이트 도착’(05:18·07:54 표시, 59분 늦은 도착), 12/2 편 ‘비행 중’ 표시. 항공사 공식 발표 아님. 12/3 06:40경 확인 때 11/30·12/1 편 ‘게이트 도착’, 12/2(수) 편도 ‘게이트 도착’(05:17·07:06 표시), 12/3(목) 편 ‘비행 중’(04:56·06:55 표시) 표시. 항공사 공식 발표 아님. 12/4 09:40경 확인 때 12/2·12/3(목)·12/4(금) 편 모두 ‘게이트 도착’(12/3 04:56·06:59, 12/4 04:58·06:58 표시), 12/5·12/6 편 ‘예정’. 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Madinah→Doha QR1175: every day from 4 to 22 Nov (including earlier checks) shown as ‘Arrived at gate’ (20 Nov 04:48 and 06:45, 21 Nov 04:47 and 07:14, 22 Nov 04:52 and 06:43 shown); at the check around 09:40 on 24 Nov, the Mon 23 Nov flight shown as ‘Departure and arrival unconfirmed’ (04:50 and 06:55 shown); 24 and 25 Nov ‘Planned’ (dep. 04:50, arr. 06:55). No cancellations shown. Not an official airline announcement. When checked around 04:40 on 25 Nov, the 23 Nov flight was still ‘Departure and arrival unconfirmed’, the 24 Nov (Tue) flight ‘Landed’ (04:53 and 06:48 shown), and the 25 and 26 Nov flights ‘Planned’. When checked around 00:40 on 26 Nov, the 25 Nov (Wed) flight was shown as ‘Arrived at gate’ (05:06 and 07:00 shown), and the 26 and 27 Nov flights as ‘Planned’. When checked around 01:40 on 27 Nov, the Thu 26 Nov flight was shown as ‘Arrived at gate’ (04:47 and 06:51 shown), and the 27 and 28 Nov flights as ‘Planned’. When checked around 01:40 on 29 Nov, the Fri 27 Nov flight was shown as ‘Arrived at gate’ (04:49 and 06:44 shown), the Sat 28 Nov flight as ‘Arrived at gate’ (05:10 and 07:19 shown), and the 29 and 30 Nov flights as ‘Planned’. Not an official airline announcement. When checked around 08:40 on 30 Nov: the 27 and 28 Nov flights ‘Arrived at gate’, the Sun 29 Nov flight ‘Arrived at gate’ (04:55 and 07:03 shown), and the 30 Nov and 1 Dec flights ‘Planned’. Not an official airline announcement. When checked around 09:40 on 1 Dec: the 28 and 29 Nov flights ‘Arrived at gate’, and the Mon 30 Nov flight also ‘Arrived at gate’ (04:44 and 06:51 shown), matching the ‘Arrived’ status on the US edition of Trip.com for 30 Nov (two sites). Not an official airline announcement. When checked around 10:40 on 2 Dec, the 30 Nov flight was shown as “Arrived at gate”, the 1 Dec (Tue) flight also as “Arrived at gate” (05:18 and 07:54 shown, arriving 59 minutes late), and the 2 Dec flight as “Airborne”. Not an official airline announcement. When checked around 06:40 on 3 Dec, the 30 Nov and 1 Dec flights were shown as “Arrived at gate”, the 2 Dec (Wed) flight also as “Arrived at gate” (05:17 and 07:06 shown), and the 3 Dec (Thu) flight as “Airborne” (04:56 and 06:55 shown). Not an official airline announcement. When checked around 09:40 on 4 Dec, the 2 Dec, 3 Dec (Thu) and 4 Dec (Fri) flights were all shown as “Arrived at gate” (3 Dec 04:56 and 06:59, 4 Dec 04:58 and 06:58 shown), and the 5 and 6 Dec flights as “Planned”. Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: تظهر «وصلت إلى البوابة» يوميًا من 4 إلى 22 نوفمبر (بما في ذلك عمليات تحقق سابقة؛ 20 نوفمبر 04:48 و06:45، و21 نوفمبر 04:47 و07:14، و22 نوفمبر 04:52 و06:43)، وعند التحقق نحو الساعة 09:40 يوم 24 نوفمبر ظهرت رحلة الاثنين 23 نوفمبر بحالة «لم تُؤكَّد مغادرتها ووصولها» (04:50 و06:55)، ورحلتا 24 و25 نوفمبر «مخطَّطتان» (المغادرة 04:50 والوصول 06:55). لا تظهر أي إلغاءات. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 04:40 يوم 25 نوفمبر، ظلّت رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، وظهرت رحلة 24 نوفمبر (الثلاثاء) بحالة «هبطت» (04:53 و06:48)، ورحلتا 25 و26 نوفمبر بحالة «مخطط لها». وعند التحقق نحو الساعة 00:40 يوم 26 نوفمبر، ظهرت رحلة 25 نوفمبر (الأربعاء) بحالة «وصلت إلى البوابة» (05:06 و07:00)، ورحلتا 26 و27 نوفمبر بحالة «مخطط لها». وعند التحقق نحو الساعة 01:40 يوم 27 نوفمبر، ظهرت رحلة الخميس 26 نوفمبر بحالة «وصلت إلى البوابة» (يظهر 04:47 و06:51)، ورحلتا 27 و28 نوفمبر بحالة «مخطط لها». وعند التحقق نحو الساعة 01:40 يوم 29 نوفمبر، ظهرت رحلة الجمعة 27 نوفمبر بحالة «وصلت إلى البوابة» (يظهر 04:49 و06:44)، ورحلة السبت 28 نوفمبر بحالة «وصلت إلى البوابة» (يظهر 05:10 و07:19)، ورحلتا 29 و30 نوفمبر بحالة «مخطط لها». ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 08:40 يوم 30 نوفمبر: رحلتا 27 و28 نوفمبر «وصلت إلى البوابة»، ورحلة الأحد 29 نوفمبر «وصلت إلى البوابة» (Arrived at gate) (يظهر 04:55 و07:03)، ورحلتا 30 نوفمبر و1 ديسمبر «مخطط لها». ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 09:40 يوم 1 ديسمبر: رحلتا 28 و29 نوفمبر «وصلت إلى البوابة»، ورحلة الاثنين 30 نوفمبر أيضًا «وصلت إلى البوابة» (يظهر 04:44 و06:51)، بما يتطابق مع حالة «وصلت» لرحلة 30 نوفمبر في النسخة الأمريكية من Trip.com (وفق موقعين). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 10:40 يوم 2 ديسمبر، ظهرت رحلة 30 نوفمبر بحالة «وصلت إلى البوابة»، ورحلة 1 ديسمبر (الثلاثاء) أيضًا بحالة «وصلت إلى البوابة» (الساعتان 05:18 و07:54، بوصول متأخر 59 دقيقة)، ورحلة 2 ديسمبر بحالة «في الجو». ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 06:40 يوم 3 ديسمبر، ظهرت رحلتا 30 نوفمبر و1 ديسمبر بحالة «وصلت إلى البوابة»، ورحلة 2 ديسمبر (الأربعاء) أيضًا بحالة «وصلت إلى البوابة» (الساعتان 05:17 و07:06)، ورحلة 3 ديسمبر (الخميس) بحالة «في الجو» (الساعتان 04:56 و06:55). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 09:40 يوم 4 ديسمبر، ظهرت رحلات 2 ديسمبر و3 ديسمبر (الخميس) و4 ديسمبر (الجمعة) جميعها بحالة «وصلت إلى البوابة» (3 ديسمبر 04:56 و06:59، و4 ديسمبر 04:58 و06:58)، ورحلتا 5 و6 ديسمبر بحالة «مخطط لها». ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 11/4~11/22, 11/24~12/5 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(12/5(토) 편 04:51·06:51 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시. 12/6·12/7 편 ‘예정’(04:50 출발·06:55 도착). 결항 표시 없음. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, the 4–22 Nov and 24 Nov–5 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (5 Dec (Sat) flight: 04:51 and 06:51 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’. The 6 and 7 Dec flights are shown as ‘Planned’ (04:50 departure, 06:55 arrival). No cancellation shown. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت الرحلات من 4 إلى 22 نوفمبر ومن 24 نوفمبر إلى 5 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (رحلة 5 ديسمبر (السبت): 04:51 و06:51 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول». وتظهر رحلتا 6 و7 ديسمبر بحالة «مخطط لها» (إقلاع 04:50 ووصول 06:55). لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
@@ -1864,18 +1864,18 @@
   {
    "n": 57,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/5 07:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 07:40 on 5 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 07:40 في 5 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/5 09:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 09:40 on 5 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 09:40 في 5 ديسمبر)"
    },
    "date": "2026-12-05",
    "kind": "항공사 공지",
    "what": {
-    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/5 07:40경 en 페이지에서 재확인): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, en-pl 페이지판은 리야드·담맘만 표기)이 번갈아 표시되며, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en page around 07:40 on 5 Dec): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; the en-pl page’s version lists only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحة en نحو الساعة 07:40 يوم 5 ديسمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر نسخة صفحة en-pl على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/5 09:40경 en-sg 페이지에서 재확인): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, en-pl 페이지판은 리야드·담맘만 표기)이 번갈아 표시되며, 더 새 버전이 있어 지난 버전으로 판단(12/5 09:40경 en 페이지도 10/12 버전 표시). 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en-sg page around 09:40 on 5 Dec): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; the en-pl page’s version lists only Riyadh and Dammam), judged outdated because a newer version exists (the en page also showed the 12 Oct version around 09:40 on 5 Dec). Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحة en-sg نحو الساعة 09:40 يوم 5 ديسمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر نسخة صفحة en-pl على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث (وعرضت صفحة en أيضًا نسخة 12 أكتوبر نحو الساعة 09:40 يوم 5 ديسمبر). ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
-   "url": "https://www.qatarairways.com/en/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en-sg/travel-alerts.html"
   },
   {
    "n": 58,
@@ -2343,18 +2343,18 @@
   },
   {
    "n": 87,
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1185-qatar-airways",
    "name": {
-    "ko": "aviability 항공편 현황 (QR1185, 12/4 12:40경 확인)",
-    "en": "aviability flight status (QR1185, checked around 12:40 on 4 Dec)",
-    "ar": "حالة الرحلات على aviability (QR1185، تم التحقق نحو الساعة 12:40 في 4 ديسمبر)"
+    "ko": "aviability 항공편 현황 (QR1185, 12/5 09:40경 확인)",
+    "en": "aviability flight status (QR1185, checked around 09:40 on 5 Dec)",
+    "ar": "حالة الرحلات على aviability (QR1185، تم التحقق نحو الساعة 09:40 في 5 ديسمبر)"
    },
    "what": {
-    "ko": "카타르항공 제다→도하 QR1185: 이전 확인 포함 11/22, 11/24~12/4 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(12/4(금) 편 05:14·07:22 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시(같은 편을 Trip.com은 ‘도착’으로 표시해 엇갈림). 12/5·12/6 편 ‘예정’(05:10 출발·07:30 도착). 결항 표시 없음. 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Jeddah→Doha QR1185: including earlier checks, the 22 Nov and 24 Nov–4 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (4 Dec (Fri) flight: 05:14 and 07:22 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’ (Trip.com shows the same flight as ‘Arrived’, so sources differ). The 5 and 6 Dec flights are shown as ‘Planned’ (05:10 departure, 07:30 arrival). No cancellation shown. Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1185 من جدة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت رحلة 22 نوفمبر والرحلات من 24 نوفمبر إلى 4 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (رحلة 4 ديسمبر (الجمعة): 05:14 و07:22 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول» (ويعرض Trip.com الرحلة نفسها بحالة «وصلت»، فالمصادر متباينة). وتظهر رحلتا 5 و6 ديسمبر بحالة «مخطط لها» (إقلاع 05:10 ووصول 07:30). لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 제다→도하 QR1185: 이전 확인 포함 11/22, 11/24~12/5 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(12/5(토) 편 05:25·07:29 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시(같은 편을 Trip.com은 ‘도착’으로 표시해 엇갈림). 12/6·12/7 편 ‘예정’(05:10 출발·07:30 도착). 결항 표시 없음. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Jeddah→Doha QR1185: including earlier checks, the 22 Nov and 24 Nov–5 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (5 Dec (Sat) flight: 05:25 and 07:29 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’ (Trip.com shows the same flight as ‘Arrived’, so sources differ). The 6 and 7 Dec flights are shown as ‘Planned’ (05:10 departure, 07:30 arrival). No cancellation shown. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1185 من جدة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت رحلة 22 نوفمبر والرحلات من 24 نوفمبر إلى 5 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (رحلة 5 ديسمبر (السبت): 05:25 و07:29 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول» (ويعرض Trip.com الرحلة نفسها بحالة «وصلت»، فالمصادر متباينة). وتظهر رحلتا 6 و7 ديسمبر بحالة «مخطط لها» (إقلاع 05:10 ووصول 07:30). لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
    }
   },
   {

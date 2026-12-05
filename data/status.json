@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-05T11:40:00+03:00",
+ "updated_at": "2026-12-05T12:40:00+03:00",
  "window_start": "2026-12-05",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>12/5(토) 지잔 지역 파라산 항 피격</b>: 후티 탄도미사일이 홍해 파라산 항의 해상 부두에 맞아 제한적 피해가 났고 부상자는 없음 (연합군 발표, 공항·항공편 영향 언급 없음)",
+    "en": "<b>5 Dec (Sat): Farasan port (Jazan region) hit</b>: a Houthi ballistic missile struck the marine pier at Farasan port on the Red Sea, causing limited damage and no injuries (coalition statement; no mention of airport or flight impact)",
+    "ar": "<b>5 ديسمبر (السبت): إصابة ميناء فرسان (منطقة جازان)</b>: أصاب صاروخ باليستي حوثي الرصيف البحري في ميناء فرسان على البحر الأحمر، ما تسبب في أضرار محدودة دون إصابات (بيان التحالف، دون ذكر أي تأثير على المطار أو الرحلات)"
+   },
+   "refs": [
+    127,
+    128
+   ]
+  },
   {
    "text": {
     "ko": "<b>12/3(목) 사우디 해군 기지에서 시리아 장교 4명 사망</b>: 시리아 해군 사령관 등 장교 4명이 사우디 해군 기지(위치 미발표)에서 숨지고 다른 이들이 다쳤으며, 시리아 국방장관이 X에서 사망을 확인하고 시리아 국방부는 합동훈련 중 사고로 설명했고, 사우디 국방부는 부상자 치료와 공동조사위원회 구성을 발표. 로이터·AP는 시리아 관리 등을 인용해 후티 공격 때문이라고 보도했고 후티 측도 공격을 주장해(후티 측 주장, 확인되지 않음) 엇갈림 (공항·항공편 영향 언급 없음)",
@@ -881,9 +892,9 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 요격·경보가 이어지고 있음(최근 12/2 지잔 지역을 향한 후티 탄도미사일 1발 요격, 연합군 발표, 피해 언급 없음) · 11/26 지잔 정유시설이 공중 발사체 공격을 받아 근로자 1명이 숨지고 여러 명이 다침(사우디 에너지부 발표), 공항 영향 언급 없음",
-    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · interceptions and alerts are continuing (most recently, a Houthi ballistic missile launched toward the Jazan region was intercepted on 2 Dec, coalition statement, no damage mentioned) · on 26 Nov an aerial projectile strike on the Jazan refinery killed 1 worker and injured several (Saudi Ministry of Energy statement); no mention of airport impact",
-    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل عمليات الاعتراض والإنذارات (آخرها اعتراض صاروخ باليستي حوثي أُطلق باتجاه منطقة جازان في 2 ديسمبر، بيان التحالف، دون ذكر أضرار) · في 26 نوفمبر أسفر هجوم بمقذوف جوي على مصفاة جازان عن وفاة عامل واحد وإصابة عدد من العمال (بيان وزارة الطاقة السعودية)؛ دون ذكر أي تأثير على المطار"
+    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/5 파라산 항 부두가 후티 탄도미사일에 맞아 제한적 피해, 부상자 없음; 12/2 지잔 지역을 향한 후티 탄도미사일 1발 요격; 모두 연합군 발표, 공항 영향 언급 없음) · 11/26 지잔 정유시설이 공중 발사체 공격을 받아 근로자 1명이 숨지고 여러 명이 다침(사우디 에너지부 발표), 공항 영향 언급 없음",
+    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 5 Dec a Houthi ballistic missile hit the marine pier at Farasan port, causing limited damage and no injuries; on 2 Dec a Houthi ballistic missile launched toward the Jazan region was intercepted; both coalition statements, no mention of airport impact) · on 26 Nov an aerial projectile strike on the Jazan refinery killed 1 worker and injured several (Saudi Ministry of Energy statement); no mention of airport impact",
+    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها إصابة رصيف ميناء فرسان بصاروخ باليستي حوثي في 5 ديسمبر، ما تسبب في أضرار محدودة دون إصابات؛ واعتراض صاروخ باليستي حوثي أُطلق باتجاه منطقة جازان في 2 ديسمبر؛ وكلاهما وفق بيان التحالف، دون ذكر أي تأثير على المطار) · في 26 نوفمبر أسفر هجوم بمقذوف جوي على مصفاة جازان عن وفاة عامل واحد وإصابة عدد من العمال (بيان وزارة الطاقة السعودية)؛ دون ذكر أي تأثير على المطار"
    },
    "refs": [
     4,
@@ -892,7 +903,9 @@
     90,
     91,
     108,
-    109
+    109,
+    127,
+    128
    ]
   },
   {
@@ -1864,18 +1877,18 @@
   {
    "n": 57,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/5 11:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 11:40 on 5 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 11:40 في 5 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/5 12:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 12:40 on 5 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 12:40 في 5 ديسمبر)"
    },
    "date": "2026-12-05",
    "kind": "항공사 공지",
    "what": {
-    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/5 11:40경 en 페이지에서 재확인): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, en-pl·en-id 페이지판은 리야드·담맘만 표기)이 번갈아 표시되며, 더 새 버전이 있어 지난 버전으로 판단(12/5 10:40경 en-id 페이지는 10/12 버전 표시, en-sg 페이지에는 사우디 공지 미표시). 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en page around 11:40 on 5 Dec): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; the en-pl and en-id pages’ versions list only Riyadh and Dammam), judged outdated because a newer version exists (around 10:40 on 5 Dec the en-id page showed the 12 Oct version, and the en-sg page showed no Saudi alert). Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحة en نحو الساعة 11:40 يوم 5 ديسمبر): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر نسختا صفحتي en-pl وen-id على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث (نحو الساعة 10:40 يوم 5 ديسمبر عرضت صفحة en-id نسخة 12 أكتوبر، ولم تعرض صفحة en-sg أي تنبيه بشأن السعودية). ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "최신 버전(최종 갱신 ‘11/15 16:54(도하)’, 12/5 12:40경 en-za 페이지에서 재확인, 같은 시각 en 페이지는 10/12 버전 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 11/13 이후 일부 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, en-pl·en-id 페이지판은 리야드·담맘만 표기)이 번갈아 표시되며, 더 새 버전이 있어 지난 버전으로 판단(12/5 10:40경 en-id 페이지는 10/12 버전 표시, en-sg 페이지에는 사우디 공지 미표시). 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version (last updated ‘15 Nov 16:54 (Doha)’, rechecked on the en-za page around 12:40 on 5 Dec; the en page showed the 12 Oct version at the same time): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Since 13 Nov, some pages have alternately shown an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; the en-pl and en-id pages’ versions list only Riyadh and Dammam), judged outdated because a newer version exists (around 10:40 on 5 Dec the en-id page showed the 12 Oct version, and the en-sg page showed no Saudi alert). Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»، وأُعيد التحقق منها على صفحة en-za نحو الساعة 12:40 يوم 5 ديسمبر، فيما عرضت صفحة en نسخة 12 أكتوبر في الوقت نفسه): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. ومنذ 13 نوفمبر تعرض بعض الصفحات بالتناوب نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر نسختا صفحتي en-pl وen-id على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث (نحو الساعة 10:40 يوم 5 ديسمبر عرضت صفحة en-id نسخة 12 أكتوبر، ولم تعرض صفحة en-sg أي تنبيه بشأن السعودية). ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
-   "url": "https://www.qatarairways.com/en/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en-za/travel-alerts.html"
   },
   {
    "n": 58,
@@ -2979,6 +2992,38 @@
     "ko": "12/5(토) 게재: 연합군 대변인 투르키 알말리키가 X에서 후티가 리야드 지역을 향해 발사한 드론 1기를 토요일 요격·파괴했고, 그 하루 전 같은 지역을 향한 탄도미사일 1발도 요격했다고 발표. 추가 세부 내용 없음. 피해·사상자·공항·항공편 언급 없음.",
     "en": "Published 5 Dec (Sat): coalition spokesman Turki Al-Maliki announced on X that a drone launched by the Houthis toward the Riyadh region was intercepted and destroyed on Saturday, a day after a ballistic missile fired at the same area was intercepted. No further details. No mention of damage, casualties, the airport or flights.",
     "ar": "نُشر يوم السبت 5 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي عبر منصة X اعتراض طائرة مسيّرة أطلقها الحوثيون نحو منطقة الرياض وتدميرها يوم السبت، بعد يوم من اعتراض صاروخ باليستي أُطلق نحو المنطقة نفسها. دون تفاصيل إضافية، ودون ذكر أضرار أو إصابات أو المطار أو الرحلات."
+   }
+  },
+  {
+   "n": 127,
+   "date": "2026-12-05",
+   "kind": "언론 보도",
+   "url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
+   "name": {
+    "ko": "아랍뉴스 (Arab News, 12/5 04:39 UTC 게재·갱신)",
+    "en": "Arab News (5 Dec, published 04:39 UTC, updated)",
+    "ar": "عرب نيوز (5 ديسمبر، نُشر 04:39 بتوقيت غرينتش ثم حُدِّث)"
+   },
+   "what": {
+    "ko": "12/5(토) 게재: 연합군 대변인 투르키 알말리키가 후티 탄도미사일이 홍해 연안 파라산 항의 해상 부두를 공격해 제한적 피해가 났고 부상자는 없다고 발표. 같은 발표에서 리야드 지역을 향한 탄도미사일 1발과 수도를 노린 드론 1기 요격도 밝힘. 공항·항공편 언급 없음.",
+    "en": "Published 5 Dec (Sat): coalition spokesman Turki Al-Maliki said a Houthi ballistic missile attacked the marine pier at Farasan port off the Red Sea coast, causing limited damage and no injuries. He also announced the interception of a ballistic missile fired toward the Riyadh area and a drone targeting the capital. No mention of airports or flights.",
+    "ar": "نُشر يوم السبت 5 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي أن صاروخًا باليستيًا حوثيًا استهدف الرصيف البحري في ميناء فرسان قبالة ساحل البحر الأحمر، ما تسبب في أضرار محدودة دون إصابات. كما أعلن اعتراض صاروخ باليستي أُطلق نحو منطقة الرياض وطائرة مسيّرة استهدفت العاصمة. دون ذكر المطارات أو الرحلات."
+   }
+  },
+  {
+   "n": 128,
+   "date": "2026-12-05",
+   "kind": "언론 보도",
+   "url": "https://www.devdiscourse.com/article/international/4017052-saudi-led-coalition-says-houthis-attacked-farasan-port-pier-with-ballistic-missile",
+   "name": {
+    "ko": "로이터 (Reuters, Devdiscourse 게재, 12/5 14:16 IST)",
+    "en": "Reuters (via Devdiscourse, 5 Dec 14:16 IST)",
+    "ar": "رويترز (عبر Devdiscourse، 5 ديسمبر 14:16 بتوقيت الهند)"
+   },
+   "what": {
+    "ko": "12/5(토) 게재: 연합군이 후티가 탄도미사일로 홍해 연안 파라산 항의 해상 부두를 공격했으며 피해는 제한적이고 부상자는 없다고 발표. 공항 언급 없음.",
+    "en": "Published 5 Dec (Sat): the coalition said the Houthis attacked the marine pier at Farasan port off the Red Sea coast with a ballistic missile; damage was limited and there were no injuries. No mention of airports.",
+    "ar": "نُشر يوم السبت 5 ديسمبر: أعلن التحالف أن الحوثيين هاجموا الرصيف البحري في ميناء فرسان قبالة ساحل البحر الأحمر بصاروخ باليستي، وأن الأضرار محدودة ولا إصابات. دون ذكر المطارات."
    }
   }
  ]

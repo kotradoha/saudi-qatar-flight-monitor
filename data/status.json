@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T05:40:00+03:00",
+ "updated_at": "2026-12-06T06:40:00+03:00",
  "window_start": "2026-12-06",
  "pills": [
   {
@@ -9,8 +9,8 @@
     "ar": "<b>5 ديسمبر (السبت): إصابة ميناء فرسان (منطقة جازان)</b>: أصاب صاروخ باليستي حوثي الرصيف البحري في ميناء فرسان على البحر الأحمر، ما تسبب في أضرار محدودة دون إصابات (بيان التحالف، دون ذكر أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
-    118,
-    119
+    112,
+    113
    ]
   },
   {
@@ -78,16 +78,16 @@
     85,
     86,
     92,
-    112,
-    113,
-    114,
-    115,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
     116,
     117,
-    122,
-    123,
-    124,
-    125
+    118,
+    119
    ]
   },
   {
@@ -118,8 +118,8 @@
     93,
     94,
     95,
-    110,
-    111
+    104,
+    105
    ]
   },
   {
@@ -144,10 +144,10 @@
     72,
     73,
     74,
-    99,
-    100,
-    104,
-    105
+    96,
+    97,
+    98,
+    99
    ]
   },
   {
@@ -208,8 +208,8 @@
     93,
     94,
     95,
-    110,
-    111
+    104,
+    105
    ]
   },
   {
@@ -249,10 +249,10 @@
     52,
     54,
     57,
-    106,
-    107,
-    110,
-    111
+    100,
+    101,
+    104,
+    105
    ]
   },
   {
@@ -301,10 +301,10 @@
     72,
     73,
     74,
-    99,
-    100,
-    104,
-    105
+    96,
+    97,
+    98,
+    99
    ]
   },
   {
@@ -435,16 +435,16 @@
     85,
     86,
     92,
-    112,
-    113,
-    114,
-    115,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
     116,
     117,
-    122,
-    123,
-    124,
-    125
+    118,
+    119
    ]
   },
   {
@@ -471,21 +471,15 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/5 남부 지역을 향한 드론 1기 요격, 연합군 발표, 피해 언급 없음). 11/30 후티 드론 공격 시도로 카미스무샤이트의 민간 가스충전소에 제한적인 화재(부상자 없음, 연합군 발표, 공항 영향 언급 없음). 11/30 밤 아시르 지역 국경 마을 알투와일라의 예멘 정부군 기지가 후티 미사일 공격을 받아 사상자가 났으며, 사망자 수는 보도마다 엇갈림(AFP 60명, 신화통신 최소 10명; 두 보도 모두 예멘군 소식통 인용, 사우디·연합군 확인 없음, 공항 영향 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 5 Dec one drone heading toward the Southern Region was intercepted, according to the coalition; no damage mentioned). On 30 Nov an attempted Houthi drone attack caused a limited fire at a civilian gas station in Khamis Mushait (no injuries, according to the coalition; no airport impact mentioned). On the night of 30 Nov, a Houthi missile attack hit a base of Yemeni government forces in the border village of Al-Thuwaylah in the Asir region, causing casualties; reported death tolls differ (AFP: 60; Xinhua: at least 10; both reports cite Yemeni military sources; no Saudi or coalition confirmation; no airport impact mentioned).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 5 ديسمبر اعتراض طائرة مسيّرة واحدة باتجاه المنطقة الجنوبية، وفق التحالف، دون ذكر أضرار). وفي 30 نوفمبر تسببت محاولة هجوم حوثي بطائرة مسيّرة في حريق محدود بمحطة غاز مدنية في خميس مشيط (دون إصابات، وفق التحالف، ودون ذكر أي تأثير على المطار). وفي ليل 30 نوفمبر أصاب هجوم صاروخي حوثي قاعدة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير، ما أسفر عن سقوط قتلى وجرحى، وتتباين حصيلة القتلى بين التقارير (وكالة فرانس برس: 60؛ وكالة شينخوا: 10 على الأقل؛ نقل التقريران عن مصادر عسكرية يمنية، دون تأكيد سعودي أو من التحالف، ودون ذكر أي تأثير على المطار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/5 남부 지역을 향한 드론 1기 요격, 연합군 발표, 피해 언급 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 5 Dec one drone heading toward the Southern Region was intercepted, according to the coalition; no damage mentioned).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 5 ديسمبر اعتراض طائرة مسيّرة واحدة باتجاه المنطقة الجنوبية، وفق التحالف، دون ذكر أضرار)."
    },
    "refs": [
     57,
     80,
-    96,
-    97,
-    98,
-    101,
-    102,
-    103,
-    120,
-    121
+    114,
+    115
    ]
   }
  ],
@@ -890,10 +884,10 @@
     80,
     90,
     91,
-    108,
-    109,
-    118,
-    119
+    102,
+    103,
+    112,
+    113
    ]
   },
   {
@@ -1865,16 +1859,16 @@
   {
    "n": 57,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/6 05:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 05:40 on 6 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:40 في 6 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/6 06:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:40 on 6 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:40 في 6 ديسمبر)"
    },
    "date": "2026-12-06",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/6 05:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 16:54(도하)’): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 05:40 on 6 Dec (last updated ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 05:40 يوم 6 ديسمبر (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/6 06:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 16:54(도하)’): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 06:40 on 6 Dec (last updated ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 06:40 يوم 6 ديسمبر (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2487,55 +2481,7 @@
    "url": "https://tafs.uz/en/2026/11/30/saudi-led-coalition-says-it-intercepted-three-cruise-missiles-and-a-houthi-drone"
   },
   {
-   "date": "2026-11-30",
-   "kind": "정부 발표",
-   "url": "https://www.defconlevel.com/alert/2026-11-30-saudi-press-agency-saudi-led-coalition-gas-station-in-khamis-mushait-targeted-in-attempted-uav-attack-by-houthi-militia",
-   "name": {
-    "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 11/30 20:17 GMT)",
-    "en": "Saudi Press Agency (SPA) statement (quoted by Defcon Level, 30 Nov, 20:17 GMT)",
-    "ar": "بيان وكالة الأنباء السعودية (واس) (نقلًا عن Defcon Level، 30 نوفمبر، 20:17 بتوقيت غرينتش)"
-   },
-   "what": {
-    "ko": "SPA(11/30 23:17 현지 시각) 인용: 연합군 대변인 투르키 알말리키가 카미스무샤이트의 민간 소유 가스충전소가 후티 드론 공격 시도의 표적이 돼 제한적인 화재가 났으나 충전소 운영 능력에 영향이 없고 민간인 부상자도 없다고 발표. 공항·항공편 언급 없음.",
-    "en": "Quoting SPA (23:17 local time, 30 Nov): coalition spokesman Turki Al-Malki said a privately owned gas station in Khamis Mushait was targeted in an attempted Houthi drone attack, resulting in a limited fire without affecting the station’s operational capacity or causing any civilian injuries. No mention of airports or flights.",
-    "ar": "نقلًا عن واس (23:17 بالتوقيت المحلي، 30 نوفمبر): أعلن المتحدث باسم التحالف تركي المالكي أن محطة غاز مملوكة للقطاع الخاص في خميس مشيط استُهدفت بمحاولة هجوم بطائرة مسيّرة حوثية، ما أسفر عن حريق محدود دون التأثير على القدرة التشغيلية للمحطة أو وقوع إصابات بين المدنيين. دون ذكر المطارات أو الرحلات."
-   },
-   "n": 96
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "언론 보도",
-   "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-station-3014662",
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 11/30 22:40 게재·23:19 갱신)",
-    "en": "Arab News (30 Nov, published 22:40, updated 23:19)",
-    "ar": "عرب نيوز (Arab News، 30 نوفمبر، نُشر 22:40 وحُدّث 23:19)"
-   },
-   "what": {
-    "ko": "11/30(월) 22:40 게재(사이트 표시 시각): 연합군 대변인 투르키 알말리키가 사우디 남서부 카미스무샤이트의 가스충전소에 대한 후티 드론 공격 시도로 소규모 화재가 났으나 부상자는 없고, 화재는 제한적이었으며 충전소 운영에 영향이 없다고 발표. 공항·항공편 언급 없음.",
-    "en": "Published 22:40 on 30 Nov (time shown on site): coalition spokesman Turki Al-Maliki said an attempted Houthi drone attack on a gas station in Khamis Mushait, southwestern Saudi Arabia, caused a small fire but no injuries; the fire was limited and the station’s operations were not affected. No mention of airports or flights.",
-    "ar": "نُشر الساعة 22:40 يوم 30 نوفمبر (التوقيت المعروض على الموقع): أعلن المتحدث باسم التحالف تركي المالكي أن محاولة هجوم حوثي بطائرة مسيّرة على محطة غاز في خميس مشيط جنوب غربي السعودية تسببت في حريق صغير دون إصابات، وأن الحريق كان محدودًا ولم تتأثر عمليات المحطة. دون ذكر المطارات أو الرحلات."
-   },
-   "n": 97
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "언론 보도",
-   "url": "https://sabq.org/en/article/coalition-civilian-gas-station-in-khamis-mushait-targeted-in-attempted-drone",
-   "name": {
-    "ko": "사브크 (Sabq, 11/30 22:34 리야드 시각)",
-    "en": "Sabq (30 Nov, 22:34 Riyadh time)",
-    "ar": "سبق (30 نوفمبر، 22:34 بتوقيت الرياض)"
-   },
-   "what": {
-    "ko": "11/30(월) 게재: 연합군이 카미스무샤이트의 민간 가스충전소가 후티 드론 공격 시도의 표적이 돼 제한적인 화재가 났으나 충전소 운영 능력에 영향이 없고 민간인 부상자도 없다고 발표. 공항·항공편 언급 없음.",
-    "en": "Published 30 Nov: the coalition said a civilian gas station in Khamis Mushait was targeted in an attempted Houthi drone attack, causing a limited fire with no impact on the station’s operational capacity and no civilian injuries. No mention of airports or flights.",
-    "ar": "نُشر في 30 نوفمبر: أعلن التحالف أن محطة غاز مدنية في خميس مشيط استُهدفت بمحاولة هجوم بطائرة مسيّرة حوثية، ما أدى إلى حريق محدود دون التأثير على القدرة التشغيلية للمحطة ودون إصابات بين المدنيين. دون ذكر المطارات أو الرحلات."
-   },
-   "n": 98
-  },
-  {
-   "n": 99,
+   "n": 96,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 12/1 08:28 IST)",
     "en": "Reuters (via Devdiscourse, 08:28 IST, 1 Dec)",
@@ -2551,7 +2497,7 @@
    "url": "https://www.devdiscourse.com/article/international/4014328-saudi-led-coalition-says-it-intercepts-houthi-missiles-drones"
   },
   {
-   "n": 100,
+   "n": 97,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, UA.NEWS 인용 게재, 12/1 05:28)",
     "en": "Anadolu Agency (cited by UA.NEWS, 05:28, 1 Dec)",
@@ -2567,55 +2513,7 @@
    "url": "https://ua.news/en/dovkolo-svitu/saudivska-koalitsiia-zaiavila-pro-perekhoplennia-dvokh-raket-i-shesti-droniv-anadolu"
   },
   {
-   "n": 101,
-   "date": "2026-12-01",
-   "kind": "언론 보도",
-   "url": "https://www.yahoo.com/news/world/articles/houthi-strike-kills-60-yemeni-091719722.html",
-   "name": {
-    "ko": "AFP (Yahoo 게재, 12/1 09:17 UTC)",
-    "en": "AFP (via Yahoo, 1 Dec 09:17 UTC)",
-    "ar": "وكالة فرانس برس (عبر Yahoo، 1 ديسمبر 09:17 بتوقيت UTC)"
-   },
-   "what": {
-    "ko": "12/1(화) 게재: 예멘군 소식통 3명이 AFP에 밝힌 바에 따르면 밤사이 후티 미사일 3발이 사우디 남부 국경 인근 알투와일라 마을의 예멘 정부군 부대를 맞혀 60명이 숨지고 150명 이상 다침, 부상자는 사우디 아시르주 병원으로 이송. 사우디·연합군 확인, 공항·항공편·민간인 언급 없음.",
-    "en": "Published 1 Dec (Tue): three Yemeni military sources told AFP that overnight three Houthi missiles hit a Yemeni government military unit near the border in the village of Al-Thuwaylah in southern Saudi Arabia, killing 60 and wounding more than 150; the wounded were taken to hospitals in Saudi Arabia’s Asir province. No Saudi or coalition confirmation; no mention of airports, flights or civilians.",
-    "ar": "نُشر في 1 ديسمبر (الثلاثاء): أفادت ثلاثة مصادر عسكرية يمنية لوكالة فرانس برس بأن ثلاثة صواريخ حوثية أصابت خلال الليل وحدة عسكرية تابعة للحكومة اليمنية قرب الحدود في قرية الثويلة جنوبي السعودية، ما أسفر عن مقتل 60 وإصابة أكثر من 150 نُقلوا إلى مستشفيات في منطقة عسير السعودية. دون تأكيد سعودي أو من التحالف، ودون ذكر المطارات أو الرحلات أو المدنيين."
-   }
-  },
-  {
-   "n": 102,
-   "date": "2026-12-01",
-   "kind": "언론 보도",
-   "url": "https://al-ain.com/article/1796112801",
-   "name": {
-    "ko": "알아인 뉴스 (Al-Ain, 12/1 12:14 아부다비 시각)",
-    "en": "Al-Ain News (1 Dec, 12:14 Abu Dhabi time)",
-    "ar": "العين الإخبارية (1 ديسمبر، 12:14 بتوقيت أبوظبي)"
-   },
-   "what": {
-    "ko": "12/1(화) 게재, AFP 인용: 월요일에서 화요일로 넘어가는 자정 직후 후티 미사일 3발이 아시르 지역 사우디 쪽 국경 마을 알투와일라의 예멘 정부군 숙소를 맞혀 60명이 숨지고 150명 이상 다침(예멘군 소식통 3명). 사우디·연합군 확인, 공항·항공편·민간인 언급 없음.",
-    "en": "Published 1 Dec (Tue), citing AFP: just after midnight on Monday night, three Houthi missiles hit the quarters of Yemeni government forces in the border village of Al-Thuwaylah on the Saudi side, in the Asir region, killing 60 and wounding more than 150 (three Yemeni military sources). No Saudi or coalition confirmation; no mention of airports, flights or civilians.",
-    "ar": "نُشر في 1 ديسمبر (الثلاثاء) نقلًا عن فرانس برس: بُعيد منتصف ليل الاثنين أصابت ثلاثة صواريخ حوثية مقر إقامة لقوات الحكومة اليمنية في قرية الثويلة الحدودية من الجانب السعودي في منطقة عسير، ما أسفر عن مقتل 60 وإصابة أكثر من 150 (وفق ثلاثة مصادر عسكرية يمنية). دون تأكيد سعودي أو من التحالف، ودون ذكر المطارات أو الرحلات أو المدنيين."
-   }
-  },
-  {
-   "n": 103,
-   "name": {
-    "ko": "신화통신 (Xinhua, 12/1 게재)",
-    "en": "Xinhua (published 1 Dec)",
-    "ar": "وكالة شينخوا (نُشر في 1 ديسمبر)"
-   },
-   "date": "2026-12-01",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/1(화) 사나발: 익명의 예멘군 관계자에 따르면 월요일(11/30) 밤 후티 미사일 공격(약 3발)이 사우디 남서부 아시르 지역 국경 마을 알투와일라의 예멘 정부군 기지를 맞혀 최소 10명이 숨지고 100명 이상 다침(AFP 보도 수치 60명 사망과 엇갈림). 후티는 공식 발표하지 않았으나 후티 측 군 소식통이 공격을 확인. 사우디·연합군 확인, 공항·항공편 언급 없음.",
-    "en": "Dateline Sanaa, 1 Dec (Tue): according to an anonymous Yemeni military official, a Houthi missile attack (about three missiles) on Monday night (30 Nov) hit a base of Yemeni government forces in the border village of Al-Thuwaylah in Saudi Arabia's southwestern Asir region, killing at least 10 and wounding more than 100 (differs from the 60 deaths reported by AFP). The Houthis made no official claim, but a Houthi military source confirmed the attack. No Saudi or coalition confirmation; no mention of airports or flights.",
-    "ar": "صنعاء، 1 ديسمبر (الثلاثاء): بحسب مسؤول عسكري يمني لم يُكشف عن اسمه، أصاب هجوم صاروخي حوثي (نحو ثلاثة صواريخ) ليل الاثنين (30 نوفمبر) قاعدة لقوات الحكومة اليمنية في قرية الثويلة الحدودية بمنطقة عسير جنوب غربي السعودية، ما أسفر عن مقتل 10 أشخاص على الأقل وإصابة أكثر من 100 (يختلف عن حصيلة 60 قتيلًا التي أوردتها وكالة فرانس برس). ولم يعلن الحوثيون رسميًا مسؤوليتهم، لكن مصدرًا عسكريًا حوثيًا أكّد الهجوم. لا تأكيد سعوديًا أو من التحالف، ولا ذكر للمطارات أو الرحلات."
-   },
-   "url": "https://english.news.cn/20261201/fe3852092bd84dc18b8b6b4b4506e31d/c.html"
-  },
-  {
-   "n": 104,
+   "n": 98,
    "name": {
     "ko": "디펜콘 레벨(Defcon Level, 사우디 국영통신(SPA) 인용, 12/1 14:10 UTC)",
     "en": "Defcon Level (citing the Saudi Press Agency (SPA), 14:10 UTC on 1 Dec)",
@@ -2631,7 +2529,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-01-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-five-uavs-in-eastern-region"
   },
   {
-   "n": 105,
+   "n": 99,
    "name": {
     "ko": "뉴스퀵(Newsquawk, StockNow 게재, 12/1 13:36 UTC)",
     "en": "Newsquawk (via StockNow, 13:36 UTC on 1 Dec)",
@@ -2647,7 +2545,7 @@
    "url": "https://stocknow.ai/en/breaking-news/tw60ueok7xfm9q2jfv9jrivw/saudi-led-coalition-announces-that-its-air-defences-intercepted-and-destroyed-fi"
   },
   {
-   "n": 106,
+   "n": 100,
    "name": {
     "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 12/2 09:22 UTC)",
     "en": "Saudi Press Agency (SPA) statement (as carried by Defcon Level, 09:22 UTC on 2 Dec)",
@@ -2663,7 +2561,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-uav-in-western-region"
   },
   {
-   "n": 107,
+   "n": 101,
    "name": {
     "ko": "뉴스퀵 (Newsquawk, 12/2 09:21 UTC)",
     "en": "Newsquawk (09:21 UTC on 2 Dec)",
@@ -2679,7 +2577,7 @@
    "url": "https://www.newsquawk.com/headlines/saudi-led-coalition-says-air-defenses-intercepted-and-destroyed-a-drone-in-the-western-region"
   },
   {
-   "n": 108,
+   "n": 102,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/2 15:26 게재·19:31 갱신)",
     "en": "Arab News (published 15:26, updated 19:31 on 2 Dec)",
@@ -2695,7 +2593,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3014898"
   },
   {
-   "n": 109,
+   "n": 103,
    "kind": "정부 발표",
    "date": "2026-12-02",
    "name": {
@@ -2711,7 +2609,7 @@
    }
   },
   {
-   "n": 110,
+   "n": 104,
    "name": {
     "ko": "DEFCON Level (사우디 국영통신 SPA 인용)",
     "en": "DEFCON Level (citing Saudi Press Agency)",
@@ -2727,7 +2625,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-02-saudi-led-coalition-cruise-missile-launched-by-houthi-group-toward-western-region-intercepted"
   },
   {
-   "n": 111,
+   "n": 105,
    "name": {
     "ko": "Middle East Eye",
     "en": "Middle East Eye",
@@ -2743,7 +2641,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-western"
   },
   {
-   "n": 112,
+   "n": 106,
    "kind": "정부 발표",
    "date": "2026-12-03",
    "url": "https://www.argaam.com/ar/article/articledetail/id/1958413",
@@ -2759,7 +2657,7 @@
    }
   },
   {
-   "n": 113,
+   "n": 107,
    "kind": "언론 보도",
    "date": "2026-12-03",
    "url": "https://theprint.in/world/four-injured-as-shrapnel-from-intercepted-houthi-missile-hits-riyadh-office-tower/3116120/",
@@ -2775,7 +2673,7 @@
    }
   },
   {
-   "n": 114,
+   "n": 108,
    "kind": "언론 보도",
    "date": "2026-12-03",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-intercepted-houthi-missile-falls-over-riyadh-office-tower",
@@ -2791,7 +2689,7 @@
    }
   },
   {
-   "n": 115,
+   "n": 109,
    "kind": "언론 보도",
    "date": "2026-12-03",
    "url": "https://gulfnews.com/world/gulf/saudi/four-injured-as-debris-from-intercepted-houthi-cruise-missile-hits-riyadh-office-tower-1.500769556",
@@ -2807,7 +2705,7 @@
    }
   },
   {
-   "n": 116,
+   "n": 110,
    "name": {
     "ko": "뉴아랍 (The New Arab, 12/3 16:56 UTC)",
     "en": "The New Arab (3 Dec, 16:56 UTC)",
@@ -2823,7 +2721,7 @@
    "url": "https://newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
   },
   {
-   "n": 117,
+   "n": 111,
    "name": {
     "ko": "아나돌루 통신 (Anadolu Agency, 12/3)",
     "en": "Anadolu Agency (3 Dec)",
@@ -2839,7 +2737,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117"
   },
   {
-   "n": 118,
+   "n": 112,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
@@ -2855,7 +2753,7 @@
    }
   },
   {
-   "n": 119,
+   "n": 113,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.devdiscourse.com/article/international/4017052-saudi-led-coalition-says-houthis-attacked-farasan-port-pier-with-ballistic-missile",
@@ -2871,7 +2769,7 @@
    }
   },
   {
-   "n": 120,
+   "n": 114,
    "name": {
     "ko": "사우디 국영통신(SPA) 발표 (Defcon Level 인용 게재, 12/5 10:34 UTC)",
     "en": "Saudi Press Agency (SPA) statement (as carried by Defcon Level, 10:34 UTC on 5 Dec)",
@@ -2887,7 +2785,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-05-saudi-press-agency-saudi-led-coalition-uav-launched-by-houthi-militia-toward-southern-region-intercepted-destroyed"
   },
   {
-   "n": 121,
+   "n": 115,
    "name": {
     "ko": "AP 통신 (WSB-TV 게재, 12/5 12:04 UTC)",
     "en": "AP (as carried by WSB-TV, 12:04 UTC on 5 Dec)",
@@ -2903,7 +2801,7 @@
    "url": "https://www.wsbtv.com/news/world/saudi-arabia-accuses/CUMYUUWJCY4CLPHNQMYLP5W5ZA/"
   },
   {
-   "n": 122,
+   "n": 116,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
@@ -2919,7 +2817,7 @@
    }
   },
   {
-   "n": 123,
+   "n": 117,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.socialnews.xyz/2026/12/05/yemens-houthis-threaten-strikes-on-riyadh-warn-airlines",
@@ -2935,7 +2833,7 @@
    }
   },
   {
-   "n": 124,
+   "n": 118,
    "date": "2026-12-06",
    "kind": "언론 보도",
    "name": {
@@ -2951,7 +2849,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region/4149249"
   },
   {
-   "n": 125,
+   "n": 119,
    "date": "2026-12-06",
    "kind": "언론 보도",
    "name": {

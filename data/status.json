@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T01:55:00+03:00",
+ "updated_at": "2026-12-08T03:50:00+03:00",
  "window_start": "2026-12-08",
  "pills": [
   {
@@ -320,9 +320,9 @@
     "ar": "المغادرة من حائل 17:35 والوصول إلى الدوحة 19:25 · أيام الاثنين والخميس والسبت"
    },
    "note": {
-    "ko": "10/12 이후 12/5(토)까지 매회 운항 기록(항공편 추적 사이트 기준, 10/29 이후 편은 1곳 기준, 항공사 공식 발표 아님). 카타르항공 공식 공지에 하일 운항 중단 언급 없음.",
-    "en": "Flights have records of operating on every scheduled day from 12 Oct to Sat 5 Dec (according to flight-tracking sites, with flights from 29 Oct on one site only; not an official airline announcement). Qatar Airways’ official notice makes no mention of suspending Hail flights.",
-    "ar": "سُجّل تسيير الرحلات في كل موعد مجدول من 12 أكتوبر إلى السبت 5 ديسمبر (وفق مواقع تتبّع الرحلات، والرحلات منذ 29 أكتوبر وفق موقع واحد فقط، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر الإشعار الرسمي للخطوط الجوية القطرية أي تعليق لرحلات حائل."
+    "ko": "10/12 이후 12/7(월)까지 매회 운항 기록(항공편 추적 사이트 기준, 10/29 이후 편은 1곳 기준, 항공사 공식 발표 아님). 카타르항공 공식 공지에 하일 운항 중단 언급 없음.",
+    "en": "Flights have records of operating on every scheduled day from 12 Oct to Mon 7 Dec (according to flight-tracking sites, with flights from 29 Oct on one site only; not an official airline announcement). Qatar Airways’ official notice makes no mention of suspending Hail flights.",
+    "ar": "سُجّل تسيير الرحلات في كل موعد مجدول من 12 أكتوبر إلى الاثنين 7 ديسمبر (وفق مواقع تتبّع الرحلات، والرحلات منذ 29 أكتوبر وفق موقع واحد فقط، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر الإشعار الرسمي للخطوط الجوية القطرية أي تعليق لرحلات حائل."
    },
    "refs": [
     2,
@@ -1725,16 +1725,16 @@
   {
    "n": 50,
    "name": {
-    "ko": "Trip.com 항공편 현황 (QR1229, 12/7 02:40경 확인)",
-    "en": "Trip.com flight status (QR1229, checked around 02:40, 7 Dec)",
-    "ar": "حالة الرحلات على Trip.com (QR1229، تم التحقق نحو الساعة 02:40 يوم 7 ديسمبر)"
+    "ko": "Trip.com 항공편 현황 (QR1229, 12/8 03:40경 확인)",
+    "en": "Trip.com flight status (QR1229, checked around 03:40, 8 Dec)",
+    "ar": "حالة الرحلات على Trip.com (QR1229، تم التحقق نحو الساعة 03:40 يوم 8 ديسمبر)"
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "kind": "항공편 추적",
    "what": {
-    "ko": "하일→도하 QR1229(월·목·토, 예정 17:35 출발·19:25 도착): 이전 확인 포함 10/24 이후 11/14까지 매회 ‘도착’, 이어 11/16·11/19·11/21·11/23·11/26·11/28·11/30·12/3 편과 12/5(토) 편(실제 17:36 출발·19:22 도착 표시)도 ‘도착’. 12/7(월) 편 ‘예정’. 항공사 공식 발표 아님.",
-    "en": "Hail→Doha QR1229 (Mon, Thu, Sat; scheduled 17:35 departure, 19:25 arrival): including earlier checks, every flight from 24 Oct to 14 Nov shown as ‘Arrived’, followed by the 16, 19, 21, 23, 26, 28 and 30 Nov and 3 Dec flights and the 5 Dec (Sat) flight (actual 17:36 departure, 19:22 arrival shown), also ‘Arrived’. The 7 Dec (Mon) flight is shown as ‘Scheduled’. Not an official airline announcement.",
-    "ar": "رحلة حائل إلى الدوحة QR1229 (الاثنين والخميس والسبت؛ الإقلاع المقرر 17:35 والوصول 19:25): بما في ذلك عمليات التحقق السابقة، ظهرت جميع الرحلات من 24 أكتوبر إلى 14 نوفمبر «واصلة»، تلتها رحلات 16 و19 و21 و23 و26 و28 و30 نوفمبر و3 ديسمبر ورحلة 5 ديسمبر (السبت) (الإقلاع الفعلي 17:36 والوصول 19:22 حسب المعروض) «واصلة» أيضًا. وتظهر رحلة 7 ديسمبر (الاثنين) «مجدولة». ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "하일→도하 QR1229(월·목·토, 예정 17:35 출발·19:25 도착): 이전 확인 포함 10/24 이후 11/14까지 매회 ‘도착’, 이어 11/16·11/19·11/21·11/23·11/26·11/28·11/30·12/3 편과 12/5(토) 편(실제 17:36 출발·19:22 도착 표시)과 12/7(월) 편(실제 17:36 출발·19:20 도착 표시)도 ‘도착’. 항공사 공식 발표 아님.",
+    "en": "Hail→Doha QR1229 (Mon, Thu, Sat; scheduled 17:35 departure, 19:25 arrival): including earlier checks, every flight from 24 Oct to 14 Nov shown as ‘Arrived’, followed by the 16, 19, 21, 23, 26, 28 and 30 Nov and 3 Dec flights and the 5 Dec (Sat) flight (actual 17:36 departure, 19:22 arrival shown) and the 7 Dec (Mon) flight (actual 17:36 departure, 19:20 arrival shown), also ‘Arrived’. Not an official airline announcement.",
+    "ar": "رحلة حائل إلى الدوحة QR1229 (الاثنين والخميس والسبت؛ الإقلاع المقرر 17:35 والوصول 19:25): بما في ذلك عمليات التحقق السابقة، ظهرت جميع الرحلات من 24 أكتوبر إلى 14 نوفمبر «واصلة»، تلتها رحلات 16 و19 و21 و23 و26 و28 و30 نوفمبر و3 ديسمبر ورحلة 5 ديسمبر (السبت) (الإقلاع الفعلي 17:36 والوصول 19:22 حسب المعروض) ورحلة 7 ديسمبر (الاثنين) (الإقلاع الفعلي 17:36 والوصول 19:20 حسب المعروض) «واصلة» أيضًا. ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://www.trip.com/flights/status-qr1229/"
   },
@@ -1821,16 +1821,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/7 23:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 23:40 on 7 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:40 في 7 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/8 03:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 03:40 on 8 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:40 في 8 ديسمبر)"
    },
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/7 23:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 16:54(도하)’): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 23:40 on 7 Dec (last updated ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 23:40 يوم 7 ديسمبر (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/8 03:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 16:54(도하)’): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 03:40 on 8 Dec (last updated ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 03:40 يوم 8 ديسمبر (آخر تحديث «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },

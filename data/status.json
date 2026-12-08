@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-08T18:40:00+03:00",
+ "updated_at": "2026-12-08T19:36:00+03:00",
  "window_start": "2026-12-08",
  "pills": [
   {
    "text": {
-    "ko": "<b>12/8(화) 남서부 카미스무샤이트 주유소 드론 피격, 4명 부상</b>: 남서부 도시 카미스무샤이트의 민간 주유소가 후티 드론에 맞아 초기 추정 4명이 다쳤고, 피해 규모는 발표되지 않음 (연합군 발표, 공항·항공편 영향 언급 없음)",
-    "en": "<b>8 Dec (Tue): drone hits gas station in Khamis Mushait, southwest; 4 injured</b>: a civilian gas station in the southwestern city of Khamis Mushait was hit by a Houthi drone, injuring four people according to preliminary estimates; the extent of damage has not been disclosed (coalition statement; no mention of airport or flight impact)",
-    "ar": "<b>8 ديسمبر (الثلاثاء): طائرة مسيّرة تصيب محطة وقود في خميس مشيط جنوب غربي المملكة، وإصابة 4 أشخاص</b>: أصابت طائرة مسيّرة حوثية محطة وقود مدنية في مدينة خميس مشيط جنوب غربي المملكة، ما أدى إلى إصابة 4 أشخاص وفق التقديرات الأولية، ولم يُعلَن حجم الأضرار (بيان التحالف، دون ذكر أي تأثير على المطار أو الرحلات)"
+    "ko": "<b>12/8(화) 남서부 카미스무샤이트 주유소 드론 피격, 4명 부상</b>: 남서부 도시 카미스무샤이트의 민간 주유소가 후티 드론에 맞아 근로자 4명이 다쳤고(위중~보통), 화재는 진화됐으며 일부 운영이 예방 차원에서 일시 중단되고 피해는 평가 중임 (공격은 연합군, 부상·피해는 사우디 에너지부 발표, 공항·항공편 영향 언급 없음)",
+    "en": "<b>8 Dec (Tue): drone hits gas station in Khamis Mushait, southwest; 4 injured</b>: a civilian gas station in the southwestern city of Khamis Mushait was hit by a Houthi drone, injuring four workers (critical to moderate condition); the fire was brought under control, some operations were temporarily suspended as a precaution, and damage is being assessed (attack per the coalition; injuries and damage per the Saudi Ministry of Energy; no mention of airport or flight impact)",
+    "ar": "<b>8 ديسمبر (الثلاثاء): طائرة مسيّرة تصيب محطة وقود في خميس مشيط جنوب غربي المملكة، وإصابة 4 أشخاص</b>: أصابت طائرة مسيّرة حوثية محطة وقود مدنية في مدينة خميس مشيط جنوب غربي المملكة، ما أدى إلى إصابة 4 عمال تتراوح حالاتهم بين الحرجة والمتوسطة، وتمت السيطرة على الحريق، وعُلّق بعض العمليات مؤقتًا من باب الاحتياط، ويجري تقييم الأضرار (الهجوم وفق التحالف، والإصابات والأضرار وفق وزارة الطاقة السعودية، دون ذكر أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
     102,
@@ -451,9 +451,9 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/8 남서부 도시 카미스무샤이트의 민간 주유소가 후티 드론에 맞아 초기 추정 4명 부상, 연합군 발표, 공항 영향 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 8 Dec a civilian gas station in the southwestern city of Khamis Mushait was hit by a Houthi drone, injuring four people according to preliminary estimates, per the coalition; no mention of airport impact).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 8 ديسمبر إصابة محطة وقود مدنية في مدينة خميس مشيط جنوب غربي المملكة بطائرة مسيّرة حوثية ما أدى إلى إصابة 4 أشخاص وفق التقديرات الأولية، وفق التحالف، دون ذكر أي تأثير على المطار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/8 남서부 도시 카미스무샤이트의 민간 주유소가 후티 드론에 맞아 근로자 4명 부상, 공격은 연합군·부상은 사우디 에너지부 발표, 공항 영향 언급 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 8 Dec a civilian gas station in the southwestern city of Khamis Mushait was hit by a Houthi drone, injuring four workers; attack per the coalition, injuries per the Saudi Ministry of Energy; no mention of airport impact).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 8 ديسمبر إصابة محطة وقود مدنية في مدينة خميس مشيط جنوب غربي المملكة بطائرة مسيّرة حوثية ما أدى إلى إصابة 4 عمال؛ الهجوم وفق التحالف، والإصابات وفق وزارة الطاقة السعودية، دون ذكر أي تأثير على المطار)."
    },
    "refs": [
     56,
@@ -2564,14 +2564,14 @@
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658",
    "name": {
-    "ko": "아랍뉴스 (Arab News, 12/8 15:04 게재·15:11 갱신)",
-    "en": "Arab News (published 15:04, updated 15:11 on 8 Dec)",
-    "ar": "عرب نيوز (نُشر الساعة 15:04 وحُدّث الساعة 15:11 في 8 ديسمبر)"
+    "ko": "아랍뉴스 (Arab News, 12/8 15:04 게재·19:24 갱신)",
+    "en": "Arab News (published 15:04, updated 19:24 on 8 Dec)",
+    "ar": "عرب نيوز (نُشر الساعة 15:04 وحُدّث الساعة 19:24 في 8 ديسمبر)"
    },
    "what": {
-    "ko": "12/8(화) 게재: 연합군 대변인 투르키 알말리키가 소셜미디어에서 카미스무샤이트의 가스 시설(주유소)이 후티 드론의 공격을 받아 초기 추정 4명이 다쳤다고 발표. 같은 발표에서 사우디 서부 지역을 겨냥한 후티 드론 1기를 요격·파괴했다고 밝힘. 피해 세부·공항 영향 언급 없음.",
-    "en": "Published 8 Dec (Tue): coalition spokesman Turki al-Maliki said on social media that a gas facility (gas station) in Khamis Mushait was targeted by a Houthi drone and that four people were injured according to preliminary estimates. In the same statement he said a Houthi drone targeting western Saudi Arabia was intercepted and destroyed. No damage details or airport impact mentioned.",
-    "ar": "نُشر يوم الثلاثاء 8 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي عبر وسائل التواصل الاجتماعي أن منشأة غاز (محطة وقود) في خميس مشيط استُهدفت بطائرة مسيّرة حوثية، وأن 4 أشخاص أُصيبوا وفق التقديرات الأولية. وأعلن في البيان نفسه اعتراض وتدمير طائرة مسيّرة حوثية استهدفت غرب السعودية. دون ذكر تفاصيل الأضرار أو أي تأثير على المطارات."
+    "ko": "12/8(화) 게재·갱신: 연합군 대변인 투르키 알말리키가 카미스무샤이트의 민간 주유소가 후티 드론의 표적이 됐고 초기 추정 4명이 다쳤다고 발표. 사우디 에너지부는 근로자 4명이 다쳤고(상태는 위중~보통) 모두 치료 중이며, 공격으로 난 화재는 진화됐고 일부 운영이 예방 차원에서 일시 중단됐으나 서비스는 계속되며 피해를 평가하고 중단된 운영 재개를 추진 중이라고 밝힘. 연합군은 사우디 서부 지역을 겨냥한 후티 드론 1기도 요격·파괴했다고 발표. 공항 언급 없음.",
+    "en": "Published/updated 8 Dec (Tue): coalition spokesman Turki al-Maliki said a civilian gas station in Khamis Mushait was targeted by a Houthi drone and four people were injured according to preliminary estimates. The Saudi Ministry of Energy said four workers were injured (critical to moderate condition) and all are receiving medical care; the fire caused by the attack was brought under control, some operations were temporarily suspended as a precaution while services continued, and damage is being assessed with work under way to resume the suspended operations. The coalition also said a Houthi drone targeting the western region was intercepted and destroyed. No airport mentioned.",
+    "ar": "نُشر وحُدّث يوم الثلاثاء 8 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي أن محطة وقود مدنية في خميس مشيط استُهدفت بطائرة مسيّرة حوثية وأن 4 أشخاص أُصيبوا وفق التقديرات الأولية. وذكرت وزارة الطاقة السعودية أن 4 عمال أُصيبوا تتراوح حالاتهم بين الحرجة والمتوسطة ويتلقون جميعًا الرعاية الطبية، وأنه تمت السيطرة على الحريق الناجم عن الهجوم، وعُلّق بعض العمليات مؤقتًا من باب الاحتياط مع استمرار الخدمات، ويجري تقييم الأضرار والعمل على استئناف العمليات المعلّقة. وأعلن التحالف أيضًا اعتراض وتدمير طائرة مسيّرة حوثية أُطلقت باتجاه المنطقة الغربية. دون ذكر أي مطار."
    }
   },
   {
@@ -2594,16 +2594,16 @@
    "n": 104,
    "date": "2026-12-08",
    "kind": "언론 보도",
-   "url": "https://mobile.naharnet.com/stories/en/324293-saudi-coalition-says-4-injured-after-houthi-strike-in-country-s-south",
+   "url": "https://www.jpost.com/middle-east/article-917525",
    "name": {
-    "ko": "AFP (나하르넷 게재, 12/8 12:21 UTC)",
-    "en": "AFP (via Naharnet, 12:21 UTC on 8 Dec)",
-    "ar": "وكالة الصحافة الفرنسية (نشرها موقع النهار نت، 12:21 بالتوقيت العالمي في 8 ديسمبر)"
+    "ko": "예루살렘포스트 (Jerusalem Post, 12/8 18:03 게재)",
+    "en": "The Jerusalem Post (published 18:03 on 8 Dec)",
+    "ar": "جيروزاليم بوست (نُشر الساعة 18:03 في 8 ديسمبر)"
    },
    "what": {
-    "ko": "12/8(화) AFP: 연합군 대변인 투르키 알말리키가 X에서 남부 도시 카미스무샤이트의 주유소가 후티 드론에 맞아 초기 추정 최소 4명이 다쳤다고 발표. 공항 언급 없음.",
-    "en": "8 Dec (Tue), AFP: coalition spokesman Turki al-Maliki said on X that a gas station in the southern city of Khamis Mushait was hit by a Houthi drone and that at least four people were injured according to preliminary estimates. No mention of airports.",
-    "ar": "الثلاثاء 8 ديسمبر، وكالة الصحافة الفرنسية: أعلن المتحدث باسم التحالف تركي المالكي عبر منصة X أن محطة وقود في مدينة خميس مشيط الجنوبية أُصيبت بطائرة مسيّرة حوثية، وأن 4 أشخاص على الأقل أُصيبوا وفق التقديرات الأولية. دون ذكر المطارات."
+    "ko": "12/8(화) 게재: 연합군이 후티 드론이 카미스무샤이트의 가스 시설을 공격했다고 발표. 국영통신은 4명이 다쳤고 가스 시설 운영이 일시 중단됐다고 보도했으며, 사우디 에너지부 관계자는 당국이 피해를 평가하고 운영 재개를 추진 중이라고 밝힘. 공항 언급 없음.",
+    "en": "Published 8 Dec (Tue): the coalition said a Houthi drone struck a gas facility in Khamis Mushait. The state news agency reported four people injured and a temporary halt to operations at the facility; a Saudi Energy Ministry official said authorities were assessing the damage and working to resume operations. No airport mentioned.",
+    "ar": "نُشر يوم الثلاثاء 8 ديسمبر: أعلن التحالف أن طائرة مسيّرة حوثية أصابت منشأة غاز في خميس مشيط. وأفادت وكالة الأنباء الرسمية بإصابة 4 أشخاص وتوقف العمليات في المنشأة مؤقتًا، وقال مسؤول في وزارة الطاقة السعودية إن السلطات تقيّم الأضرار وتعمل على استئناف العمليات. دون ذكر أي مطار."
    }
   }
  ]

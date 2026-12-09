@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T22:36:00+03:00",
+ "updated_at": "2026-12-09T23:40:00+03:00",
  "window_start": "2026-12-09",
  "pills": [
   {
@@ -9,9 +9,9 @@
     "ar": "<b>9 ديسمبر (الأربعاء): مقذوف يصيب برج مركز المملكة في الرياض وإصابة 13 شخصًا</b>: أصاب مقذوفٌ برج مركز المملكة، وهو ناطحة سحاب في الرياض كان الحوثيون قد طالبوا في اليوم السابق بإخلائه وهدّدوا باستهدافه، فلحقت به أضرار مادية، وأُصيب 13 شخصًا هم 7 مواطنين سعوديين و6 مقيمين أجانب (الإصابات وفق الدفاع المدني السعودي، والأضرار وفق التحالف ومالك المبنى، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
-    100,
-    101,
-    102
+    98,
+    99,
+    100
    ]
   },
   {
@@ -21,9 +21,9 @@
     "ar": "<b>8 ديسمبر (الثلاثاء): طائرة مسيّرة تصيب محطة وقود في خميس مشيط جنوب غربي المملكة، وإصابة 4 أشخاص</b>: أصابت طائرة مسيّرة حوثية محطة وقود مدنية في مدينة خميس مشيط جنوب غربي المملكة، ما أدى إلى إصابة 4 عمال تتراوح حالاتهم بين الحرجة والمتوسطة، وتمت السيطرة على الحريق، وعُلّق بعض العمليات مؤقتًا من باب الاحتياط، ويجري تقييم الأضرار (الهجوم وفق التحالف، والإصابات والأضرار وفق وزارة الطاقة السعودية، دون ذكر أي تأثير على المطار أو الرحلات)"
    },
    "refs": [
-    94,
-    95,
-    96
+    92,
+    93,
+    94
    ]
   },
   {
@@ -73,25 +73,25 @@
     59,
     60,
     61,
+    83,
+    84,
     85,
     86,
     87,
     88,
-    89,
-    90,
-    97,
+    95,
+    98,
+    99,
     100,
     101,
-    102,
-    103,
-    104
+    102
    ]
   },
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 카타르항공 QR1185와 메디나 QR1175는 10/25 이후 매일 운항 기록이 있고(항공편 추적 사이트 기준, 항공사 공식 발표 아님; QR1185·QR1175 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), 카타르항공 공지에도 두 도시 운항 중단 언급은 없습니다. 다만 제다 노선은 하루 7회에서 4회로 줄었고(10/19 보도, 기간·해당 편 미발표) QR1183편은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착으로 표시됐습니다(항공편 추적 사이트 기준; 11/24~12/7 편은 2곳에서 도착·착륙 표시, 12/8·12/9 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림). 후티는 11/25 제다 항 등 사우디 홍해 항구 직원·인근 주민에게 즉시 대피하라고 경고한 데 이어 11/29에도 제다 등 홍해 항구를 공격하겠다고 위협하며(후티 측 경고) 같은 날 제다 항 등을 공격했다고 주장했습니다(후티 측 주장, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있습니다(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도는 없습니다.",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Qatar Airways QR1185 from Jeddah and QR1175 from Madinah have records of operating every day since 25 Oct (according to flight-tracking sites, not an official airline announcement; another site shows the 23 Nov QR1185 and QR1175 flights as ‘departure and arrival unconfirmed’, so sources differ), and Qatar Airways’ notice makes no mention of suspending flights in either city. However, the Jeddah route has been cut from seven to four flights a day (19 Oct reports; duration and affected flights not announced), and flight QR1183, which had no operating record from 26 Oct onward, was shown as arrived on 23 Nov–9 Dec (according to flight-tracking sites; the 24 Nov to 7 Dec flights are shown as arrived or landed on two sites, the 8 and 9 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ). On 25 Nov the Houthis warned employees of Jeddah port and other Saudi Red Sea ports and people nearby to evacuate immediately, and on 29 Nov they again threatened to strike Red Sea ports including Jeddah (Houthi warning) and claimed the same day to have attacked targets including Jeddah port (Houthi claim, unconfirmed). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport has been reported.",
-    "ar": "<span class='grn'>تُعدّ جدة والمدينة المنورة أكثر الخيارات استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير رحلتي الخطوط الجوية القطرية QR1185 من جدة وQR1175 من المدينة المنورة يوميًا منذ 25 أكتوبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران؛ ويعرض موقع آخر رحلتي QR1185 وQR1175 ليوم 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق للرحلات في المدينتين. غير أن رحلات خط جدة خُفِّضت من 7 رحلات إلى 4 رحلات يوميًا (تقارير 19 أكتوبر، دون إعلان المدة أو الرحلات المعنية)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (وفق مواقع تتبّع الرحلات؛ تظهر رحلات 24 نوفمبر إلى 7 ديسمبر واصلةً أو هابطةً في موقعين، ورحلتا 8 و9 ديسمبر وفق موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة). وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ سعودية أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا، ثم هدّدوا مجددًا في 29 نوفمبر بضرب موانئ البحر الأحمر ومنها جدة (تحذير حوثي)، وادّعوا في اليوم نفسه أنهم هاجموا أهدافًا منها ميناء جدة (ادعاء حوثي، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 카타르항공 QR1185와 메디나 QR1175는 10/25 이후 매일 운항 기록이 있고(항공편 추적 사이트 기준, 항공사 공식 발표 아님; QR1185·QR1175 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), 카타르항공 공지에도 두 도시 운항 중단 언급은 없습니다. 다만 제다 노선은 하루 7회에서 4회로 줄었고(10/19 보도, 기간·해당 편 미발표) QR1183편은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착으로 표시됐습니다(항공편 추적 사이트 기준; 11/24~12/7 편은 2곳에서 도착·착륙 표시, 12/8·12/9 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림). 후티는 11/25 제다 항 등 사우디 홍해 항구 직원·인근 주민에게 즉시 대피하라고 경고했고(후티 측 경고), 12/9에도 제다 항을 공격했다고 주장했습니다(후티 측 주장, 사우디 당국 발표 없음, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있습니다(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도는 없습니다.",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Qatar Airways QR1185 from Jeddah and QR1175 from Madinah have records of operating every day since 25 Oct (according to flight-tracking sites, not an official airline announcement; another site shows the 23 Nov QR1185 and QR1175 flights as ‘departure and arrival unconfirmed’, so sources differ), and Qatar Airways’ notice makes no mention of suspending flights in either city. However, the Jeddah route has been cut from seven to four flights a day (19 Oct reports; duration and affected flights not announced), and flight QR1183, which had no operating record from 26 Oct onward, was shown as arrived on 23 Nov–9 Dec (according to flight-tracking sites; the 24 Nov to 7 Dec flights are shown as arrived or landed on two sites, the 8 and 9 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ). On 25 Nov the Houthis warned employees of Jeddah port and other Saudi Red Sea ports and people nearby to evacuate immediately (Houthi warning), and on 9 Dec they claimed to have attacked Jeddah port (Houthi claim; no statement from Saudi authorities; unconfirmed). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport has been reported.",
+    "ar": "<span class='grn'>تُعدّ جدة والمدينة المنورة أكثر الخيارات استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير رحلتي الخطوط الجوية القطرية QR1185 من جدة وQR1175 من المدينة المنورة يوميًا منذ 25 أكتوبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران؛ ويعرض موقع آخر رحلتي QR1185 وQR1175 ليوم 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق للرحلات في المدينتين. غير أن رحلات خط جدة خُفِّضت من 7 رحلات إلى 4 رحلات يوميًا (تقارير 19 أكتوبر، دون إعلان المدة أو الرحلات المعنية)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (وفق مواقع تتبّع الرحلات؛ تظهر رحلات 24 نوفمبر إلى 7 ديسمبر واصلةً أو هابطةً في موقعين، ورحلتا 8 و9 ديسمبر وفق موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة). وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ سعودية أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا (تحذير حوثي)، وادّعوا في 9 ديسمبر أنهم هاجموا ميناء جدة (ادعاء حوثي، دون بيان من السلطات السعودية، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     8,
@@ -112,18 +112,17 @@
     75,
     76,
     77,
-    80,
-    81,
-    82,
+    101,
+    102,
     103,
     104
    ]
   },
   {
    "html": {
-    "ko": "<span class='red'>담맘→도하 카타르항공은 11/14 재개 후 QR1151만 꾸준히 운항 기록이 있고, 나머지 편은 결항으로 표시되거나 기록이 엇갈립니다.</span> 카타르항공은 11/11 공지에서 11/14부터 매일 운항 재개를 밝혔고, 11/15 갱신 공지에도 담맘 중단 언급은 없습니다. QR1151은 11/14~12/8 운항 기록이 있고(일부 날짜는 1곳 기준, 11/14~11/16 편은 다른 사이트와 엇갈림), QR1157은 재개 후 결항으로 표시되고 운항 기록이 없으며(일부 날짜는 1곳 기준이며 다른 1곳은 ‘출도착 미확인’으로 표시), QR1155는 11/14~11/17 결항 표시 뒤 11/21~12/9 편이 도착·착륙으로 표시됐으나 일부 날짜는 1곳 기준이고 사이트마다 예정 시각이 달라 엇갈립니다(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 담맘 공항은 10/21 피격(2명 사망·8명 부상) 후 10/22 운영을 재개했고(사우디 민간항공청(GACA) 발표), 동부 지역을 향한 미사일·드론 요격도 11월 이후 잇따랐습니다(연합군 발표). 예약 전 항공사에 운항 여부를 확인하고, 담맘 체류자는 육로(도하까지 약 333km, 약 3.4시간, 국경 대기 제외)도 검토하세요.",
-    "en": "<span class='red'>Since resuming on 14 Nov, Qatar Airways’ Dammam→Doha route has regular operating records only for QR1151; the other flights are shown as cancelled or have conflicting records.</span> Qatar Airways’ notice of 11 Nov said daily flights would resume from 14 Nov, and the notice updated on 15 Nov does not mention any Dammam suspension. QR1151 has records of operating from 14 Nov to 8 Dec (some dates based on one site; the 14 to 16 Nov flights conflict with other sites), QR1157 has been shown as cancelled since the resumption and has no operating record (some dates based on one site, while another site shows them as ‘departure and arrival unconfirmed’), and QR1155, after being shown as cancelled from 14 to 17 Nov, had its 21 Nov to 9 Dec flights shown as arrived or landed, but some dates are based on one site and sites give different scheduled times, a conflict (according to flight-tracking sites; not an official airline announcement). Dammam airport resumed operations on 22 Oct after the 21 Oct attack (2 killed, 8 injured; Saudi General Authority of Civil Aviation (GACA) statement), and missiles and drones heading for the Eastern Province have also been repeatedly intercepted since November (per the coalition). Check with the airline before booking, and people in Dammam should also consider travelling by road (about 333 km to Doha, about 3.4 hours, excluding border waiting time).",
-    "ar": "<span class='red'>منذ استئناف خط الخطوط الجوية القطرية من الدمام إلى الدوحة في 14 نوفمبر، لا تُوجد سجلات تسيير منتظمة إلا للرحلة QR1151، فيما تظهر الرحلات الأخرى ملغاة أو تتضارب سجلاتها.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية اعتبارًا من 14 نوفمبر، ولا يذكر الإشعار المحدَّث في 15 نوفمبر أي تعليق لرحلات الدمام. وسُجّل تسيير الرحلة QR1151 من 14 نوفمبر إلى 8 ديسمبر (بعض التواريخ وفق موقع واحد، ورحلات 14 إلى 16 نوفمبر تتضارب مع مواقع أخرى)، أما QR1157 فتظهر ملغاة منذ الاستئناف ولا يوجد سجل لتسييرها (بعض التواريخ وفق موقع واحد، بينما يُظهرها موقع آخر بحالة «الإقلاع والوصول غير مؤكَّدين»)، في حين ظهرت QR1155 ملغاة من 14 إلى 17 نوفمبر، ثم ظهرت رحلاتها من 21 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً، غير أن بعض التواريخ مستندة إلى موقع واحد، كما تختلف مواعيدها المجدولة بين المواقع، في تضارب (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). واستأنف مطار الدمام عملياته في 22 أكتوبر بعد هجوم 21 أكتوبر (مقتل شخصين وإصابة 8؛ وفق بيان الهيئة العامة للطيران المدني)، وتوالت منذ نوفمبر أيضًا عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى المنطقة الشرقية (وفق التحالف). يُرجى التأكد لدى شركة الطيران من تسيير الرحلة قبل الحجز، ويُنصح الموجودون في الدمام بالنظر أيضًا في السفر برًّا (نحو 333 كم إلى الدوحة، نحو 3.4 ساعات، دون احتساب الانتظار عند الحدود)."
+    "ko": "<span class='red'>담맘→도하 카타르항공은 11/14 재개 후 QR1151만 꾸준히 운항 기록이 있고, 나머지 편은 결항으로 표시되거나 기록이 엇갈립니다.</span> 카타르항공은 11/11 공지에서 11/14부터 매일 운항 재개를 밝혔고, 11/15 갱신 공지에도 담맘 중단 언급은 없습니다. QR1151은 11/14~12/9 운항 기록이 있고(일부 날짜는 1곳 기준, 11/14~11/16 편은 다른 사이트와 엇갈림), QR1157은 재개 후 결항으로 표시되고 운항 기록이 없으며(일부 날짜는 1곳 기준이며 다른 1곳은 ‘출도착 미확인’으로 표시), QR1155는 11/14~11/17 결항 표시 뒤 11/21~12/9 편이 도착·착륙으로 표시됐으나 일부 날짜는 1곳 기준이고 사이트마다 예정 시각이 달라 엇갈립니다(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 담맘 공항은 10/21 피격(2명 사망·8명 부상) 후 10/22 운영을 재개했고(사우디 민간항공청(GACA) 발표), 동부 지역을 향한 미사일·드론 요격도 11월 이후 잇따랐습니다(연합군 발표). 예약 전 항공사에 운항 여부를 확인하고, 담맘 체류자는 육로(도하까지 약 333km, 약 3.4시간, 국경 대기 제외)도 검토하세요.",
+    "en": "<span class='red'>Since resuming on 14 Nov, Qatar Airways’ Dammam→Doha route has regular operating records only for QR1151; the other flights are shown as cancelled or have conflicting records.</span> Qatar Airways’ notice of 11 Nov said daily flights would resume from 14 Nov, and the notice updated on 15 Nov does not mention any Dammam suspension. QR1151 has records of operating from 14 Nov to 9 Dec (some dates based on one site; the 14 to 16 Nov flights conflict with other sites), QR1157 has been shown as cancelled since the resumption and has no operating record (some dates based on one site, while another site shows them as ‘departure and arrival unconfirmed’), and QR1155, after being shown as cancelled from 14 to 17 Nov, had its 21 Nov to 9 Dec flights shown as arrived or landed, but some dates are based on one site and sites give different scheduled times, a conflict (according to flight-tracking sites; not an official airline announcement). Dammam airport resumed operations on 22 Oct after the 21 Oct attack (2 killed, 8 injured; Saudi General Authority of Civil Aviation (GACA) statement), and missiles and drones heading for the Eastern Province have also been repeatedly intercepted since November (per the coalition). Check with the airline before booking, and people in Dammam should also consider travelling by road (about 333 km to Doha, about 3.4 hours, excluding border waiting time).",
+    "ar": "<span class='red'>منذ استئناف خط الخطوط الجوية القطرية من الدمام إلى الدوحة في 14 نوفمبر، لا تُوجد سجلات تسيير منتظمة إلا للرحلة QR1151، فيما تظهر الرحلات الأخرى ملغاة أو تتضارب سجلاتها.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية اعتبارًا من 14 نوفمبر، ولا يذكر الإشعار المحدَّث في 15 نوفمبر أي تعليق لرحلات الدمام. وسُجّل تسيير الرحلة QR1151 من 14 نوفمبر إلى 9 ديسمبر (بعض التواريخ وفق موقع واحد، ورحلات 14 إلى 16 نوفمبر تتضارب مع مواقع أخرى)، أما QR1157 فتظهر ملغاة منذ الاستئناف ولا يوجد سجل لتسييرها (بعض التواريخ وفق موقع واحد، بينما يُظهرها موقع آخر بحالة «الإقلاع والوصول غير مؤكَّدين»)، في حين ظهرت QR1155 ملغاة من 14 إلى 17 نوفمبر، ثم ظهرت رحلاتها من 21 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً، غير أن بعض التواريخ مستندة إلى موقع واحد، كما تختلف مواعيدها المجدولة بين المواقع، في تضارب (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). واستأنف مطار الدمام عملياته في 22 أكتوبر بعد هجوم 21 أكتوبر (مقتل شخصين وإصابة 8؛ وفق بيان الهيئة العامة للطيران المدني)، وتوالت منذ نوفمبر أيضًا عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى المنطقة الشرقية (وفق التحالف). يُرجى التأكد لدى شركة الطيران من تسيير الرحلة قبل الحجز، ويُنصح الموجودون في الدمام بالنظر أيضًا في السفر برًّا (نحو 333 كم إلى الدوحة، نحو 3.4 ساعات، دون احتساب الانتظار عند الحدود)."
    },
    "refs": [
     7,
@@ -141,8 +140,8 @@
     68,
     69,
     70,
-    83,
-    84
+    81,
+    82
    ]
   },
   {
@@ -182,9 +181,9 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1185 تغادر جدة 05:10 وتصل إلى الدوحة 07:30 (حسب الجدول) · لم تتأكّد مواعيد بقية الرحلات بعد التخفيض"
    },
    "note": {
-    "ko": "QR1185는 10/25 이후 매일 운항 기록(11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), QR1183은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착 표시(11/24~12/7 편은 2곳에서 도착·착륙 표시, 12/8·12/9 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림)(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 카타르항공 공지에 제다 운항 중단 언급 없음, 감편 기간·해당 편 미발표. 후티는 11/25 제다 항 등 홍해 항구 직원·인근 주민에게 즉시 대피를 경고한 데 이어 11/29에도 제다 등 홍해 항구 공격을 위협하며(후티 측 경고) 같은 날 제다 항 등을 공격했다고 주장(후티 측 주장, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있음(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도 없음.",
-    "en": "QR1185 has records of operating every day since 25 Oct (another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ); QR1183 had no operating record from 26 Oct until its 23 Nov–9 Dec flights were shown as arrived (the 24 Nov to 7 Dec flights are shown as arrived or landed on two sites, the 8 and 9 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ) (according to flight-tracking sites, not an official airline announcement). Qatar Airways’ notice makes no mention of suspending Jeddah flights; duration of the reduction and affected flights not announced. On 25 Nov the Houthis warned employees of Jeddah port and other Red Sea ports and people nearby to evacuate immediately, and on 29 Nov they again threatened to strike Red Sea ports including Jeddah (Houthi warning) and claimed the same day to have attacked targets including Jeddah port (Houthi claim, unconfirmed). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport reported.",
-    "ar": "سُجّل تسيير الرحلة QR1185 يوميًا منذ 25 أكتوبر (ويعرض موقع آخر رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (تظهر رحلات 24 نوفمبر إلى 7 ديسمبر واصلةً أو هابطةً في موقعين، ورحلتا 8 و9 ديسمبر وفق موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة) (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق لرحلات جدة، ولم تُعلن مدة التخفيض ولا الرحلات المعنية. وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا، ثم هدّدوا مجددًا في 29 نوفمبر بضرب موانئ البحر الأحمر ومنها جدة (تحذير حوثي)، وادّعوا في اليوم نفسه مهاجمة أهداف منها ميناء جدة (ادعاء حوثي، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم تُذكر أي آثار على المطار."
+    "ko": "QR1185는 10/25 이후 매일 운항 기록(11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), QR1183은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착 표시(11/24~12/7 편은 2곳에서 도착·착륙 표시, 12/8·12/9 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림)(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 카타르항공 공지에 제다 운항 중단 언급 없음, 감편 기간·해당 편 미발표. 후티는 11/25 제다 항 등 홍해 항구 직원·인근 주민에게 즉시 대피를 경고했고(후티 측 경고), 12/9에도 제다 항을 공격했다고 주장(후티 측 주장, 사우디 당국 발표 없음, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있음(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도 없음.",
+    "en": "QR1185 has records of operating every day since 25 Oct (another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ); QR1183 had no operating record from 26 Oct until its 23 Nov–9 Dec flights were shown as arrived (the 24 Nov to 7 Dec flights are shown as arrived or landed on two sites, the 8 and 9 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ) (according to flight-tracking sites, not an official airline announcement). Qatar Airways’ notice makes no mention of suspending Jeddah flights; duration of the reduction and affected flights not announced. On 25 Nov the Houthis warned employees of Jeddah port and other Red Sea ports and people nearby to evacuate immediately (Houthi warning), and on 9 Dec they claimed to have attacked Jeddah port (Houthi claim; no statement from Saudi authorities; unconfirmed). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport reported.",
+    "ar": "سُجّل تسيير الرحلة QR1185 يوميًا منذ 25 أكتوبر (ويعرض موقع آخر رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (تظهر رحلات 24 نوفمبر إلى 7 ديسمبر واصلةً أو هابطةً في موقعين، ورحلتا 8 و9 ديسمبر وفق موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة) (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق لرحلات جدة، ولم تُعلن مدة التخفيض ولا الرحلات المعنية. وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا (تحذير حوثي)، وادّعوا في 9 ديسمبر مهاجمة ميناء جدة (ادعاء حوثي، دون بيان من السلطات السعودية، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم تُذكر أي آثار على المطار."
    },
    "refs": [
     8,
@@ -200,9 +199,8 @@
     75,
     76,
     77,
-    80,
-    81,
-    82,
+    101,
+    102,
     103,
     104
    ]
@@ -244,9 +242,9 @@
     51,
     53,
     56,
-    81,
-    103,
-    104
+    80,
+    101,
+    102
    ]
   },
   {
@@ -273,9 +271,9 @@
     "ar": "المغادرة من الدمام 04:40 · 10:50 · 22:30 (جدول ما قبل التعليق؛ ولم يتأكّد الجدول بعد الاستئناف)"
    },
    "note": {
-    "ko": "QR1151은 11/14~12/8 운항 기록(일부 날짜는 1곳 기준, 11/14~11/16 편은 다른 사이트와 엇갈림). QR1157은 재개 후 결항 표시(일부 날짜는 1곳 기준이며 다른 1곳은 ‘출도착 미확인’), 운항 기록 없음. QR1155는 11/14~11/17 결항 표시 뒤 11/21~12/9 편이 도착·착륙으로 표시됐으나 일부 날짜는 1곳 기준이고 예정 시각이 사이트마다 달라 엇갈림(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 공항은 10/21 피격(2명 사망·8명 부상) 후 10/22 운영 재개(GACA 발표). 후티는 11/2·11/5 담맘 공항 공격을 주장(후티 측 주장, 확인되지 않음), 동부 지역을 향한 미사일·드론 요격도 11월 이후 잇따랐음(연합군 발표).",
-    "en": "QR1151 has records of operating from 14 Nov to 8 Dec (some dates based on one site; the 14 to 16 Nov flights conflict with other sites). QR1157 has been shown as cancelled since the resumption (some dates based on one site, while another site shows ‘departure and arrival unconfirmed’), with no operating record. QR1155, after being shown as cancelled from 14 to 17 Nov, had its 21 Nov to 9 Dec flights shown as arrived or landed, but some dates are based on one site and scheduled times differ between sites, a conflict (according to flight-tracking sites; not an official airline announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (2 killed, 8 injured; GACA statement). The Houthis claimed attacks on Dammam airport on 2 and 5 Nov (Houthi claims, not confirmed), and missiles and drones heading for the Eastern Province have also been repeatedly intercepted since November (per the coalition).",
-    "ar": "سُجّل تسيير الرحلة QR1151 من 14 نوفمبر إلى 8 ديسمبر (بعض التواريخ وفق موقع واحد، ورحلات 14 إلى 16 نوفمبر تتضارب مع مواقع أخرى). وتظهر QR1157 ملغاة منذ الاستئناف (بعض التواريخ وفق موقع واحد، بينما يُظهرها موقع آخر بحالة «الإقلاع والوصول غير مؤكَّدين») ولا يوجد سجل لتسييرها. وظهرت QR1155 ملغاة من 14 إلى 17 نوفمبر، ثم ظهرت رحلاتها من 21 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً، غير أن بعض التواريخ مستندة إلى موقع واحد، كما تختلف المواعيد المجدولة بين المواقع، في تضارب (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). واستأنف المطار عملياته في 22 أكتوبر بعد هجوم 21 أكتوبر (مقتل شخصين وإصابة 8؛ وفق بيان الهيئة العامة للطيران المدني). وادّعى الحوثيون مهاجمة مطار الدمام يومي 2 و5 نوفمبر (ادعاءات حوثية لم تتأكّد)، كما توالت منذ نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى المنطقة الشرقية (وفق التحالف)."
+    "ko": "QR1151은 11/14~12/9 운항 기록(일부 날짜는 1곳 기준, 11/14~11/16 편은 다른 사이트와 엇갈림). QR1157은 재개 후 결항 표시(일부 날짜는 1곳 기준이며 다른 1곳은 ‘출도착 미확인’), 운항 기록 없음. QR1155는 11/14~11/17 결항 표시 뒤 11/21~12/9 편이 도착·착륙으로 표시됐으나 일부 날짜는 1곳 기준이고 예정 시각이 사이트마다 달라 엇갈림(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 공항은 10/21 피격(2명 사망·8명 부상) 후 10/22 운영 재개(GACA 발표). 후티는 11/2·11/5 담맘 공항 공격을 주장(후티 측 주장, 확인되지 않음), 동부 지역을 향한 미사일·드론 요격도 11월 이후 잇따랐음(연합군 발표).",
+    "en": "QR1151 has records of operating from 14 Nov to 9 Dec (some dates based on one site; the 14 to 16 Nov flights conflict with other sites). QR1157 has been shown as cancelled since the resumption (some dates based on one site, while another site shows ‘departure and arrival unconfirmed’), with no operating record. QR1155, after being shown as cancelled from 14 to 17 Nov, had its 21 Nov to 9 Dec flights shown as arrived or landed, but some dates are based on one site and scheduled times differ between sites, a conflict (according to flight-tracking sites; not an official airline announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (2 killed, 8 injured; GACA statement). The Houthis claimed attacks on Dammam airport on 2 and 5 Nov (Houthi claims, not confirmed), and missiles and drones heading for the Eastern Province have also been repeatedly intercepted since November (per the coalition).",
+    "ar": "سُجّل تسيير الرحلة QR1151 من 14 نوفمبر إلى 9 ديسمبر (بعض التواريخ وفق موقع واحد، ورحلات 14 إلى 16 نوفمبر تتضارب مع مواقع أخرى). وتظهر QR1157 ملغاة منذ الاستئناف (بعض التواريخ وفق موقع واحد، بينما يُظهرها موقع آخر بحالة «الإقلاع والوصول غير مؤكَّدين») ولا يوجد سجل لتسييرها. وظهرت QR1155 ملغاة من 14 إلى 17 نوفمبر، ثم ظهرت رحلاتها من 21 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً، غير أن بعض التواريخ مستندة إلى موقع واحد، كما تختلف المواعيد المجدولة بين المواقع، في تضارب (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). واستأنف المطار عملياته في 22 أكتوبر بعد هجوم 21 أكتوبر (مقتل شخصين وإصابة 8؛ وفق بيان الهيئة العامة للطيران المدني). وادّعى الحوثيون مهاجمة مطار الدمام يومي 2 و5 نوفمبر (ادعاءات حوثية لم تتأكّد)، كما توالت منذ نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى المنطقة الشرقية (وفق التحالف)."
    },
    "refs": [
     11,
@@ -295,8 +293,8 @@
     68,
     69,
     70,
-    83,
-    84
+    81,
+    82
    ]
   },
   {
@@ -413,18 +411,18 @@
     59,
     60,
     61,
+    83,
+    84,
     85,
     86,
     87,
     88,
-    89,
-    90,
-    97,
+    95,
+    98,
+    99,
     100,
     101,
-    102,
-    103,
-    104
+    102
    ]
   },
   {
@@ -458,9 +456,9 @@
    "refs": [
     56,
     73,
-    94,
-    95,
-    96
+    92,
+    93,
+    94
    ]
   }
  ],
@@ -865,11 +863,11 @@
     73,
     78,
     79,
+    89,
+    90,
     91,
-    92,
-    93,
-    98,
-    99
+    96,
+    97
    ]
   },
   {
@@ -1825,16 +1823,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/9 22:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 22:36 on 9 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 22:36 في 9 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/9 23:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 23:40 on 9 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:40 في 9 ديسمبر)"
    },
    "date": "2026-12-09",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/9 22:36경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-za·en-sg 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 22:36 on 9 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks the en-za and en-sg pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 22:36 يوم 9 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت صفحتا en-za وen-sg في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/9 23:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-za·en-sg 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 23:40 on 9 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks the en-za and en-sg pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 23:40 يوم 9 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت صفحتا en-za وen-sg في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -1921,16 +1919,16 @@
   {
    "n": 62,
    "name": {
-    "ko": "Trip.com 항공편 현황 (QR1151, 12/7 12:40경 확인)",
-    "en": "Trip.com flight status (QR1151, checked around 12:40 on 7 Dec)",
-    "ar": "حالة الرحلات على Trip.com (QR1151، تم التحقق نحو الساعة 12:40 في 7 ديسمبر)"
+    "ko": "Trip.com 항공편 현황 (QR1151, 12/9 21:50경 확인)",
+    "en": "Trip.com flight status (QR1151, checked around 21:50 on 9 Dec)",
+    "ar": "حالة الرحلات على Trip.com (QR1151، تم التحقق نحو الساعة 21:50 في 9 ديسمبر)"
    },
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 담맘→도하 QR1151(예정 11:30 출발·12:35 도착): 11/10 편 ‘결항’. 재개일 11/14(토) 편은 11/14 17:40경 확인 때 ‘결항’이었으나 11/15 02:40경 이후 확인 때 ‘도착(Arrived)’(실제 11:56 출발·12:32 도착)으로 표시. 이후 확인에서 11/15~11/24 편 모두 ‘도착(Arrived)’ 표시(11/15 실제 11:49·12:26, 11/16 11:51·12:30, 11/17 12:06·12:45, 11/18 12:18·12:57, 11/19 13:07·13:41, 11/20 11:46·12:19, 11/21 11:47·12:24, 11/22 12:22·12:59, 11/23 11:45·12:18, 11/24 11:34·12:11 출발·도착), 11/25 편 ‘예정’. 11/13 편 표시 없음. 다른 추적 사이트(FlightStats는 11/14 운항하지 않음, aviability 노선 페이지는 11/15·11/16 결항)와 엇갈림. 항공사 공식 발표 아님. 11/26 10:40경 확인 때 11/25(수) 편 ‘도착’(예정 11:30·실제 11:47 출발, 예정 12:35·실제 12:24 도착), 11/26·11/27 편 ‘예정’. 11/26 15:40경 뉴질랜드판(nz.trip.com) 확인 때 11/26(목) 편 ‘도착’(실제 11:43 출발·12:17 도착, 18분 일찍 도착 표시)으로 표시해 aviability 노선 페이지의 11/26 ‘게이트 도착’ 표시와 일치(같은 때 미국판은 아직 ‘예정’). 항공사 공식 발표 아님. 11/27 12:40경 미국판 확인 때 11/24·11/25 ‘도착’(이력표), 11/26(목) ‘도착’(실제 11:44 출발·12:18 도착), 11/27(금) ‘도착’(예정 11:30·실제 11:33 출발, 예정 12:35·실제 12:08 도착). 같은 때 www.trip.com은 11/27 편을 아직 ‘예정’으로, aviability 편명 페이지는 갱신 전 화면에서 ‘예정’으로 표시해 11/27 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/29 01:40경 미국판 확인 때 11/25~11/27 ‘도착’(이력표), 11/28(토) ‘도착’(예정 11:30·실제 11:50 출발, 예정 12:35·실제 12:30 도착), 11/29·11/30 편 ‘예정’. 11/28 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/29 15:40경 국제판(www.trip.com) 확인 때 11/29(일) 편 ‘도착’(예정 11:30·실제 11:39 출발, 예정 12:35·실제 12:17 도착), 11/30 편 ‘예정’. 같은 때 aviability는 11/29 편을 아직 ‘예정’으로 표시해 11/29 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/30 16:40경 국제판 확인 때 11/28 편 ‘도착’(이력표), 11/29(일) 편 ‘도착’(실제 11:39 출발·12:17 도착), 11/30(월) 편 ‘도착’(예정 11:30·실제 12:54 출발, 예정 12:35·실제 13:25 도착, 50분 지연), 12/2 편 ‘예정’. 11/30 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/1 22:40경 국제판 확인 때 11/27~11/30 편 ‘도착’(이력표), 12/1(화) 편 ‘도착’(예정 11:30·실제 12:16 출발, 예정 12:35·실제 12:46 도착, 11분 지연), 12/2·12/3 편 ‘예정’. 12/1 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/3 08:40경 국제판 확인 때 11/29~12/1 편 ‘도착’(이력표), 12/2(수) 편 ‘도착’(예정 11:30·실제 11:51 출발, 예정 12:35·실제 12:29 도착), 12/3 편 ‘예정’. 12/2 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/4 13:40경 국제판 확인 때 11/30~12/3 편 ‘도착’(이력표), 12/4(금) 편 ‘도착’(이력표 11:40·12:15 표시, 20분 일찍 도착), 12/5·12/6 편 ‘예정’. 12/4 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/7 12:40경 국제판 확인 때 12/3~12/6 편 ‘도착’(이력표; 12/5 12:09·12:44, 12/6 11:55·12:28 표시), 12/7(월) 편 ‘비행 중(En route)’(12:14 출발 표시), 12/8·12/9 편 ‘예정’. 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Dammam→Doha QR1151 (scheduled 11:30 departure, 12:35 arrival): the 10 Nov flight ‘Canceled’. The 14 Nov (Sat) flight on the resumption date was shown as ‘Canceled’ at the check around 17:40 on 14 Nov, but as ‘Arrived’ (actual departure 11:56, arrival 12:32) at checks from around 02:40 on 15 Nov onward. Later checks showed all flights from 15 to 24 Nov as ‘Arrived’ (actual departure and arrival: 15 Nov 11:49 and 12:26; 16 Nov 11:51 and 12:30; 17 Nov 12:06 and 12:45; 18 Nov 12:18 and 12:57; 19 Nov 13:07 and 13:41; 20 Nov 11:46 and 12:19; 21 Nov 11:47 and 12:24; 22 Nov 12:22 and 12:59; 23 Nov 11:45 and 12:18; 24 Nov 11:34 and 12:11), and the 25 Nov flight as ‘Scheduled’. No entry for 13 Nov. Conflicts with other tracking sites (FlightStats shows no operation on 14 Nov; the aviability route page shows 15 and 16 Nov as cancelled). Not an official airline announcement. At the 26 Nov 10:40 check: the 25 Nov (Wed) flight ‘arrived’ (scheduled 11:30, actual 11:47 departure; scheduled 12:35, actual 12:24 arrival); the 26 and 27 Nov flights ‘scheduled’. At a check of the New Zealand edition (nz.trip.com) around 15:40 on 26 Nov, the 26 Nov (Thu) flight was shown as ‘Arrived’ (actual 11:43 departure, 12:17 arrival, shown as 18 minutes early), matching the aviability route page’s ‘Arrived at gate’ status for 26 Nov (at the same time the US edition still showed ‘Scheduled’). Not an official airline announcement. At a check of the US edition around 12:40 on 27 Nov: 24 and 25 Nov ‘Arrived’ (history table); 26 Nov (Thu) ‘Arrived’ (actual 11:44 departure, 12:18 arrival); 27 Nov (Fri) ‘Arrived’ (scheduled 11:30, actual 11:33 departure; scheduled 12:35, actual 12:08 arrival). At the same time www.trip.com still showed the 27 Nov flight as ‘Scheduled’, and the aviability flight-number page, not yet refreshed, showed it as ‘Planned’, so the operating record for the 27 Nov flight is based on one site. Not an official airline announcement. At the check around 01:40 on 29 Nov (US site), the 25–27 Nov flights were ‘Arrived’ (history table), the Sat 28 Nov flight ‘Arrived’ (scheduled 11:30, actual 11:50 departure; scheduled 12:35, actual 12:30 arrival), and the 29 and 30 Nov flights ‘Scheduled’. The operating record for the 28 Nov flight is based on one site. Not an official airline announcement. In a check of the international version (www.trip.com) around 15:40 on 29 Nov, the Sun 29 Nov flight was shown as ‘Arrived’ (scheduled 11:30, actual 11:39 departure; scheduled 12:35, actual 12:17 arrival) and the 30 Nov flight as ‘Scheduled’. At the same time aviability still showed the 29 Nov flight as ‘Planned’, so the 29 Nov operating record is based on one site. Not an official airline announcement. At the check of the international version around 16:40 on 30 Nov, the 28 Nov flight was shown as ‘Arrived’ (history table), the Sun 29 Nov flight as ‘Arrived’ (actual 11:39 departure, 12:17 arrival), the Mon 30 Nov flight as ‘Arrived’ (scheduled 11:30, actual 12:54 departure; scheduled 12:35, actual 13:25 arrival, 50 minutes late), and the 2 Dec flight as ‘Scheduled’. The 30 Nov operating record is based on one site. Not an official airline announcement. At the check around 22:40 on 1 Dec (international site), the 27–30 Nov flights were ‘Arrived’ (history table) and the 1 Dec (Tue) flight was ‘Arrived’ (scheduled 11:30, actual 12:16 departure; scheduled 12:35, actual 12:46 arrival, 11 minutes late); the 2 and 3 Dec flights were ‘Scheduled’. The 1 Dec operating record is based on one site. Not an official airline announcement. At the check of the international site around 08:40 on 3 Dec, the 29 Nov–1 Dec flights were ‘Arrived’ (history table), the 2 Dec (Wed) flight was ‘Arrived’ (scheduled 11:30, actual 11:51 departure; scheduled 12:35, actual 12:29 arrival), and the 3 Dec flight was ‘Scheduled’. The 2 Dec operating record is based on one site. Not an official airline announcement. At about 13:40 on 4 Dec, the international site showed the 30 Nov–3 Dec flights as ‘Arrived’ (history table) and the 4 Dec (Fri) flight as ‘Arrived’ (history table 11:40 and 12:15, 20 minutes early); 5 and 6 Dec flights ‘Scheduled’. The 4 Dec operating record is based on one site. Not an official airline announcement. At about 12:40 on 7 Dec, the international site showed the 3–6 Dec flights as ‘Arrived’ (history table; 5 Dec 12:09 and 12:44, 6 Dec 11:55 and 12:28), the 7 Dec (Mon) flight as ‘En route’ (12:14 departure shown), and the 8 and 9 Dec flights as ‘Scheduled’. Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1151 من الدمام إلى الدوحة (الإقلاع المقرر 11:30، والوصول 12:35): رحلة 10 نوفمبر «ملغاة». وكانت رحلة 14 نوفمبر (السبت) في موعد الاستئناف تظهر «ملغاة» عند التحقق نحو الساعة 17:40 يوم 14 نوفمبر، لكنها ظهرت «وصلت (Arrived)» (الإقلاع الفعلي 11:56، والوصول 12:32) عند عمليات التحقق منذ نحو الساعة 02:40 يوم 15 نوفمبر. وأظهرت عمليات التحقق اللاحقة جميع الرحلات من 15 إلى 24 نوفمبر «وصلت (Arrived)» (الإقلاع والوصول الفعليان: 15 نوفمبر 11:49 و12:26؛ 16 نوفمبر 11:51 و12:30؛ 17 نوفمبر 12:06 و12:45؛ 18 نوفمبر 12:18 و12:57؛ 19 نوفمبر 13:07 و13:41؛ 20 نوفمبر 11:46 و12:19؛ 21 نوفمبر 11:47 و12:24؛ 22 نوفمبر 12:22 و12:59؛ 23 نوفمبر 11:45 و12:18؛ 24 نوفمبر 11:34 و12:11)، ورحلة 25 نوفمبر «مجدولة». لا تظهر رحلة 13 نوفمبر. يتعارض ذلك مع مواقع تتبّع أخرى (يُظهر FlightStats عدم تسيير رحلة 14 نوفمبر، وتُظهر صفحة الخط على aviability رحلتي 15 و16 نوفمبر ملغاتين). ليس إعلانًا رسميًا من شركة الطيران. عند التحقق في 26 نوفمبر نحو الساعة 10:40: رحلة 25 نوفمبر (الأربعاء) «وصلت» (المغادرة المقررة 11:30 والفعلية 11:47، والوصول المقرر 12:35 والفعلي 12:24)، ورحلتا 26 و27 نوفمبر «مجدولة». وعند التحقق من النسخة النيوزيلندية (nz.trip.com) نحو الساعة 15:40 يوم 26 نوفمبر، ظهرت رحلة 26 نوفمبر (الخميس) بحالة «وصلت» (الإقلاع الفعلي 11:43 والوصول 12:17، مع الإشارة إلى وصولها مبكرًا بـ18 دقيقة)، بما يتطابق مع حالة «وصلت إلى البوابة» المعروضة لرحلة 26 نوفمبر في صفحة المسار على aviability (وفي الوقت نفسه كانت النسخة الأمريكية لا تزال تعرض «مجدولة»). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الأمريكية نحو الساعة 12:40 يوم 27 نوفمبر: رحلتا 24 و25 نوفمبر «وصلت» (جدول السجل)، ورحلة 26 نوفمبر (الخميس) «وصلت» (الإقلاع الفعلي 11:44، والوصول 12:18)، ورحلة 27 نوفمبر (الجمعة) «وصلت» (الإقلاع المقرر 11:30 والفعلي 11:33، والوصول المقرر 12:35 والفعلي 12:08). وفي الوقت نفسه كان www.trip.com لا يزال يُظهر رحلة 27 نوفمبر «مجدولة»، وكانت صفحة رقم الرحلة على aviability، قبل تحديثها، تُظهرها «مخطط لها»، لذا فإن سجل تسيير رحلة 27 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 01:40 يوم 29 نوفمبر (النسخة الأمريكية)، ظهرت رحلات 25–27 نوفمبر «وصلت» (جدول السجل)، ورحلة السبت 28 نوفمبر «وصلت» (المغادرة المقررة 11:30 والفعلية 11:50، والوصول المقرر 12:35 والفعلي 12:30)، ورحلتا 29 و30 نوفمبر «مجدولة». سجل تسيير رحلة 28 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الدولية (www.trip.com) نحو الساعة 15:40 يوم 29 نوفمبر، ظهرت رحلة الأحد 29 نوفمبر «وصلت» (الإقلاع المقرر 11:30 والفعلي 11:39، والوصول المقرر 12:35 والفعلي 12:17)، ورحلة 30 نوفمبر «مجدولة». وفي الوقت نفسه كان موقع aviability لا يزال يُظهر رحلة 29 نوفمبر «مخططة»، لذا فإن سجل تسيير رحلة 29 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الدولية نحو الساعة 16:40 يوم 30 نوفمبر، ظهرت رحلة 28 نوفمبر «وصلت» (جدول السجل)، ورحلة الأحد 29 نوفمبر «وصلت» (الإقلاع الفعلي 11:39 والوصول 12:17)، ورحلة الاثنين 30 نوفمبر «وصلت» (الإقلاع المقرر 11:30 والفعلي 12:54، والوصول المقرر 12:35 والفعلي 13:25، بتأخير 50 دقيقة)، ورحلة 2 ديسمبر «مجدولة». سجل تسيير رحلة 30 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 22:40 يوم 1 ديسمبر (الموقع الدولي) ظهرت رحلات 27 إلى 30 نوفمبر بحالة «وصلت» (جدول السجل)، وظهرت رحلة 1 ديسمبر (الثلاثاء) بحالة «وصلت» (الإقلاع المقرر 11:30 والفعلي 12:16، والوصول المقرر 12:35 والفعلي 12:46، بتأخير 11 دقيقة)، وظهرت رحلتا 2 و3 ديسمبر بحالة «مجدولة». سجل تسيير رحلة 1 ديسمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من الموقع الدولي نحو الساعة 08:40 يوم 3 ديسمبر، ظهرت رحلات 29 نوفمبر إلى 1 ديسمبر بحالة «وصلت» (جدول السجل)، ورحلة 2 ديسمبر (الأربعاء) بحالة «وصلت» (الإقلاع المقرر 11:30 والفعلي 11:51، والوصول المقرر 12:35 والفعلي 12:29)، ورحلة 3 ديسمبر بحالة «مجدولة». سجل تسيير رحلة 2 ديسمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 13:40 في 4 ديسمبر، أظهر الموقع الدولي رحلات 30 نوفمبر إلى 3 ديسمبر بحالة «وصلت» (جدول السجل)، ورحلة 4 ديسمبر (الجمعة) بحالة «وصلت» (11:40 و12:15 في جدول السجل، قبل الموعد بـ20 دقيقة)، ورحلتي 5 و6 ديسمبر بحالة «مجدولة». ويستند سجل تسيير رحلة 4 ديسمبر إلى موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 12:40 في 7 ديسمبر، أظهر الموقع الدولي رحلات 3 إلى 6 ديسمبر بحالة «وصلت» (جدول السجل؛ 5 ديسمبر 12:09 و12:44، و6 ديسمبر 11:55 و12:28)، ورحلة 7 ديسمبر (الاثنين) بحالة «في الطريق» (مع عرض المغادرة 12:14)، ورحلتي 8 و9 ديسمبر بحالة «مجدولة». ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 담맘→도하 QR1151(예정 11:30 출발·12:35 도착): 11/10 편 ‘결항’. 재개일 11/14(토) 편은 11/14 17:40경 확인 때 ‘결항’이었으나 11/15 02:40경 이후 확인 때 ‘도착(Arrived)’(실제 11:56 출발·12:32 도착)으로 표시. 이후 확인에서 11/15~11/24 편 모두 ‘도착(Arrived)’ 표시(11/15 실제 11:49·12:26, 11/16 11:51·12:30, 11/17 12:06·12:45, 11/18 12:18·12:57, 11/19 13:07·13:41, 11/20 11:46·12:19, 11/21 11:47·12:24, 11/22 12:22·12:59, 11/23 11:45·12:18, 11/24 11:34·12:11 출발·도착), 11/25 편 ‘예정’. 11/13 편 표시 없음. 다른 추적 사이트(FlightStats는 11/14 운항하지 않음, aviability 노선 페이지는 11/15·11/16 결항)와 엇갈림. 항공사 공식 발표 아님. 11/26 10:40경 확인 때 11/25(수) 편 ‘도착’(예정 11:30·실제 11:47 출발, 예정 12:35·실제 12:24 도착), 11/26·11/27 편 ‘예정’. 11/26 15:40경 뉴질랜드판(nz.trip.com) 확인 때 11/26(목) 편 ‘도착’(실제 11:43 출발·12:17 도착, 18분 일찍 도착 표시)으로 표시해 aviability 노선 페이지의 11/26 ‘게이트 도착’ 표시와 일치(같은 때 미국판은 아직 ‘예정’). 항공사 공식 발표 아님. 11/27 12:40경 미국판 확인 때 11/24·11/25 ‘도착’(이력표), 11/26(목) ‘도착’(실제 11:44 출발·12:18 도착), 11/27(금) ‘도착’(예정 11:30·실제 11:33 출발, 예정 12:35·실제 12:08 도착). 같은 때 www.trip.com은 11/27 편을 아직 ‘예정’으로, aviability 편명 페이지는 갱신 전 화면에서 ‘예정’으로 표시해 11/27 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/29 01:40경 미국판 확인 때 11/25~11/27 ‘도착’(이력표), 11/28(토) ‘도착’(예정 11:30·실제 11:50 출발, 예정 12:35·실제 12:30 도착), 11/29·11/30 편 ‘예정’. 11/28 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/29 15:40경 국제판(www.trip.com) 확인 때 11/29(일) 편 ‘도착’(예정 11:30·실제 11:39 출발, 예정 12:35·실제 12:17 도착), 11/30 편 ‘예정’. 같은 때 aviability는 11/29 편을 아직 ‘예정’으로 표시해 11/29 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/30 16:40경 국제판 확인 때 11/28 편 ‘도착’(이력표), 11/29(일) 편 ‘도착’(실제 11:39 출발·12:17 도착), 11/30(월) 편 ‘도착’(예정 11:30·실제 12:54 출발, 예정 12:35·실제 13:25 도착, 50분 지연), 12/2 편 ‘예정’. 11/30 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/1 22:40경 국제판 확인 때 11/27~11/30 편 ‘도착’(이력표), 12/1(화) 편 ‘도착’(예정 11:30·실제 12:16 출발, 예정 12:35·실제 12:46 도착, 11분 지연), 12/2·12/3 편 ‘예정’. 12/1 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/3 08:40경 국제판 확인 때 11/29~12/1 편 ‘도착’(이력표), 12/2(수) 편 ‘도착’(예정 11:30·실제 11:51 출발, 예정 12:35·실제 12:29 도착), 12/3 편 ‘예정’. 12/2 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/4 13:40경 국제판 확인 때 11/30~12/3 편 ‘도착’(이력표), 12/4(금) 편 ‘도착’(이력표 11:40·12:15 표시, 20분 일찍 도착), 12/5·12/6 편 ‘예정’. 12/4 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 12/7 12:40경 국제판 확인 때 12/3~12/6 편 ‘도착’(이력표; 12/5 12:09·12:44, 12/6 11:55·12:28 표시), 12/7(월) 편 ‘비행 중(En route)’(12:14 출발 표시), 12/8·12/9 편 ‘예정’. 항공사 공식 발표 아님. 12/9 21:50경 국제판 확인 때 12/5~12/8 편 ‘도착’(이력표; 12/7 12:14·12:51, 12/8 11:56·12:33 표시), 12/9(수) 편 ‘도착’(예정 11:30·실제 12:46 출발, 예정 12:35·실제 13:21 도착, 46분 지연), 12/10·12/11 편 ‘예정’. 12/9 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Dammam→Doha QR1151 (scheduled 11:30 departure, 12:35 arrival): the 10 Nov flight ‘Canceled’. The 14 Nov (Sat) flight on the resumption date was shown as ‘Canceled’ at the check around 17:40 on 14 Nov, but as ‘Arrived’ (actual departure 11:56, arrival 12:32) at checks from around 02:40 on 15 Nov onward. Later checks showed all flights from 15 to 24 Nov as ‘Arrived’ (actual departure and arrival: 15 Nov 11:49 and 12:26; 16 Nov 11:51 and 12:30; 17 Nov 12:06 and 12:45; 18 Nov 12:18 and 12:57; 19 Nov 13:07 and 13:41; 20 Nov 11:46 and 12:19; 21 Nov 11:47 and 12:24; 22 Nov 12:22 and 12:59; 23 Nov 11:45 and 12:18; 24 Nov 11:34 and 12:11), and the 25 Nov flight as ‘Scheduled’. No entry for 13 Nov. Conflicts with other tracking sites (FlightStats shows no operation on 14 Nov; the aviability route page shows 15 and 16 Nov as cancelled). Not an official airline announcement. At the 26 Nov 10:40 check: the 25 Nov (Wed) flight ‘arrived’ (scheduled 11:30, actual 11:47 departure; scheduled 12:35, actual 12:24 arrival); the 26 and 27 Nov flights ‘scheduled’. At a check of the New Zealand edition (nz.trip.com) around 15:40 on 26 Nov, the 26 Nov (Thu) flight was shown as ‘Arrived’ (actual 11:43 departure, 12:17 arrival, shown as 18 minutes early), matching the aviability route page’s ‘Arrived at gate’ status for 26 Nov (at the same time the US edition still showed ‘Scheduled’). Not an official airline announcement. At a check of the US edition around 12:40 on 27 Nov: 24 and 25 Nov ‘Arrived’ (history table); 26 Nov (Thu) ‘Arrived’ (actual 11:44 departure, 12:18 arrival); 27 Nov (Fri) ‘Arrived’ (scheduled 11:30, actual 11:33 departure; scheduled 12:35, actual 12:08 arrival). At the same time www.trip.com still showed the 27 Nov flight as ‘Scheduled’, and the aviability flight-number page, not yet refreshed, showed it as ‘Planned’, so the operating record for the 27 Nov flight is based on one site. Not an official airline announcement. At the check around 01:40 on 29 Nov (US site), the 25–27 Nov flights were ‘Arrived’ (history table), the Sat 28 Nov flight ‘Arrived’ (scheduled 11:30, actual 11:50 departure; scheduled 12:35, actual 12:30 arrival), and the 29 and 30 Nov flights ‘Scheduled’. The operating record for the 28 Nov flight is based on one site. Not an official airline announcement. In a check of the international version (www.trip.com) around 15:40 on 29 Nov, the Sun 29 Nov flight was shown as ‘Arrived’ (scheduled 11:30, actual 11:39 departure; scheduled 12:35, actual 12:17 arrival) and the 30 Nov flight as ‘Scheduled’. At the same time aviability still showed the 29 Nov flight as ‘Planned’, so the 29 Nov operating record is based on one site. Not an official airline announcement. At the check of the international version around 16:40 on 30 Nov, the 28 Nov flight was shown as ‘Arrived’ (history table), the Sun 29 Nov flight as ‘Arrived’ (actual 11:39 departure, 12:17 arrival), the Mon 30 Nov flight as ‘Arrived’ (scheduled 11:30, actual 12:54 departure; scheduled 12:35, actual 13:25 arrival, 50 minutes late), and the 2 Dec flight as ‘Scheduled’. The 30 Nov operating record is based on one site. Not an official airline announcement. At the check around 22:40 on 1 Dec (international site), the 27–30 Nov flights were ‘Arrived’ (history table) and the 1 Dec (Tue) flight was ‘Arrived’ (scheduled 11:30, actual 12:16 departure; scheduled 12:35, actual 12:46 arrival, 11 minutes late); the 2 and 3 Dec flights were ‘Scheduled’. The 1 Dec operating record is based on one site. Not an official airline announcement. At the check of the international site around 08:40 on 3 Dec, the 29 Nov–1 Dec flights were ‘Arrived’ (history table), the 2 Dec (Wed) flight was ‘Arrived’ (scheduled 11:30, actual 11:51 departure; scheduled 12:35, actual 12:29 arrival), and the 3 Dec flight was ‘Scheduled’. The 2 Dec operating record is based on one site. Not an official airline announcement. At about 13:40 on 4 Dec, the international site showed the 30 Nov–3 Dec flights as ‘Arrived’ (history table) and the 4 Dec (Fri) flight as ‘Arrived’ (history table 11:40 and 12:15, 20 minutes early); 5 and 6 Dec flights ‘Scheduled’. The 4 Dec operating record is based on one site. Not an official airline announcement. At about 12:40 on 7 Dec, the international site showed the 3–6 Dec flights as ‘Arrived’ (history table; 5 Dec 12:09 and 12:44, 6 Dec 11:55 and 12:28), the 7 Dec (Mon) flight as ‘En route’ (12:14 departure shown), and the 8 and 9 Dec flights as ‘Scheduled’. Not an official airline announcement. At about 21:50 on 9 Dec, the international site showed the 5–8 Dec flights as ‘Arrived’ (history table; 7 Dec 12:14 and 12:51, 8 Dec 11:56 and 12:33), the 9 Dec (Wed) flight as ‘Arrived’ (scheduled 11:30, actual 12:46 departure; scheduled 12:35, actual 13:21 arrival, 46 minutes late), and the 10 and 11 Dec flights as ‘Scheduled’. The 9 Dec operating record is based on one site. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1151 من الدمام إلى الدوحة (الإقلاع المقرر 11:30، والوصول 12:35): رحلة 10 نوفمبر «ملغاة». وكانت رحلة 14 نوفمبر (السبت) في موعد الاستئناف تظهر «ملغاة» عند التحقق نحو الساعة 17:40 يوم 14 نوفمبر، لكنها ظهرت «وصلت (Arrived)» (الإقلاع الفعلي 11:56، والوصول 12:32) عند عمليات التحقق منذ نحو الساعة 02:40 يوم 15 نوفمبر. وأظهرت عمليات التحقق اللاحقة جميع الرحلات من 15 إلى 24 نوفمبر «وصلت (Arrived)» (الإقلاع والوصول الفعليان: 15 نوفمبر 11:49 و12:26؛ 16 نوفمبر 11:51 و12:30؛ 17 نوفمبر 12:06 و12:45؛ 18 نوفمبر 12:18 و12:57؛ 19 نوفمبر 13:07 و13:41؛ 20 نوفمبر 11:46 و12:19؛ 21 نوفمبر 11:47 و12:24؛ 22 نوفمبر 12:22 و12:59؛ 23 نوفمبر 11:45 و12:18؛ 24 نوفمبر 11:34 و12:11)، ورحلة 25 نوفمبر «مجدولة». لا تظهر رحلة 13 نوفمبر. يتعارض ذلك مع مواقع تتبّع أخرى (يُظهر FlightStats عدم تسيير رحلة 14 نوفمبر، وتُظهر صفحة الخط على aviability رحلتي 15 و16 نوفمبر ملغاتين). ليس إعلانًا رسميًا من شركة الطيران. عند التحقق في 26 نوفمبر نحو الساعة 10:40: رحلة 25 نوفمبر (الأربعاء) «وصلت» (المغادرة المقررة 11:30 والفعلية 11:47، والوصول المقرر 12:35 والفعلي 12:24)، ورحلتا 26 و27 نوفمبر «مجدولة». وعند التحقق من النسخة النيوزيلندية (nz.trip.com) نحو الساعة 15:40 يوم 26 نوفمبر، ظهرت رحلة 26 نوفمبر (الخميس) بحالة «وصلت» (الإقلاع الفعلي 11:43 والوصول 12:17، مع الإشارة إلى وصولها مبكرًا بـ18 دقيقة)، بما يتطابق مع حالة «وصلت إلى البوابة» المعروضة لرحلة 26 نوفمبر في صفحة المسار على aviability (وفي الوقت نفسه كانت النسخة الأمريكية لا تزال تعرض «مجدولة»). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الأمريكية نحو الساعة 12:40 يوم 27 نوفمبر: رحلتا 24 و25 نوفمبر «وصلت» (جدول السجل)، ورحلة 26 نوفمبر (الخميس) «وصلت» (الإقلاع الفعلي 11:44، والوصول 12:18)، ورحلة 27 نوفمبر (الجمعة) «وصلت» (الإقلاع المقرر 11:30 والفعلي 11:33، والوصول المقرر 12:35 والفعلي 12:08). وفي الوقت نفسه كان www.trip.com لا يزال يُظهر رحلة 27 نوفمبر «مجدولة»، وكانت صفحة رقم الرحلة على aviability، قبل تحديثها، تُظهرها «مخطط لها»، لذا فإن سجل تسيير رحلة 27 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 01:40 يوم 29 نوفمبر (النسخة الأمريكية)، ظهرت رحلات 25–27 نوفمبر «وصلت» (جدول السجل)، ورحلة السبت 28 نوفمبر «وصلت» (المغادرة المقررة 11:30 والفعلية 11:50، والوصول المقرر 12:35 والفعلي 12:30)، ورحلتا 29 و30 نوفمبر «مجدولة». سجل تسيير رحلة 28 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الدولية (www.trip.com) نحو الساعة 15:40 يوم 29 نوفمبر، ظهرت رحلة الأحد 29 نوفمبر «وصلت» (الإقلاع المقرر 11:30 والفعلي 11:39، والوصول المقرر 12:35 والفعلي 12:17)، ورحلة 30 نوفمبر «مجدولة». وفي الوقت نفسه كان موقع aviability لا يزال يُظهر رحلة 29 نوفمبر «مخططة»، لذا فإن سجل تسيير رحلة 29 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من النسخة الدولية نحو الساعة 16:40 يوم 30 نوفمبر، ظهرت رحلة 28 نوفمبر «وصلت» (جدول السجل)، ورحلة الأحد 29 نوفمبر «وصلت» (الإقلاع الفعلي 11:39 والوصول 12:17)، ورحلة الاثنين 30 نوفمبر «وصلت» (الإقلاع المقرر 11:30 والفعلي 12:54، والوصول المقرر 12:35 والفعلي 13:25، بتأخير 50 دقيقة)، ورحلة 2 ديسمبر «مجدولة». سجل تسيير رحلة 30 نوفمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 22:40 يوم 1 ديسمبر (الموقع الدولي) ظهرت رحلات 27 إلى 30 نوفمبر بحالة «وصلت» (جدول السجل)، وظهرت رحلة 1 ديسمبر (الثلاثاء) بحالة «وصلت» (الإقلاع المقرر 11:30 والفعلي 12:16، والوصول المقرر 12:35 والفعلي 12:46، بتأخير 11 دقيقة)، وظهرت رحلتا 2 و3 ديسمبر بحالة «مجدولة». سجل تسيير رحلة 1 ديسمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق من الموقع الدولي نحو الساعة 08:40 يوم 3 ديسمبر، ظهرت رحلات 29 نوفمبر إلى 1 ديسمبر بحالة «وصلت» (جدول السجل)، ورحلة 2 ديسمبر (الأربعاء) بحالة «وصلت» (الإقلاع المقرر 11:30 والفعلي 11:51، والوصول المقرر 12:35 والفعلي 12:29)، ورحلة 3 ديسمبر بحالة «مجدولة». سجل تسيير رحلة 2 ديسمبر وفق موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 13:40 في 4 ديسمبر، أظهر الموقع الدولي رحلات 30 نوفمبر إلى 3 ديسمبر بحالة «وصلت» (جدول السجل)، ورحلة 4 ديسمبر (الجمعة) بحالة «وصلت» (11:40 و12:15 في جدول السجل، قبل الموعد بـ20 دقيقة)، ورحلتي 5 و6 ديسمبر بحالة «مجدولة». ويستند سجل تسيير رحلة 4 ديسمبر إلى موقع واحد. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 12:40 في 7 ديسمبر، أظهر الموقع الدولي رحلات 3 إلى 6 ديسمبر بحالة «وصلت» (جدول السجل؛ 5 ديسمبر 12:09 و12:44، و6 ديسمبر 11:55 و12:28)، ورحلة 7 ديسمبر (الاثنين) بحالة «في الطريق» (مع عرض المغادرة 12:14)، ورحلتي 8 و9 ديسمبر بحالة «مجدولة». ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 21:50 في 9 ديسمبر، أظهر الموقع الدولي رحلات 5 إلى 8 ديسمبر بحالة «وصلت» (جدول السجل؛ 7 ديسمبر 12:14 و12:51، و8 ديسمبر 11:56 و12:33)، ورحلة 9 ديسمبر (الأربعاء) بحالة «وصلت» (المغادرة المجدولة 11:30 والفعلية 12:46، والوصول المجدول 12:35 والفعلي 13:21، بتأخير 46 دقيقة)، ورحلتي 10 و11 ديسمبر بحالة «مجدولة». ويستند سجل تسيير رحلة 9 ديسمبر إلى موقع واحد. ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://www.trip.com/flights/status-qr1151/"
   },
@@ -2209,22 +2207,6 @@
   {
    "n": 80,
    "name": {
-    "ko": "알자지라 (Al Jazeera, 11/29 게재)",
-    "en": "Al Jazeera (published 29 Nov)",
-    "ar": "الجزيرة (نُشر في 29 نوفمبر)"
-   },
-   "date": "2026-11-29",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/29(일) 게재: 후티가 일요일 제다를 포함한 사우디 홍해 항구를 공격하겠다고 위협(후티 측 경고). 후티 계열 매체는 사우디의 예멘 라스이사 항 공격을 보도. 사우디 영토 내 새 피격·피해·공항 영향 언급 없음.",
-    "en": "Published 29 Nov (Sun): on Sunday the Houthis threatened to strike Saudi Arabia’s Red Sea ports, including in Jeddah (Houthi warning). Houthi-affiliated media reported a Saudi attack on Yemen’s Ras Isa port. No new strikes, damage or airport impact on Saudi territory mentioned.",
-    "ar": "نُشر في 29 نوفمبر (الأحد): هدّد الحوثيون يوم الأحد بضرب الموانئ السعودية على البحر الأحمر، ومنها جدة (تحذير حوثي). وأفادت وسائل إعلام تابعة للحوثيين بهجوم سعودي على ميناء رأس عيسى في اليمن. ولم يُذكر أي استهداف أو ضرر جديد أو تأثير على المطارات داخل الأراضي السعودية."
-   },
-   "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
-  },
-  {
-   "n": 81,
-   "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 11/29 게재·11/30 갱신)",
     "en": "Anadolu Agency (published 29 Nov, updated 30 Nov)",
     "ar": "وكالة الأناضول (نُشر في 29 نوفمبر وحُدِّث في 30 نوفمبر)"
@@ -2239,23 +2221,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-3-houthi-cruise-missiles-drone-in-western-saudi-arabia/4142374"
   },
   {
-   "n": 82,
-   "name": {
-    "ko": "tafs.uz (11/30 02:05 우즈베키스탄 시각)",
-    "en": "tafs.uz (30 Nov, 02:05 Uzbekistan time)",
-    "ar": "tafs.uz (30 نوفمبر، 02:05 بتوقيت أوزبكستان)"
-   },
-   "date": "2026-11-30",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "연합군 사령부가 사우디 서부에서 순항미사일 3발과 드론 1기를 요격했다고 발표(구체적 위치·사상자 언급 없음). 후티는 가스 시설과 제다 항을 포함한 사우디 시설을 공격했다고 주장(후티 측 주장, 결과 언급 없음). 공항·항공편 언급 없음.",
-    "en": "The coalition command said it intercepted three cruise missiles and a drone in western Saudi Arabia (no specific locations or casualties given). The Houthis claimed attacks on Saudi facilities including gas facilities and the port of Jeddah (Houthi claim; no outcomes given). No mention of airports or flights.",
-    "ar": "أعلنت قيادة التحالف اعتراض ثلاثة صواريخ كروز وطائرة مسيّرة في غرب السعودية (دون ذكر مواقع محددة أو إصابات). وادّعى الحوثيون مهاجمة منشآت سعودية منها منشآت غاز وميناء جدة (ادعاء حوثي، دون ذكر النتائج). ولم تُذكر المطارات أو الرحلات."
-   },
-   "url": "https://tafs.uz/en/2026/11/30/saudi-led-coalition-says-it-intercepted-three-cruise-missiles-and-a-houthi-drone"
-  },
-  {
-   "n": 83,
+   "n": 81,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 12/1 08:28 IST)",
     "en": "Reuters (via Devdiscourse, 08:28 IST, 1 Dec)",
@@ -2271,7 +2237,7 @@
    "url": "https://www.devdiscourse.com/article/international/4014328-saudi-led-coalition-says-it-intercepts-houthi-missiles-drones"
   },
   {
-   "n": 84,
+   "n": 82,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, UA.NEWS 인용 게재, 12/1 05:28)",
     "en": "Anadolu Agency (cited by UA.NEWS, 05:28, 1 Dec)",
@@ -2287,7 +2253,7 @@
    "url": "https://ua.news/en/dovkolo-svitu/saudivska-koalitsiia-zaiavila-pro-perekhoplennia-dvokh-raket-i-shesti-droniv-anadolu"
   },
   {
-   "n": 85,
+   "n": 83,
    "name": {
     "ko": "뉴아랍 (The New Arab, 12/3 16:56 UTC)",
     "en": "The New Arab (3 Dec, 16:56 UTC)",
@@ -2303,7 +2269,7 @@
    "url": "https://newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
   },
   {
-   "n": 86,
+   "n": 84,
    "name": {
     "ko": "아나돌루 통신 (Anadolu Agency, 12/3)",
     "en": "Anadolu Agency (3 Dec)",
@@ -2319,7 +2285,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117"
   },
   {
-   "n": 87,
+   "n": 85,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
@@ -2335,7 +2301,7 @@
    }
   },
   {
-   "n": 88,
+   "n": 86,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.socialnews.xyz/2026/12/05/yemens-houthis-threaten-strikes-on-riyadh-warn-airlines",
@@ -2351,7 +2317,7 @@
    }
   },
   {
-   "n": 89,
+   "n": 87,
    "date": "2026-12-06",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-confirms-projectile-attack-on-riyadhs-al-faisaliah-tower-1.500773369",
@@ -2367,7 +2333,7 @@
    }
   },
   {
-   "n": 90,
+   "n": 88,
    "date": "2026-12-06",
    "kind": "언론 보도",
    "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
@@ -2383,7 +2349,7 @@
    }
   },
   {
-   "n": 91,
+   "n": 89,
    "date": "2026-12-07",
    "kind": "언론 보도",
    "url": "https://www.devdiscourse.com/article/international/4017411-saudi-led-coalition-says-houthis-attacked-farasan-power-plant",
@@ -2399,7 +2365,7 @@
    }
   },
   {
-   "n": 92,
+   "n": 90,
    "date": "2026-12-07",
    "kind": "언론 보도",
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition/4149944",
@@ -2415,7 +2381,7 @@
    }
   },
   {
-   "n": 93,
+   "n": 91,
    "date": "2026-12-07",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-strike-targets-office-tower-in-riyadh-civil-defense-says-3015404",
@@ -2431,7 +2397,7 @@
    }
   },
   {
-   "n": 94,
+   "n": 92,
    "date": "2026-12-08",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658",
@@ -2447,7 +2413,7 @@
    }
   },
   {
-   "n": 95,
+   "n": 93,
    "date": "2026-12-08",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-four-injured-in-houthi-drone-attack-on-gas-station-1.500775606",
@@ -2463,7 +2429,7 @@
    }
   },
   {
-   "n": 96,
+   "n": 94,
    "date": "2026-12-08",
    "kind": "언론 보도",
    "url": "https://www.jpost.com/middle-east/article-917525",
@@ -2479,7 +2445,7 @@
    }
   },
   {
-   "n": 97,
+   "n": 95,
    "name": {
     "ko": "튀르키예투데이 (Türkiye Today, 12/8 22:03 GMT+3)",
     "en": "Türkiye Today (8 Dec, 22:03 GMT+3)",
@@ -2495,7 +2461,7 @@
    }
   },
   {
-   "n": 98,
+   "n": 96,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/8 18:39 GMT)",
     "en": "Middle East Eye (8 Dec, 18:39 GMT)",
@@ -2511,7 +2477,7 @@
    }
   },
   {
-   "n": 99,
+   "n": 97,
    "name": {
     "ko": "신화통신 (Xinhua, 12/9)",
     "en": "Xinhua (9 Dec)",
@@ -2527,7 +2493,7 @@
    }
   },
   {
-   "n": 100,
+   "n": 98,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
@@ -2543,7 +2509,7 @@
    }
   },
   {
-   "n": 101,
+   "n": 99,
    "name": {
     "ko": "AFP (Times of Israel 게재, 12/9 02:38 이스라엘 시각)",
     "en": "AFP (via The Times of Israel, 9 Dec 02:38 Israel time)",
@@ -2559,7 +2525,7 @@
    }
   },
   {
-   "n": 102,
+   "n": 100,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/9 게재)",
     "en": "Al Jazeera (published 9 Dec)",
@@ -2575,7 +2541,7 @@
    }
   },
   {
-   "n": 103,
+   "n": 101,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-houthi-missile-2-drones-targeting-saudi-arabia/4152580",
@@ -2591,7 +2557,7 @@
    }
   },
   {
-   "n": 104,
+   "n": 102,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.trtworld.com/article/cc824d76c75a",
@@ -2605,6 +2571,38 @@
     "en": "Wed 9 Dec: in separate statements, coalition spokesman Turki al-Maliki said a cruise missile launched by the Houthis toward western Saudi Arabia and two drones toward the Riyadh region were intercepted and destroyed. No casualties or damage reported. No mention of airports.",
     "ar": "الأربعاء 9 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيانات منفصلة اعتراض وتدمير صاروخ جوّال أطلقه الحوثيون نحو غرب السعودية وطائرتين مسيّرتين نحو منطقة الرياض. دون الإبلاغ عن إصابات أو أضرار. دون ذكر المطارات."
    }
+  },
+  {
+   "n": 103,
+   "name": {
+    "ko": "아나돌루통신 (Anadolu Agency, 12/9 게재)",
+    "en": "Anadolu Agency (published 9 Dec)",
+    "ar": "وكالة الأناضول (نُشر في 9 ديسمبر)"
+   },
+   "date": "2026-12-09",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/9(수) 게재: 후티가 리야드 킹덤타워, 제다 항, 지잔 발전소, 카미스무샤이트 가스 시설, 파라산 섬 발전소 등 사우디 내 5곳을 공격했다고 주장(후티 측 주장). 제다 항에 대해서는 사우디 당국이 즉각 논평하지 않음. 공항 언급 없음.",
+    "en": "Published 9 Dec (Wed): the Houthis claimed five attacks in Saudi Arabia, on Riyadh’s Kingdom Tower, Jeddah port, a power station in Jazan, a gas facility in Khamis Mushait and a power plant on Farasan Island (Houthi claim). Saudi authorities made no immediate comment on Jeddah port. No airport mentioned.",
+    "ar": "نُشر في 9 ديسمبر (الأربعاء): ادّعى الحوثيون تنفيذ خمس هجمات في السعودية استهدفت برج المملكة في الرياض وميناء جدة ومحطة كهرباء في جازان ومنشأة غاز في خميس مشيط ومحطة كهرباء في جزيرة فرسان (ادعاء حوثي). ولم تعلّق السلطات السعودية فورًا على ما يخص ميناء جدة. لا ذكر لأي مطار."
+   },
+   "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadh-s-kingdom-tower-jeddah-port/4153366"
+  },
+  {
+   "n": 104,
+   "name": {
+    "ko": "타스통신 (TASS, 12/9 게재)",
+    "en": "TASS (published 9 Dec)",
+    "ar": "وكالة تاس (نُشر في 9 ديسمبر)"
+   },
+   "date": "2026-12-09",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/9 도하발 게재: 후티 군 대변인 야흐야 사리가 리야드 킹덤센터, 제다 항, 지잔 발전소, 카미스무샤이트 가스 단지, 파라산 섬 발전소를 공격했다고 주장(후티 측 주장). 사우디 민방위청은 킹덤센터 피격·13명 부상만 발표했고 다른 목표는 확인하지 않음. 공항 언급 없음.",
+    "en": "Published 9 Dec, Doha dateline: Houthi military spokesman Yahya Saree claimed attacks on Riyadh’s Kingdom Centre, Jeddah port, a power plant in Jazan, a gas complex in Khamis Mushait and a power plant on Farasan Island (Houthi claim). Saudi Civil Defence reported only the Kingdom Centre strike and 13 injuries, and did not confirm the other targets. No airport mentioned.",
+    "ar": "نُشر في 9 ديسمبر من الدوحة: ادّعى المتحدث العسكري الحوثي يحيى سريع مهاجمة مركز المملكة في الرياض وميناء جدة ومحطة كهرباء في جازان ومجمع غاز في خميس مشيط ومحطة كهرباء في جزيرة فرسان (ادعاء حوثي). ولم يُعلن الدفاع المدني السعودي إلا عن إصابة مركز المملكة وجرح 13 شخصًا، ولم يؤكد الأهداف الأخرى. لا ذكر لأي مطار."
+   },
+   "url": "https://tass.com/world/2232063"
   }
  ]
 }

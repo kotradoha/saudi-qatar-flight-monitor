@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T12:36:00+03:00",
+ "updated_at": "2026-12-09T14:40:00+03:00",
  "window_start": "2026-12-09",
  "pills": [
   {
@@ -1537,16 +1537,16 @@
   {
    "n": 38,
    "name": {
-    "ko": "aviability 항공편 현황 (SV540, 11/21 15:40경 확인)",
-    "en": "aviability flight status (SV540, checked around 15:40 on 21 Nov)",
-    "ar": "حالة الرحلات على aviability (SV540، تم التحقق منها نحو الساعة 15:40 يوم 21 نوفمبر)"
+    "ko": "aviability 항공편 현황 (SV540, 12/9 14:40경 확인)",
+    "en": "aviability flight status (SV540, checked around 14:40 on 9 Dec)",
+    "ar": "حالة الرحلات على aviability (SV540، تم التحقق منها نحو الساعة 14:40 يوم 9 ديسمبر)"
    },
-   "date": "2026-11-21",
+   "date": "2026-12-09",
    "kind": "항공편 추적",
    "what": {
-    "ko": "사우디아 SV540 리야드→도하: 이전 확인 때 11/3(화) 편 게이트 출발 12:36·이륙 12:41, 도하 착륙 13:46·게이트 도착 13:51 표시. 11/16 20:36경 확인 때 11/16(월) 편 리야드(2터미널) 출발 ‘착륙(Landed)’(예정 12:40 출발·14:00 도착, 실제 이륙 12:49·착륙 14:01) 표시, 11/14·11/18 편은 상세 정보 없음. 11/21 15:40경 확인 때 11/21(토) 편 리야드(2터미널) 출발 ‘게이트 도착(Arrived at gate)’(예정 12:40 출발·14:00 도착, 실제 이륙 13:13·착륙 14:24·게이트 도착 14:31, 31분 지연) 표시. 항공사 공식 발표 아님.",
-    "en": "Saudia SV540 Riyadh→Doha: an earlier check showed the Tue 3 Nov flight with gate departure 12:36, take-off 12:41, landing in Doha 13:46 and gate arrival 13:51. At the check around 20:36 on 16 Nov, the Mon 16 Nov flight from Riyadh (Terminal 2) was shown as ‘Landed’ (scheduled departure 12:40, arrival 14:00; actual take-off 12:49, landing 14:01); no details shown for the 14 Nov and 18 Nov flights. At the check around 15:40 on 21 Nov, the Sat 21 Nov flight from Riyadh (Terminal 2) was shown as ‘Arrived at gate’ (scheduled departure 12:40, arrival 14:00; actual take-off 13:13, landing 14:24, gate arrival 14:31, 31 minutes late). Not an official airline announcement.",
-    "ar": "رحلة الخطوط السعودية SV540 من الرياض إلى الدوحة: أظهر تحقق سابق رحلة الثلاثاء 3 نوفمبر بمغادرة من البوابة 12:36 وإقلاع 12:41 وهبوط في الدوحة 13:46 ووصول إلى البوابة 13:51. وعند التحقق نحو الساعة 20:36 يوم 16 نوفمبر ظهرت رحلة الاثنين 16 نوفمبر من الرياض (الصالة 2) بحالة «هبطت» (المغادرة المقررة 12:40 والوصول المقرر 14:00؛ الإقلاع الفعلي 12:49 والهبوط 14:01)، ولا توجد تفاصيل لرحلتي 14 و18 نوفمبر. وعند التحقق نحو الساعة 15:40 يوم 21 نوفمبر ظهرت رحلة السبت 21 نوفمبر من الرياض (الصالة 2) بحالة «وصلت إلى البوابة» (المغادرة المقررة 12:40 والوصول المقرر 14:00؛ الإقلاع الفعلي 13:13 والهبوط 14:24 والوصول إلى البوابة 14:31، بتأخير 31 دقيقة). ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "사우디아 SV540 리야드→도하: 이전 확인 때 11/3(화) 편 게이트 출발 12:36·이륙 12:41, 도하 착륙 13:46·게이트 도착 13:51 표시. 11/16 20:36경 확인 때 11/16(월) 편 리야드(2터미널) 출발 ‘착륙(Landed)’(예정 12:40 출발·14:00 도착, 실제 이륙 12:49·착륙 14:01) 표시, 11/14·11/18 편은 상세 정보 없음. 11/21 15:40경 확인 때 11/21(토) 편 리야드(2터미널) 출발 ‘게이트 도착(Arrived at gate)’(예정 12:40 출발·14:00 도착, 실제 이륙 13:13·착륙 14:24·게이트 도착 14:31, 31분 지연) 표시. 12/9 14:40경 확인 때 12/9(수) 편 리야드 출발 ‘게이트 도착’(예정 12:40 출발·14:00 도착, 실제 게이트 출발 13:07·이륙 13:09·착륙 14:20·게이트 도착 14:26, 26분 지연) 표시. 항공사 공식 발표 아님.",
+    "en": "Saudia SV540 Riyadh→Doha: an earlier check showed the Tue 3 Nov flight with gate departure 12:36, take-off 12:41, landing in Doha 13:46 and gate arrival 13:51. At the check around 20:36 on 16 Nov, the Mon 16 Nov flight from Riyadh (Terminal 2) was shown as ‘Landed’ (scheduled departure 12:40, arrival 14:00; actual take-off 12:49, landing 14:01); no details shown for the 14 Nov and 18 Nov flights. At the check around 15:40 on 21 Nov, the Sat 21 Nov flight from Riyadh (Terminal 2) was shown as ‘Arrived at gate’ (scheduled departure 12:40, arrival 14:00; actual take-off 13:13, landing 14:24, gate arrival 14:31, 31 minutes late). At the check around 14:40 on 9 Dec, the Wed 9 Dec flight from Riyadh was shown as ‘Arrived at gate’ (scheduled departure 12:40, arrival 14:00; actual gate departure 13:07, take-off 13:09, landing 14:20, gate arrival 14:26, 26 minutes late). Not an official airline announcement.",
+    "ar": "رحلة الخطوط السعودية SV540 من الرياض إلى الدوحة: أظهر تحقق سابق رحلة الثلاثاء 3 نوفمبر بمغادرة من البوابة 12:36 وإقلاع 12:41 وهبوط في الدوحة 13:46 ووصول إلى البوابة 13:51. وعند التحقق نحو الساعة 20:36 يوم 16 نوفمبر ظهرت رحلة الاثنين 16 نوفمبر من الرياض (الصالة 2) بحالة «هبطت» (المغادرة المقررة 12:40 والوصول المقرر 14:00؛ الإقلاع الفعلي 12:49 والهبوط 14:01)، ولا توجد تفاصيل لرحلتي 14 و18 نوفمبر. وعند التحقق نحو الساعة 15:40 يوم 21 نوفمبر ظهرت رحلة السبت 21 نوفمبر من الرياض (الصالة 2) بحالة «وصلت إلى البوابة» (المغادرة المقررة 12:40 والوصول المقرر 14:00؛ الإقلاع الفعلي 13:13 والهبوط 14:24 والوصول إلى البوابة 14:31، بتأخير 31 دقيقة). وعند التحقق نحو الساعة 14:40 يوم 9 ديسمبر ظهرت رحلة الأربعاء 9 ديسمبر من الرياض بحالة «وصلت إلى البوابة» (المغادرة المقررة 12:40 والوصول المقرر 14:00؛ المغادرة الفعلية من البوابة 13:07 والإقلاع 13:09 والهبوط 14:20 والوصول إلى البوابة 14:26، بتأخير 26 دقيقة). ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://aviability.com/en/flight/sv540-saudia/ruh-doh"
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T17:40:00+03:00",
+ "updated_at": "2026-12-10T18:40:00+03:00",
  "window_start": "2026-12-10",
  "pills": [
   {
@@ -1763,16 +1763,16 @@
   {
    "n": 53,
    "name": {
-    "ko": "aviability 항공편 현황 (QR1175, 12/9 16:40경 확인)",
-    "en": "aviability flight status (QR1175, checked around 16:40 on 9 Dec)",
-    "ar": "حالة الرحلات على aviability (QR1175، تم التحقق نحو الساعة 16:40 في 9 ديسمبر)"
+    "ko": "aviability 항공편 현황 (QR1175, 12/10 18:40경 확인)",
+    "en": "aviability flight status (QR1175, checked around 18:40 on 10 Dec)",
+    "ar": "حالة الرحلات على aviability (QR1175، تم التحقق نحو الساعة 18:40 في 10 ديسمبر)"
    },
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 11/4~11/22, 11/24~12/9 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(12/7(월) 편 04:48·06:41, 12/8(화) 편 04:41·06:35, 12/9(수) 편 05:11·07:13 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시. 12/10 편 ‘출발 예정’, 12/11 편 ‘예정’(04:50·06:55). 결항 표시 없음. 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, the 4–22 Nov and 24 Nov–9 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (7 Dec (Mon) flight: 04:48 and 06:41 shown; 8 Dec (Tue) flight: 04:41 and 06:35 shown; 9 Dec (Wed) flight: 05:11 and 07:13 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’. The 10 Dec flight is shown as ‘Departure expected’ and the 11 Dec flight as ‘Planned’ (04:50 and 06:55). No cancellation shown. Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت الرحلات من 4 إلى 22 نوفمبر ومن 24 نوفمبر إلى 9 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (رحلة 7 ديسمبر (الاثنين): 04:48 و06:41، ورحلة 8 ديسمبر (الثلاثاء): 04:41 و06:35، ورحلة 9 ديسمبر (الأربعاء): 05:11 و07:13 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول». وتظهر رحلة 10 ديسمبر بحالة «الإقلاع متوقع» ورحلة 11 ديسمبر بحالة «مخطط لها» (04:50 و06:55). لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 11/4~11/22, 11/24~12/10 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(12/8(화) 편 04:41·06:35, 12/9(수) 편 05:11·07:13, 12/10(목) 편 04:59·06:46 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시. 12/11 편 ‘출발 예정’, 12/12 편 ‘예정’(04:50·06:55). 결항 표시 없음. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, the 4–22 Nov and 24 Nov–10 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (8 Dec (Tue) flight: 04:41 and 06:35 shown; 9 Dec (Wed) flight: 05:11 and 07:13 shown; 10 Dec (Thu) flight: 04:59 and 06:46 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’. The 11 Dec flight is shown as ‘Departure expected’ and the 12 Dec flight as ‘Planned’ (04:50 and 06:55). No cancellation shown. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت الرحلات من 4 إلى 22 نوفمبر ومن 24 نوفمبر إلى 10 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (رحلة 8 ديسمبر (الثلاثاء): 04:41 و06:35، ورحلة 9 ديسمبر (الأربعاء): 05:11 و07:13، ورحلة 10 ديسمبر (الخميس): 04:59 و06:46 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول». وتظهر رحلة 11 ديسمبر بحالة «الإقلاع متوقع» ورحلة 12 ديسمبر بحالة «مخطط لها» (04:50 و06:55). لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
@@ -1811,18 +1811,18 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/10 17:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 17:40 on 10 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:40 في 10 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/10 18:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 18:40 on 10 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:40 في 10 ديسمبر)"
    },
    "date": "2026-12-10",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/10 17:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-sg 등 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 17:40 on 10 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages, including en-sg, showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 17:40 يوم 10 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات، ومنها en-sg، في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/10 18:40경 en-za 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-sg 등 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en-za page around 18:40 on 10 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages, including en-sg, showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en-za نحو الساعة 18:40 يوم 10 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات، ومنها en-sg، في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
-   "url": "https://www.qatarairways.com/en/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en-za/travel-alerts.html"
   },
   {
    "n": 57,

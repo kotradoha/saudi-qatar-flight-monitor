@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T23:40:00+03:00",
- "window_start": "2026-12-11",
+ "updated_at": "2026-12-12T00:40:00+03:00",
+ "window_start": "2026-12-12",
  "pills": [
   {
    "text": {
@@ -121,13 +121,13 @@
   },
   {
    "html": {
-    "ko": "<b>리야드 체류자</b>는 육로(도하까지 약 574km, 약 6.5시간)나 국내선으로 제다를 거쳐 오는 방법을 검토하세요. 주사우디 미국대사관은 11/10 모든 육로 국경이 운영 중이라고 밝혔으나(살와 국경을 따로 지칭하지는 않음), 살와 국경에 관한 별도 발표는 확인되지 않았습니다.",
-    "en": "<b>People in Riyadh</b> should consider travelling by road (about 574 km to Doha, roughly 6.5 hours) or first taking a domestic flight to Jeddah. The US Embassy in Saudi Arabia said on 10 Nov that all land border crossings are operating (the Salwa crossing was not named specifically); no separate announcement on the Salwa crossing has been confirmed.",
-    "ar": "<b>على الموجودين في الرياض</b> النظر في السفر برًّا (نحو 574 كم إلى الدوحة، أي قرابة ست ساعات ونصف) أو التوجّه أولًا إلى جدة على متن رحلة داخلية. وذكرت السفارة الأمريكية في السعودية في 10 نوفمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى."
+    "ko": "<b>리야드 체류자</b>는 육로(도하까지 약 574km, 약 6.5시간)나 국내선으로 제다를 거쳐 오는 방법을 검토하세요. 주사우디 미국대사관은 12/11 모든 육로 국경이 운영 중이라고 밝혔으나(살와 국경을 따로 지칭하지는 않음), 살와 국경에 관한 별도 발표는 확인되지 않았습니다.",
+    "en": "<b>People in Riyadh</b> should consider travelling by road (about 574 km to Doha, roughly 6.5 hours) or first taking a domestic flight to Jeddah. The US Embassy in Saudi Arabia said on 11 Dec that all land border crossings are operating (the Salwa crossing was not named specifically); no separate announcement on the Salwa crossing has been confirmed.",
+    "ar": "<b>على الموجودين في الرياض</b> النظر في السفر برًّا (نحو 574 كم إلى الدوحة، أي قرابة ست ساعات ونصف) أو التوجّه أولًا إلى جدة على متن رحلة داخلية. وذكرت السفارة الأمريكية في السعودية في 11 ديسمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى."
    },
    "refs": [
     7,
-    37
+    102
    ]
   }
  ],
@@ -672,7 +672,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "–",
     "예정",
     "–",
     "예정",
@@ -682,7 +681,8 @@
     "–",
     "예정",
     "–",
-    "예정"
+    "예정",
+    "–"
    ],
    "refs": [
     43,
@@ -703,7 +703,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "미정",
     "–",
     "미정",
     "–",
@@ -713,6 +712,7 @@
     "미정",
     "–",
     "미정",
+    "–",
     "–"
    ],
    "refs": [
@@ -734,7 +734,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "–",
     "미정",
     "–",
     "–",
@@ -743,6 +742,7 @@
     "미정",
     "–",
     "미정",
+    "–",
     "–",
     "–"
    ],
@@ -901,12 +901,12 @@
   },
   {
    "html": {
-    "ko": "국경 대기 시간은 제외한 수치입니다. 주사우디 미국대사관은 11/10 모든 육로 국경이 운영 중이라고 밝혔으나(살와/아부삼라 국경을 따로 지칭하지는 않음), 살와/아부삼라 국경에 관한 별도 발표는 확인되지 않았습니다.",
-    "en": "Figures exclude border waiting time. The US Embassy in Saudi Arabia said on 10 Nov that all land border crossings are operating (the Salwa/Abu Samra crossing was not named specifically); no separate announcement on the Salwa/Abu Samra crossing has been confirmed.",
-    "ar": "لا تشمل هذه الأرقام وقت الانتظار عند الحدود. وذكرت السفارة الأمريكية في السعودية في 10 نوفمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى/أبو سمرة بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى/أبو سمرة."
+    "ko": "국경 대기 시간은 제외한 수치입니다. 주사우디 미국대사관은 12/11 모든 육로 국경이 운영 중이라고 밝혔으나(살와/아부삼라 국경을 따로 지칭하지는 않음), 살와/아부삼라 국경에 관한 별도 발표는 확인되지 않았습니다.",
+    "en": "Figures exclude border waiting time. The US Embassy in Saudi Arabia said on 11 Dec that all land border crossings are operating (the Salwa/Abu Samra crossing was not named specifically); no separate announcement on the Salwa/Abu Samra crossing has been confirmed.",
+    "ar": "لا تشمل هذه الأرقام وقت الانتظار عند الحدود. وذكرت السفارة الأمريكية في السعودية في 11 ديسمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى/أبو سمرة بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى/أبو سمرة."
    },
    "refs": [
-    37
+    102
    ]
   }
  ],
@@ -1794,16 +1794,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/11 23:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 23:40 on 11 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:40 يوم 11 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/12 00:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 00:40 on 12 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:40 يوم 12 ديسمبر)"
    },
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/11 23:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-sg 등 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 23:40 on 11 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages, including en-sg, showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 23:40 يوم 11 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات، ومنها en-sg، في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/12 00:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-sg 등 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 00:40 on 12 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages, including en-sg, showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 00:40 يوم 12 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات، ومنها en-sg، في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2526,6 +2526,22 @@
     "en": "Published Fri 11 Dec: citing a statement carried by Houthi-run Al-Masirah TV, reported that the Houthis called for the immediate evacuation of Jeddah port and warned shipping companies to stay away, and urged people in and near the towers of Riyadh’s King Abdullah Financial District to evacuate. No mention of airports or airlines.",
     "ar": "نُشر الجمعة 11 ديسمبر: نقلًا عن بيان بثّته قناة المسيرة التابعة للحوثيين، أفاد بأن الحوثيين دعوا إلى الإخلاء الفوري لميناء جدة وحذّروا شركات الشحن من الاقتراب منه، وحثّوا الموجودين في أبراج مركز الملك عبدالله المالي بالرياض ومحيطها على الإخلاء. دون ذكر المطارات أو شركات الطيران."
    }
+  },
+  {
+   "n": 102,
+   "name": {
+    "ko": "주사우디 미국대사관 보안 경보 (12/11)",
+    "en": "US Mission to Saudi Arabia security alert (11 Dec)",
+    "ar": "تنبيه أمني من البعثة الأمريكية في السعودية (11 ديسمبر)"
+   },
+   "date": "2026-12-11",
+   "kind": "정부 발표",
+   "what": {
+    "ko": "12/11 발령(공식 페이지 접속 오류로 재게재본에서 내용 확인): 후티가 민간 공항을 포함해 사우디를 공격해 민간인 사상자가 났다며 경계 강화를 권고, 경보·결항·공역 폐쇄 등 여행 차질 가능성 경고. 킹파흐드 코즈웨이(바레인행)를 포함한 모든 육로 국경 운영 중(살와 국경은 따로 언급 없음), 리야드·제다·다란 일대 도로 운영 중, 자가용·열차·버스를 항공 대안으로 제시. 공항·항공사 운영 상황을 확인하고 비상 계획을 세우라고 권고",
+    "en": "Issued 11 Dec (content checked via a republished copy because the official page returned an error): says the Houthis have attacked Saudi Arabia, including civilian airports, causing civilian casualties, and advises heightened vigilance, warning of possible alerts, flight cancellations, airspace closures and travel disruptions. All land border crossings, including the King Fahd Causeway to Bahrain, remain operational (the Salwa crossing is not named specifically); highways and roads in and around Riyadh, Jeddah and Dhahran remain operational; private car, train and bus options are suggested as alternatives to air travel. Advises monitoring airport and airline operations and making contingency plans",
+    "ar": "صدر في 11 ديسمبر (جرى التحقق من المحتوى عبر نسخة منشورة في موقع آخر لتعذّر فتح الصفحة الرسمية): يذكر أن الحوثيين هاجموا السعودية، بما في ذلك مطارات مدنية، ما أوقع ضحايا مدنيين، ويوصي بتشديد الحذر، محذرًا من احتمال صدور إنذارات وإلغاء رحلات وإغلاق المجال الجوي واضطراب السفر. وتظل جميع المنافذ الحدودية البرية، بما فيها جسر الملك فهد إلى البحرين، عاملة (دون ذكر منفذ سلوى بالاسم)، وتعمل الطرق السريعة والطرق في الرياض وجدة والظهران وحولها، ويقترح السيارة الخاصة والقطار والحافلة بدائل للسفر جوًا. ويوصي بمتابعة عمليات المطارات وشركات الطيران ووضع خطط طوارئ"
+   },
+   "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T14:40:00+03:00",
+ "updated_at": "2026-12-11T15:38:00+03:00",
  "window_start": "2026-12-11",
  "pills": [
   {
@@ -49,18 +49,18 @@
     59,
     60,
     61,
+    81,
+    82,
     83,
     84,
     85,
     86,
-    87,
-    88,
-    95,
+    93,
+    96,
+    97,
     98,
-    99,
-    100,
-    105,
-    106
+    103,
+    104
    ]
   },
   {
@@ -88,10 +88,10 @@
     75,
     76,
     77,
+    99,
+    100,
     101,
-    102,
-    103,
-    104
+    102
    ]
   },
   {
@@ -116,8 +116,8 @@
     68,
     69,
     70,
-    81,
-    82
+    79,
+    80
    ]
   },
   {
@@ -175,10 +175,10 @@
     75,
     76,
     77,
+    99,
+    100,
     101,
-    102,
-    103,
-    104
+    102
    ]
   },
   {
@@ -218,9 +218,9 @@
     51,
     53,
     56,
-    80,
-    101,
-    102
+    78,
+    99,
+    100
    ]
   },
   {
@@ -269,8 +269,8 @@
     68,
     69,
     70,
-    81,
-    82
+    79,
+    80
    ]
   },
   {
@@ -387,18 +387,18 @@
     59,
     60,
     61,
+    81,
+    82,
     83,
     84,
     85,
     86,
-    87,
-    88,
-    95,
+    93,
+    96,
+    97,
     98,
-    99,
-    100,
-    105,
-    106
+    103,
+    104
    ]
   },
   {
@@ -432,9 +432,9 @@
    "refs": [
     56,
     73,
-    92,
-    93,
-    94
+    90,
+    91,
+    92
    ]
   }
  ],
@@ -829,21 +829,19 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/8 지잔 지역이 후티 미사일 공격을 받았으나 부상자 없음, 피해 내용 미발표; 12/7에는 파라산 섬 발전소가 후티의 공격을 받았으나 부상자 없음; 모두 연합군 발표, 공항 영향 언급 없음) · 11/26 지잔 정유시설이 공중 발사체 공격을 받아 근로자 1명이 숨지고 여러 명이 다침(사우디 에너지부 발표), 공항 영향 언급 없음",
-    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 8 Dec the Jazan region came under a Houthi missile attack, with no injuries and no details of damage disclosed; on 7 Dec a power plant on Farasan Island was attacked by the Houthis, with no injuries; both coalition statements, no mention of airport impact) · on 26 Nov an aerial projectile strike on the Jazan refinery killed 1 worker and injured several (Saudi Ministry of Energy statement); no mention of airport impact",
-    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها تعرّض منطقة جازان لهجوم صاروخي حوثي في 8 ديسمبر دون إصابات، ولم تُعلَن تفاصيل الأضرار؛ وقبلها تعرّض محطة كهرباء في جزيرة فرسان لهجوم حوثي في 7 ديسمبر دون إصابات؛ وكلاهما وفق بيان التحالف، دون ذكر أي تأثير على المطار) · في 26 نوفمبر أسفر هجوم بمقذوف جوي على مصفاة جازان عن وفاة عامل واحد وإصابة عدد من العمال (بيان وزارة الطاقة السعودية)؛ دون ذكر أي تأثير على المطار"
+    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/8 지잔 지역이 후티 미사일 공격을 받았으나 부상자 없음, 피해 내용 미발표; 12/7에는 파라산 섬 발전소가 후티의 공격을 받았으나 부상자 없음; 모두 연합군 발표, 공항 영향 언급 없음)",
+    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 8 Dec the Jazan region came under a Houthi missile attack, with no injuries and no details of damage disclosed; on 7 Dec a power plant on Farasan Island was attacked by the Houthis, with no injuries; both coalition statements, no mention of airport impact)",
+    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها تعرّض منطقة جازان لهجوم صاروخي حوثي في 8 ديسمبر دون إصابات، ولم تُعلَن تفاصيل الأضرار؛ وقبلها تعرّضت محطة كهرباء في جزيرة فرسان لهجوم حوثي في 7 ديسمبر دون إصابات؛ وكلاهما وفق بيان التحالف، دون ذكر أي تأثير على المطار)"
    },
    "refs": [
     4,
     72,
     73,
-    78,
-    79,
+    87,
+    88,
     89,
-    90,
-    91,
-    96,
-    97
+    94,
+    95
    ]
   },
   {
@@ -2151,38 +2149,6 @@
   {
    "n": 78,
    "name": {
-    "ko": "로이터 (Reuters, Devdiscourse 게재, 11/26 23:38 IST)",
-    "en": "Reuters (via Devdiscourse, 26 Nov 23:38 IST)",
-    "ar": "رويترز (عبر Devdiscourse، 26 نوفمبر 23:38 بتوقيت الهند)"
-   },
-   "date": "2026-11-26",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/26(목) 게재: 사우디 국영통신(SPA)이 전한 에너지부 관계자 성명에 따르면 적대적 공중 발사체가 지잔 정유시설을 타격해 화재가 났다가 진화됐고, 일부 시설 운영이 일시 중단됐으며, 네팔 국적 근로자 1명이 숨지고 여러 국적의 여러 명이 다침(부상자 수 미발표). 공항·항공편 언급 없음",
-    "en": "Published Thu 26 Nov: according to an Energy Ministry official's statement carried by the Saudi Press Agency (SPA), a hostile aerial projectile struck the Jazan refinery, causing a fire that was later brought under control; some operations were temporarily halted; a Nepalese worker was killed and several people of different nationalities were injured (number of injured not given). No mention of airport or flights",
-    "ar": "نُشر الخميس 26 نوفمبر: وفق بيان لمصدر مسؤول في وزارة الطاقة نقلته وكالة الأنباء السعودية (واس)، أصاب مقذوف جوي معادٍ مصفاة جازان وتسبب في حريق جرت السيطرة عليه لاحقًا، وتوقفت بعض العمليات مؤقتًا، ولقي عامل من الجنسية النيبالية حتفه وأصيب عدد من الأشخاص من جنسيات مختلفة (دون ذكر عدد المصابين). لم يُذكر المطار أو الرحلات"
-   },
-   "url": "https://www.devdiscourse.com/article/international/4012829-saudi-arabia-says-operations-at-refinery-in-jazan-halted-after-attack"
-  },
-  {
-   "n": 79,
-   "name": {
-    "ko": "디스이즈베이루트 (This Is Beirut, 11/26 20:26 리야드 시각)",
-    "en": "This Is Beirut (26 Nov 20:26 Riyadh time)",
-    "ar": "This Is Beirut (26 نوفمبر 20:26 بتوقيت الرياض)"
-   },
-   "date": "2026-11-26",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "11/26(목) 게재: 사우디 에너지부는 지잔 정유시설이 공격을 받아 화재가 났으나 진압됐고 일부 운영이 일시 중단됐으며, 초기 정보로 네팔 국적 근로자 1명이 숨지고 여러 국적의 근로자 여러 명이 다쳤다고 발표. 피해 평가·안전 점검 진행 중. 공항·항공편 언급 없음",
-    "en": "Published Thu 26 Nov: the Saudi Ministry of Energy said the Jazan refinery was attacked, causing a fire that was dealt with and a temporary halt to some operations; preliminary information indicated one Nepali worker was killed and several workers of various nationalities were injured. Damage assessment and safety inspections under way. No mention of airport or flights",
-    "ar": "نُشر الخميس 26 نوفمبر: أعلنت وزارة الطاقة السعودية تعرّض مصفاة جازان لهجوم أسفر عن حريق جرى التعامل معه وتوقف مؤقت لبعض العمليات، وأفادت المعلومات الأولية بوفاة عامل من الجنسية النيبالية وإصابة عدد من العمال من جنسيات مختلفة. تقييم الأضرار وفحوص السلامة جارية. لم يُذكر المطار أو الرحلات"
-   },
-   "url": "https://thisisbeirut.com.lb/news/politics/saudi-ministry-of-energy-attack-on-jazan-refinery-has-left-1-worker-dead-others-injured"
-  },
-  {
-   "n": 80,
-   "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 11/29 게재·11/30 갱신)",
     "en": "Anadolu Agency (published 29 Nov, updated 30 Nov)",
     "ar": "وكالة الأناضول (نُشر في 29 نوفمبر وحُدِّث في 30 نوفمبر)"
@@ -2197,7 +2163,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-3-houthi-cruise-missiles-drone-in-western-saudi-arabia/4142374"
   },
   {
-   "n": 81,
+   "n": 79,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 12/1 08:28 IST)",
     "en": "Reuters (via Devdiscourse, 08:28 IST, 1 Dec)",
@@ -2213,7 +2179,7 @@
    "url": "https://www.devdiscourse.com/article/international/4014328-saudi-led-coalition-says-it-intercepts-houthi-missiles-drones"
   },
   {
-   "n": 82,
+   "n": 80,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, UA.NEWS 인용 게재, 12/1 05:28)",
     "en": "Anadolu Agency (cited by UA.NEWS, 05:28, 1 Dec)",
@@ -2229,7 +2195,7 @@
    "url": "https://ua.news/en/dovkolo-svitu/saudivska-koalitsiia-zaiavila-pro-perekhoplennia-dvokh-raket-i-shesti-droniv-anadolu"
   },
   {
-   "n": 83,
+   "n": 81,
    "name": {
     "ko": "뉴아랍 (The New Arab, 12/3 16:56 UTC)",
     "en": "The New Arab (3 Dec, 16:56 UTC)",
@@ -2245,7 +2211,7 @@
    "url": "https://newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
   },
   {
-   "n": 84,
+   "n": 82,
    "name": {
     "ko": "아나돌루 통신 (Anadolu Agency, 12/3)",
     "en": "Anadolu Agency (3 Dec)",
@@ -2261,7 +2227,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117"
   },
   {
-   "n": 85,
+   "n": 83,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
@@ -2277,7 +2243,7 @@
    }
   },
   {
-   "n": 86,
+   "n": 84,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.socialnews.xyz/2026/12/05/yemens-houthis-threaten-strikes-on-riyadh-warn-airlines",
@@ -2293,7 +2259,7 @@
    }
   },
   {
-   "n": 87,
+   "n": 85,
    "date": "2026-12-06",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-confirms-projectile-attack-on-riyadhs-al-faisaliah-tower-1.500773369",
@@ -2309,7 +2275,7 @@
    }
   },
   {
-   "n": 88,
+   "n": 86,
    "date": "2026-12-06",
    "kind": "언론 보도",
    "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
@@ -2325,7 +2291,7 @@
    }
   },
   {
-   "n": 89,
+   "n": 87,
    "date": "2026-12-07",
    "kind": "언론 보도",
    "url": "https://www.devdiscourse.com/article/international/4017411-saudi-led-coalition-says-houthis-attacked-farasan-power-plant",
@@ -2341,7 +2307,7 @@
    }
   },
   {
-   "n": 90,
+   "n": 88,
    "date": "2026-12-07",
    "kind": "언론 보도",
    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition/4149944",
@@ -2357,7 +2323,7 @@
    }
   },
   {
-   "n": 91,
+   "n": 89,
    "date": "2026-12-07",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-strike-targets-office-tower-in-riyadh-civil-defense-says-3015404",
@@ -2373,7 +2339,7 @@
    }
   },
   {
-   "n": 92,
+   "n": 90,
    "date": "2026-12-08",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658",
@@ -2389,7 +2355,7 @@
    }
   },
   {
-   "n": 93,
+   "n": 91,
    "date": "2026-12-08",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-four-injured-in-houthi-drone-attack-on-gas-station-1.500775606",
@@ -2405,7 +2371,7 @@
    }
   },
   {
-   "n": 94,
+   "n": 92,
    "date": "2026-12-08",
    "kind": "언론 보도",
    "url": "https://www.jpost.com/middle-east/article-917525",
@@ -2421,7 +2387,7 @@
    }
   },
   {
-   "n": 95,
+   "n": 93,
    "name": {
     "ko": "튀르키예투데이 (Türkiye Today, 12/8 22:03 GMT+3)",
     "en": "Türkiye Today (8 Dec, 22:03 GMT+3)",
@@ -2437,7 +2403,7 @@
    }
   },
   {
-   "n": 96,
+   "n": 94,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/8 18:39 GMT)",
     "en": "Middle East Eye (8 Dec, 18:39 GMT)",
@@ -2453,7 +2419,7 @@
    }
   },
   {
-   "n": 97,
+   "n": 95,
    "name": {
     "ko": "신화통신 (Xinhua, 12/9)",
     "en": "Xinhua (9 Dec)",
@@ -2469,7 +2435,7 @@
    }
   },
   {
-   "n": 98,
+   "n": 96,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
@@ -2485,7 +2451,7 @@
    }
   },
   {
-   "n": 99,
+   "n": 97,
    "name": {
     "ko": "AFP (Times of Israel 게재, 12/9 02:38 이스라엘 시각)",
     "en": "AFP (via The Times of Israel, 9 Dec 02:38 Israel time)",
@@ -2501,7 +2467,7 @@
    }
   },
   {
-   "n": 100,
+   "n": 98,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/9 게재)",
     "en": "Al Jazeera (published 9 Dec)",
@@ -2517,7 +2483,7 @@
    }
   },
   {
-   "n": 101,
+   "n": 99,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-houthi-missile-2-drones-targeting-saudi-arabia/4152580",
@@ -2533,7 +2499,7 @@
    }
   },
   {
-   "n": 102,
+   "n": 100,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.trtworld.com/article/cc824d76c75a",
@@ -2549,7 +2515,7 @@
    }
   },
   {
-   "n": 103,
+   "n": 101,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/9 게재)",
     "en": "Anadolu Agency (published 9 Dec)",
@@ -2565,7 +2531,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadh-s-kingdom-tower-jeddah-port/4153366"
   },
   {
-   "n": 104,
+   "n": 102,
    "name": {
     "ko": "타스통신 (TASS, 12/9 게재)",
     "en": "TASS (published 9 Dec)",
@@ -2581,7 +2547,7 @@
    "url": "https://tass.com/world/2232063"
   },
   {
-   "n": 105,
+   "n": 103,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-3016074",
@@ -2597,7 +2563,7 @@
    }
   },
   {
-   "n": 106,
+   "n": 104,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://kuwaittimes.com/article/55366/world/coalition-downs-2-houthi-drones-aimed-at-saudi-arabia/",

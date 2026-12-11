@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:37:00+03:00",
+ "updated_at": "2026-12-11T17:50:00+03:00",
  "window_start": "2026-12-11",
  "pills": [
   {
@@ -59,15 +59,15 @@
     96,
     97,
     98,
-    103,
-    104
+    101,
+    102
    ]
   },
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 카타르항공 QR1185와 메디나 QR1175는 10/25 이후 매일 운항 기록이 있고(항공편 추적 사이트 기준, 항공사 공식 발표 아님; QR1185·QR1175 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), 카타르항공 공지에도 두 도시 운항 중단 언급은 없습니다. 다만 제다 노선은 하루 7회에서 4회로 줄었고(10/19 보도, 기간·해당 편 미발표) QR1183편은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착으로 표시됐습니다(항공편 추적 사이트 기준; 11/24~12/9 편은 2곳에서 도착·착륙 표시, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림). 후티는 11/25 제다 항 등 사우디 홍해 항구 직원·인근 주민에게 즉시 대피하라고 경고했고(후티 측 경고), 12/9에도 제다 항을 공격했다고 주장했습니다(후티 측 주장, 사우디 당국 발표 없음, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있습니다(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도는 없습니다.",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Qatar Airways QR1185 from Jeddah and QR1175 from Madinah have records of operating every day since 25 Oct (according to flight-tracking sites, not an official airline announcement; another site shows the 23 Nov QR1185 and QR1175 flights as ‘departure and arrival unconfirmed’, so sources differ), and Qatar Airways’ notice makes no mention of suspending flights in either city. However, the Jeddah route has been cut from seven to four flights a day (19 Oct reports; duration and affected flights not announced), and flight QR1183, which had no operating record from 26 Oct onward, was shown as arrived on 23 Nov–9 Dec (according to flight-tracking sites; the 24 Nov to 9 Dec flights are shown as arrived or landed on two sites, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ). On 25 Nov the Houthis warned employees of Jeddah port and other Saudi Red Sea ports and people nearby to evacuate immediately (Houthi warning), and on 9 Dec they claimed to have attacked Jeddah port (Houthi claim; no statement from Saudi authorities; unconfirmed). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport has been reported.",
-    "ar": "<span class='grn'>تُعدّ جدة والمدينة المنورة أكثر الخيارات استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير رحلتي الخطوط الجوية القطرية QR1185 من جدة وQR1175 من المدينة المنورة يوميًا منذ 25 أكتوبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران؛ ويعرض موقع آخر رحلتي QR1185 وQR1175 ليوم 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق للرحلات في المدينتين. غير أن رحلات خط جدة خُفِّضت من 7 رحلات إلى 4 رحلات يوميًا (تقارير 19 أكتوبر، دون إعلان المدة أو الرحلات المعنية)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (وفق مواقع تتبّع الرحلات؛ تظهر رحلات 24 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً في موقعين، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة). وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ سعودية أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا (تحذير حوثي)، وادّعوا في 9 ديسمبر أنهم هاجموا ميناء جدة (ادعاء حوثي، دون بيان من السلطات السعودية، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 카타르항공 QR1185와 메디나 QR1175는 10/25 이후 매일 운항 기록이 있고(항공편 추적 사이트 기준, 항공사 공식 발표 아님; QR1185·QR1175 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), 카타르항공 공지에도 두 도시 운항 중단 언급은 없습니다. 다만 제다 노선은 하루 7회에서 4회로 줄었고(10/19 보도, 기간·해당 편 미발표) QR1183편은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착으로 표시됐습니다(항공편 추적 사이트 기준; 11/24~12/9 편은 2곳에서 도착·착륙 표시, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림). 후티는 11/25 제다 항 등 사우디 홍해 항구 직원·인근 주민에게 즉시 대피하라고 경고했고(후티 측 경고), 12/9에도 제다 항을 공격했다고 주장했습니다(후티 측 주장, 사우디 당국 발표 없음, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있습니다(최근 12/11 서부 지역을 향한 드론 1기 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도는 없습니다.",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Qatar Airways QR1185 from Jeddah and QR1175 from Madinah have records of operating every day since 25 Oct (according to flight-tracking sites, not an official airline announcement; another site shows the 23 Nov QR1185 and QR1175 flights as ‘departure and arrival unconfirmed’, so sources differ), and Qatar Airways’ notice makes no mention of suspending flights in either city. However, the Jeddah route has been cut from seven to four flights a day (19 Oct reports; duration and affected flights not announced), and flight QR1183, which had no operating record from 26 Oct onward, was shown as arrived on 23 Nov–9 Dec (according to flight-tracking sites; the 24 Nov to 9 Dec flights are shown as arrived or landed on two sites, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ). On 25 Nov the Houthis warned employees of Jeddah port and other Saudi Red Sea ports and people nearby to evacuate immediately (Houthi warning), and on 9 Dec they claimed to have attacked Jeddah port (Houthi claim; no statement from Saudi authorities; unconfirmed). Interceptions in the western region are also continuing (most recently one drone launched towards the western region intercepted on 11 Dec, per the coalition; no location or damage mentioned). No impact on the airport has been reported.",
+    "ar": "<span class='grn'>تُعدّ جدة والمدينة المنورة أكثر الخيارات استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير رحلتي الخطوط الجوية القطرية QR1185 من جدة وQR1175 من المدينة المنورة يوميًا منذ 25 أكتوبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران؛ ويعرض موقع آخر رحلتي QR1185 وQR1175 ليوم 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق للرحلات في المدينتين. غير أن رحلات خط جدة خُفِّضت من 7 رحلات إلى 4 رحلات يوميًا (تقارير 19 أكتوبر، دون إعلان المدة أو الرحلات المعنية)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (وفق مواقع تتبّع الرحلات؛ تظهر رحلات 24 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً في موقعين، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة). وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ سعودية أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا (تحذير حوثي)، وادّعوا في 9 ديسمبر أنهم هاجموا ميناء جدة (ادعاء حوثي، دون بيان من السلطات السعودية، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض طائرة مسيّرة واحدة أُطلقت نحو المنطقة الغربية في 11 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     8,
@@ -90,8 +90,7 @@
     77,
     99,
     100,
-    101,
-    102
+    103
    ]
   },
   {
@@ -157,9 +156,9 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1185 تغادر جدة 05:10 وتصل إلى الدوحة 07:30 (حسب الجدول) · لم تتأكّد مواعيد بقية الرحلات بعد التخفيض"
    },
    "note": {
-    "ko": "QR1185는 10/25 이후 매일 운항 기록(11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), QR1183은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착 표시(11/24~12/9 편은 2곳에서 도착·착륙 표시, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림)(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 카타르항공 공지에 제다 운항 중단 언급 없음, 감편 기간·해당 편 미발표. 후티는 11/25 제다 항 등 홍해 항구 직원·인근 주민에게 즉시 대피를 경고했고(후티 측 경고), 12/9에도 제다 항을 공격했다고 주장(후티 측 주장, 사우디 당국 발표 없음, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있음(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도 없음.",
-    "en": "QR1185 has records of operating every day since 25 Oct (another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ); QR1183 had no operating record from 26 Oct until its 23 Nov–9 Dec flights were shown as arrived (the 24 Nov to 9 Dec flights are shown as arrived or landed on two sites, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ) (according to flight-tracking sites, not an official airline announcement). Qatar Airways’ notice makes no mention of suspending Jeddah flights; duration of the reduction and affected flights not announced. On 25 Nov the Houthis warned employees of Jeddah port and other Red Sea ports and people nearby to evacuate immediately (Houthi warning), and on 9 Dec they claimed to have attacked Jeddah port (Houthi claim; no statement from Saudi authorities; unconfirmed). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport reported.",
-    "ar": "سُجّل تسيير الرحلة QR1185 يوميًا منذ 25 أكتوبر (ويعرض موقع آخر رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (تظهر رحلات 24 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً في موقعين، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة) (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق لرحلات جدة، ولم تُعلن مدة التخفيض ولا الرحلات المعنية. وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا (تحذير حوثي)، وادّعوا في 9 ديسمبر مهاجمة ميناء جدة (ادعاء حوثي، دون بيان من السلطات السعودية، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم تُذكر أي آثار على المطار."
+    "ko": "QR1185는 10/25 이후 매일 운항 기록(11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), QR1183은 10/26 이후 운항 기록이 없다가 11/23~12/9 편이 도착 표시(11/24~12/9 편은 2곳에서 도착·착륙 표시, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림)(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 카타르항공 공지에 제다 운항 중단 언급 없음, 감편 기간·해당 편 미발표. 후티는 11/25 제다 항 등 홍해 항구 직원·인근 주민에게 즉시 대피를 경고했고(후티 측 경고), 12/9에도 제다 항을 공격했다고 주장(후티 측 주장, 사우디 당국 발표 없음, 확인되지 않음). 서부 지역에서도 요격이 이어지고 있음(최근 12/11 서부 지역을 향한 드론 1기 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도 없음.",
+    "en": "QR1185 has records of operating every day since 25 Oct (another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ); QR1183 had no operating record from 26 Oct until its 23 Nov–9 Dec flights were shown as arrived (the 24 Nov to 9 Dec flights are shown as arrived or landed on two sites, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ) (according to flight-tracking sites, not an official airline announcement). Qatar Airways’ notice makes no mention of suspending Jeddah flights; duration of the reduction and affected flights not announced. On 25 Nov the Houthis warned employees of Jeddah port and other Red Sea ports and people nearby to evacuate immediately (Houthi warning), and on 9 Dec they claimed to have attacked Jeddah port (Houthi claim; no statement from Saudi authorities; unconfirmed). Interceptions in the western region are also continuing (most recently one drone launched towards the western region intercepted on 11 Dec, per the coalition; no location or damage mentioned). No impact on the airport reported.",
+    "ar": "سُجّل تسيير الرحلة QR1185 يوميًا منذ 25 أكتوبر (ويعرض موقع آخر رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 9 ديسمبر على أنها وصلت (تظهر رحلات 24 نوفمبر إلى 9 ديسمبر واصلةً أو هابطةً في موقعين، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة) (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق لرحلات جدة، ولم تُعلن مدة التخفيض ولا الرحلات المعنية. وفي 25 نوفمبر دعا الحوثيون العاملين في ميناء جدة وموانئ أخرى على البحر الأحمر والمقيمين بالقرب منها إلى الإخلاء فورًا (تحذير حوثي)، وادّعوا في 9 ديسمبر مهاجمة ميناء جدة (ادعاء حوثي، دون بيان من السلطات السعودية، ولم يتأكد ذلك). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض طائرة مسيّرة واحدة أُطلقت نحو المنطقة الغربية في 11 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم تُذكر أي آثار على المطار."
    },
    "refs": [
     8,
@@ -177,8 +176,7 @@
     77,
     99,
     100,
-    101,
-    102
+    103
    ]
   },
   {
@@ -205,9 +203,9 @@
     "ar": "المغادرة من المدينة المنورة 04:50"
    },
    "note": {
-    "ko": "카타르항공 QR1175는 10/25 이후 매일 운항 기록, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림(항공편 추적 사이트 기준, 항공사 공식 발표 아님), 카타르항공 공지에 운항 중단 언급 없음. 사우디아 SV540은 일부 날짜만 메디나 출발로 표시돼 정기 운항 여부는 확인되지 않음(항공편 추적 사이트 1곳 기준, 항공사 공식 발표 아님). 서부 지역에서도 요격이 이어지고 있음(최근 12/9 서부 지역을 향한 순항미사일 1발 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도 없음.",
-    "en": "Qatar Airways QR1175 has records of operating every day since 25 Oct, though another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ (according to flight-tracking sites, not an official airline announcement); Qatar Airways’ notice makes no mention of a suspension. Saudia SV540 is shown departing from Madinah only on some dates, so whether it serves Madinah regularly is unconfirmed (according to one flight-tracking site, not an official airline announcement). Interceptions in the western region are also continuing (most recently one cruise missile launched towards the western region intercepted on 9 Dec, per the coalition; no location or damage mentioned). No impact on the airport reported.",
-    "ar": "سُجّل تسيير رحلة الخطوط الجوية القطرية QR1175 يوميًا منذ 25 أكتوبر، غير أن موقعًا آخر يعرض رحلة 23 نوفمبر على أنها «لم تُؤكَّد مغادرتها ووصولها»، فالمصادر متباينة (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق. وتظهر رحلة الخطوط السعودية SV540 مغادِرةً من المدينة المنورة في بعض الأيام فقط، فلم يتأكّد تسييرها المنتظم منها (وفق موقع واحد لتتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض صاروخ جوّال واحد أُطلق نحو المنطقة الغربية في 9 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم تُذكر أي آثار على المطار."
+    "ko": "카타르항공 QR1175는 10/25 이후 매일 운항 기록, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림(항공편 추적 사이트 기준, 항공사 공식 발표 아님), 카타르항공 공지에 운항 중단 언급 없음. 사우디아 SV540은 일부 날짜만 메디나 출발로 표시돼 정기 운항 여부는 확인되지 않음(항공편 추적 사이트 1곳 기준, 항공사 공식 발표 아님). 서부 지역에서도 요격이 이어지고 있음(최근 12/11 서부 지역을 향한 드론 1기 요격, 연합군 발표, 위치·피해 언급 없음). 공항 영향 보도 없음.",
+    "en": "Qatar Airways QR1175 has records of operating every day since 25 Oct, though another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ (according to flight-tracking sites, not an official airline announcement); Qatar Airways’ notice makes no mention of a suspension. Saudia SV540 is shown departing from Madinah only on some dates, so whether it serves Madinah regularly is unconfirmed (according to one flight-tracking site, not an official airline announcement). Interceptions in the western region are also continuing (most recently one drone launched towards the western region intercepted on 11 Dec, per the coalition; no location or damage mentioned). No impact on the airport reported.",
+    "ar": "سُجّل تسيير رحلة الخطوط الجوية القطرية QR1175 يوميًا منذ 25 أكتوبر، غير أن موقعًا آخر يعرض رحلة 23 نوفمبر على أنها «لم تُؤكَّد مغادرتها ووصولها»، فالمصادر متباينة (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق. وتظهر رحلة الخطوط السعودية SV540 مغادِرةً من المدينة المنورة في بعض الأيام فقط، فلم يتأكّد تسييرها المنتظم منها (وفق موقع واحد لتتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). كما تتواصل عمليات الاعتراض في المنطقة الغربية (آخرها اعتراض طائرة مسيّرة واحدة أُطلقت نحو المنطقة الغربية في 11 ديسمبر، وفق التحالف، دون ذكر موقع أو أضرار). ولم تُذكر أي آثار على المطار."
    },
    "refs": [
     16,
@@ -219,8 +217,7 @@
     53,
     56,
     78,
-    99,
-    100
+    103
    ]
   },
   {
@@ -397,8 +394,8 @@
     96,
     97,
     98,
-    103,
-    104
+    101,
+    102
    ]
   },
   {
@@ -1797,16 +1794,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/11 14:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 14:40 on 11 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 14:40 في 11 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/11 17:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 17:40 on 11 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:40 في 11 ديسمبر)"
    },
    "date": "2026-12-11",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/11 14:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-sg 등 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 14:40 on 11 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages, including en-sg, showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 14:40 يوم 11 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات، ومنها en-sg، في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/11 17:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 en-sg 등 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 17:40 on 11 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages, including en-sg, showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 17:40 يوم 11 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات، ومنها en-sg، في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2484,38 +2481,6 @@
   },
   {
    "n": 99,
-   "date": "2026-12-09",
-   "kind": "언론 보도",
-   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-houthi-missile-2-drones-targeting-saudi-arabia/4152580",
-   "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 12/9 게재)",
-    "en": "Anadolu Agency (published 9 Dec)",
-    "ar": "وكالة الأناضول (نُشر في 9 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/9(수) 게재: 연합군 대변인 투르키 알말리키가 사우디 서부를 겨냥한 후티 순항미사일 1발과 리야드 지역을 향해 발사된 드론 2기를 요격·파괴했다고 발표. 연합군은 추가 세부나 사상자·피해를 밝히지 않음. 공항 언급 없음.",
-    "en": "Published Wed 9 Dec: coalition spokesman Turki al-Maliki said air defences intercepted and destroyed a Houthi cruise missile targeting western Saudi Arabia and two drones launched toward the Riyadh region. The coalition gave no further details and reported no casualties or damage. No mention of airports.",
-    "ar": "نُشر الأربعاء 9 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي اعتراض وتدمير صاروخ جوّال حوثي استهدف غرب السعودية وطائرتين مسيّرتين أُطلقتا نحو منطقة الرياض. ولم يقدّم التحالف تفاصيل إضافية ولم يُبلغ عن إصابات أو أضرار. دون ذكر المطارات."
-   }
-  },
-  {
-   "n": 100,
-   "date": "2026-12-09",
-   "kind": "언론 보도",
-   "url": "https://www.trtworld.com/article/cc824d76c75a",
-   "name": {
-    "ko": "TRT 월드 (TRT World, 12/9)",
-    "en": "TRT World (9 Dec)",
-    "ar": "تي آر تي وورلد (TRT World، 9 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/9(수): 연합군 대변인 투르키 알말리키가 별도 성명에서 후티가 사우디 서부를 향해 발사한 순항미사일 1발과 리야드 지역을 향한 드론 2기를 요격·파괴했다고 발표. 사상자·피해 보고 없음. 공항 언급 없음.",
-    "en": "Wed 9 Dec: in separate statements, coalition spokesman Turki al-Maliki said a cruise missile launched by the Houthis toward western Saudi Arabia and two drones toward the Riyadh region were intercepted and destroyed. No casualties or damage reported. No mention of airports.",
-    "ar": "الأربعاء 9 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيانات منفصلة اعتراض وتدمير صاروخ جوّال أطلقه الحوثيون نحو غرب السعودية وطائرتين مسيّرتين نحو منطقة الرياض. دون الإبلاغ عن إصابات أو أضرار. دون ذكر المطارات."
-   }
-  },
-  {
-   "n": 101,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/9 게재)",
     "en": "Anadolu Agency (published 9 Dec)",
@@ -2531,7 +2496,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadh-s-kingdom-tower-jeddah-port/4153366"
   },
   {
-   "n": 102,
+   "n": 100,
    "name": {
     "ko": "타스통신 (TASS, 12/9 게재)",
     "en": "TASS (published 9 Dec)",
@@ -2547,7 +2512,7 @@
    "url": "https://tass.com/world/2232063"
   },
   {
-   "n": 103,
+   "n": 101,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-3016074",
@@ -2563,7 +2528,7 @@
    }
   },
   {
-   "n": 104,
+   "n": 102,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://kuwaittimes.com/article/55366/world/coalition-downs-2-houthi-drones-aimed-at-saudi-arabia/",
@@ -2576,6 +2541,22 @@
     "ko": "12/11(금) 게재, 쿠웨이트 국영 KUNA 통신 인용: 연합군 대변인 투르키 알말리키가 X에서 후티가 리야드 지역과 사우디 남부를 향해 발사한 드론 2기를 요격·파괴했다고 발표, 추가 세부 없음. 피해·사상자·공항 언급 없음.",
     "en": "Published Fri 11 Dec, citing Kuwait's state news agency KUNA: coalition spokesman Turki al-Maliki said on X that two drones launched by the Houthis toward the Riyadh region and southern Saudi Arabia were intercepted and destroyed, giving no further details. No mention of damage, casualties or airports.",
     "ar": "نُشر الجمعة 11 ديسمبر نقلًا عن وكالة الأنباء الكويتية (كونا): أعلن المتحدث باسم التحالف تركي المالكي على X اعتراض وتدمير طائرتين مسيّرتين أطلقهما الحوثيون نحو منطقة الرياض وجنوب السعودية، دون تقديم تفاصيل إضافية. دون ذكر أضرار أو إصابات أو المطارات."
+   }
+  },
+  {
+   "n": 103,
+   "date": "2026-12-11",
+   "kind": "정부 발표",
+   "url": "https://www.spa.gov.sa/en/N2749078",
+   "name": {
+    "ko": "사우디 국영통신 SPA (12/11 16:54 게재, 현지 시각)",
+    "en": "Saudi Press Agency (SPA, published 16:54 on 11 Dec, local time)",
+    "ar": "وكالة الأنباء السعودية (واس، نُشر الساعة 16:54 في 11 ديسمبر بالتوقيت المحلي)"
+   },
+   "what": {
+    "ko": "12/11(금) 16:54(현지 시각) 게재: 연합군 대변인 투르키 알말리키 소장이 후티가 사우디 서부 지역을 향해 발사한 드론 1기를 방공망이 요격·파괴했다고 발표. 피해·사상자·공항 언급 없음.",
+    "en": "Published Fri 11 Dec at 16:54 (local time): coalition spokesman Maj. Gen. Turki al-Maliki said air defences intercepted and destroyed a drone launched by the Houthis toward the western region of Saudi Arabia. No mention of damage, casualties or airports.",
+    "ar": "نُشر الجمعة 11 ديسمبر الساعة 16:54 (بالتوقيت المحلي): أعلن المتحدث باسم التحالف اللواء الركن تركي المالكي أن الدفاعات الجوية اعترضت ودمّرت طائرة مسيّرة أطلقها الحوثيون نحو المنطقة الغربية من السعودية. دون ذكر أضرار أو إصابات أو المطارات."
    }
   }
  ]

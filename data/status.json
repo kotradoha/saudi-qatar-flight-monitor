@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T23:36:00+03:00",
- "window_start": "2026-12-13",
+ "updated_at": "2026-12-14T00:45:00+03:00",
+ "window_start": "2026-12-14",
  "pills": [
   {
    "text": {
@@ -53,14 +53,14 @@
     80,
     81,
     82,
+    83,
+    84,
+    85,
     86,
     87,
     88,
-    89,
-    90,
-    91,
-    97,
-    98
+    94,
+    95
    ]
   },
   {
@@ -86,12 +86,12 @@
     56,
     69,
     75,
+    87,
+    88,
     90,
     91,
-    93,
-    94,
-    95,
-    96
+    92,
+    93
    ]
   },
   {
@@ -128,7 +128,7 @@
    },
    "refs": [
     7,
-    92
+    89
    ]
   }
  ],
@@ -173,12 +173,12 @@
     52,
     56,
     75,
+    87,
+    88,
     90,
     91,
-    93,
-    94,
-    95,
-    96
+    92,
+    93
    ]
   },
   {
@@ -219,9 +219,9 @@
     53,
     56,
     76,
-    93,
-    94,
-    99
+    90,
+    91,
+    96
    ]
   },
   {
@@ -392,14 +392,14 @@
     80,
     81,
     82,
+    83,
+    84,
+    85,
     86,
     87,
     88,
-    89,
-    90,
-    91,
-    97,
-    98
+    94,
+    95
    ]
   },
   {
@@ -426,16 +426,15 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/8 남서부 도시 카미스무샤이트의 민간 주유소가 후티 드론에 맞아 근로자 4명 부상, 공격은 연합군·부상은 사우디 에너지부 발표, 공항 영향 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 8 Dec a civilian gas station in the southwestern city of Khamis Mushait was hit by a Houthi drone, injuring four workers; attack per the coalition, injuries per the Saudi Ministry of Energy; no mention of airport impact).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 8 ديسمبر إصابة محطة وقود مدنية في مدينة خميس مشيط جنوب غربي المملكة بطائرة مسيّرة حوثية ما أدى إلى إصابة 4 عمال؛ الهجوم وفق التحالف، والإصابات وفق وزارة الطاقة السعودية، دون ذكر أي تأثير على المطار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/10 지잔 주 사므타 지역에서 후티 미사일 공격으로 방글라데시인 근로자 2명 사망·1명 부상, 방글라데시 외교부 발표, 사우디 측 발표는 확인되지 않음, 공항 영향 언급 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 10 Dec a Houthi missile attack in the Samta area of Jazan Province killed two Bangladeshi workers and injured one; Bangladesh Foreign Ministry statement, no Saudi statement found, no mention of airport impact).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها هجوم صاروخي حوثي في 10 ديسمبر على محافظة صامطة بمنطقة جازان أسفر عن مقتل عاملَين بنغلاديشيَّين وإصابة ثالث؛ وفق بيان وزارة الخارجية البنغلاديشية، ولم يُرصَد بيان سعودي، دون ذكر أي تأثير على المطار)."
    },
    "refs": [
     56,
     73,
-    83,
-    84,
-    85
+    97,
+    98
    ]
   }
  ],
@@ -676,7 +675,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "–",
     "예정",
     "–",
     "–",
@@ -686,7 +684,8 @@
     "–",
     "예정",
     "–",
-    "–"
+    "–",
+    "예정"
    ],
    "refs": [
     43,
@@ -707,7 +706,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "미정",
     "–",
     "–",
     "–",
@@ -715,6 +713,7 @@
     "미정",
     "–",
     "미정",
+    "–",
     "–",
     "–",
     "–"
@@ -741,14 +740,14 @@
     "–",
     "–",
     "–",
-    "–",
     "미정",
     "–",
     "미정",
     "–",
     "–",
     "–",
-    "–"
+    "–",
+    "미정"
    ],
    "refs": [
     3,
@@ -838,8 +837,8 @@
     4,
     72,
     73,
-    100,
-    101
+    97,
+    98
    ]
   },
   {
@@ -907,7 +906,7 @@
     "ar": "لا تشمل هذه الأرقام وقت الانتظار عند الحدود. وذكرت السفارة الأمريكية في السعودية في 11 ديسمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى/أبو سمرة بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى/أبو سمرة."
    },
    "refs": [
-    92
+    89
    ]
   }
  ],
@@ -1571,16 +1570,16 @@
   {
    "n": 42,
    "name": {
-    "ko": "aviability 항공편 현황 (QR1203, 12/6 21:40경 확인)",
-    "en": "aviability flight status (QR1203, checked around 21:40, 6 Dec)",
-    "ar": "حالة الرحلات على aviability (QR1203، تم التحقق نحو الساعة 21:40 يوم 6 ديسمبر)"
+    "ko": "aviability 항공편 현황 (QR1203, 12/14 00:40경 확인)",
+    "en": "aviability flight status (QR1203, checked around 00:40 on 14 Dec)",
+    "ar": "حالة الرحلات على aviability (QR1203، تم التحقق نحو الساعة 00:40 يوم 14 ديسمبر)"
    },
-   "date": "2026-12-06",
+   "date": "2026-12-14",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 알울라→도하 QR1203: 이전 확인 포함 11/1(일)·11/4(수)·11/6(금)·11/8(일)·11/11(수)·11/13(금) ‘게이트 도착’, 11/15(일) ‘착륙’(11:34·13:40 표시), 11/18(수) ‘게이트 도착’(11:16·13:22 표시). 11/20 13:40경 확인 때 11/20(금) 편도 ‘게이트 도착’(11:32·13:36 표시), 11/23 09:40경 확인 때 11/22(일) 편도 ‘게이트 도착’(11:29·13:35 표시)(같은 시각 Trip.com은 11/22 편을 아직 ‘예정’으로 표시). 11/25 15:40경 확인 때 11/25(수) 편도 ‘게이트 도착’(11:25·13:25 표시), 11/27 편 ‘예정’(같은 시각 Trip.com은 11/25 편을 아직 ‘예정’으로 표시). 11/28 00:40경 확인 때 11/27(금) 편도 ‘게이트 도착’(11:29·13:45 표시). 11/13·11/15 편 운항 기록은 1곳 기준. 항공사 공식 발표 아님. 11/29 15:40경 확인 때 11/29(일) 편도 ‘게이트 도착’(11:25·13:39 표시). 12/1 05:40경 확인 때 Trip.com도 11/29 편을 ‘도착’으로 표시(2곳 일치). 항공사 공식 발표 아님. 12/4 09:40경 확인 때 12/2(수) 편도 ‘게이트 도착’(11:31·13:20 표시), 12/4(금) 편 ‘예정’(11:30 출발·13:40 도착). 항공사 공식 발표 아님. 12/5 18:40경 확인 때 12/2(수)에 이어 12/4(금) 편도 ‘게이트 도착’(11:43·13:36 표시), 12/6(일) 편 ‘예정’. 항공사 공식 발표 아님. 12/6 21:40경 확인 때 12/6(일) 편도 ‘게이트 도착’(11:36·13:24 표시). 항공사 공식 발표 아님.",
-    "en": "Qatar Airways AlUla→Doha QR1203: including earlier checks, the flights on Sun 1 Nov, Wed 4 Nov, Fri 6 Nov, Sun 8 Nov, Wed 11 Nov and Fri 13 Nov were shown as ‘arrived at gate’, the Sun 15 Nov flight as ‘landed’ (11:34, 13:40 shown) and the Wed 18 Nov flight as ‘arrived at gate’ (11:16, 13:22 shown). At the check around 13:40 on 20 Nov, the Fri 20 Nov flight was also shown as ‘arrived at gate’ (11:32, 13:36 shown). At the check around 09:40 on 23 Nov, the Sun 22 Nov flight was also shown as ‘arrived at gate’ (11:29, 13:35 shown) (at the same time Trip.com still showed the 22 Nov flight as ‘scheduled’). At the check around 15:40 on 25 Nov, the Wed 25 Nov flight was also shown as ‘arrived at gate’ (11:25, 13:25 shown) and the 27 Nov flight as ‘planned’ (at the same time Trip.com still showed the 25 Nov flight as ‘scheduled’). At the check around 00:40 on 28 Nov, the Fri 27 Nov flight was also shown as ‘arrived at gate’ (11:29, 13:45 shown). The records of the 13 Nov and 15 Nov flights operating are from one site only. Not an official airline announcement. In a check around 15:40 on 29 Nov, the Sun 29 Nov flight was also shown as ‘Arrived at gate’ (11:25 and 13:39 shown). At a check around 05:40 on 1 Dec, Trip.com also showed the 29 Nov flight as ‘Arrived’ (two sites agree). Not an official airline announcement. When checked around 09:40 on 4 Dec, the Wed 2 Dec flight was also shown as ‘Arrived at gate’ (11:31 and 13:20 shown), and the Fri 4 Dec flight as ‘Planned’ (dep. 11:30, arr. 13:40). Not an official airline announcement. At the check around 18:40 on 5 Dec, after the Wed 2 Dec flight, the Fri 4 Dec flight was also shown as ‘Arrived at gate’ (11:43 and 13:36 shown), and the Sun 6 Dec flight as ‘Planned’. Not an official airline announcement. At the check around 21:40 on 6 Dec, the Sun 6 Dec flight was also shown as ‘Arrived at gate’ (11:36 and 13:24 shown). Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1203 من العُلا إلى الدوحة: بما في ذلك التحققات السابقة، ظهرت رحلات الأحد 1 نوفمبر والأربعاء 4 نوفمبر والجمعة 6 نوفمبر والأحد 8 نوفمبر والأربعاء 11 نوفمبر والجمعة 13 نوفمبر «وصلت إلى البوابة»، ورحلة الأحد 15 نوفمبر «هبطت» (11:34 و13:40 كما هو معروض)، ورحلة الأربعاء 18 نوفمبر «وصلت إلى البوابة» (11:16 و13:22). وعند التحقق نحو الساعة 13:40 يوم 20 نوفمبر، ظهرت رحلة الجمعة 20 نوفمبر أيضًا «وصلت إلى البوابة» (11:32 و13:36). وعند التحقق نحو الساعة 09:40 يوم 23 نوفمبر، ظهرت رحلة الأحد 22 نوفمبر أيضًا «وصلت إلى البوابة» (11:29 و13:35) (فيما كان موقع Trip.com في الوقت نفسه لا يزال يعرض رحلة 22 نوفمبر «مجدولة»). وعند التحقق نحو الساعة 15:40 يوم 25 نوفمبر، ظهرت رحلة الأربعاء 25 نوفمبر أيضًا «وصلت إلى البوابة» (11:25 و13:25)، ورحلة 27 نوفمبر «مخطَّطة» (فيما كان موقع Trip.com في الوقت نفسه لا يزال يعرض رحلة 25 نوفمبر «مجدولة»). وعند التحقق نحو الساعة 00:40 يوم 28 نوفمبر، ظهرت رحلة الجمعة 27 نوفمبر أيضًا «وصلت إلى البوابة» (11:29 و13:45). وسجلّا تسيير رحلتَي 13 و15 نوفمبر مصدرهما موقع واحد فقط. ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 15:40 يوم 29 نوفمبر، ظهرت رحلة الأحد 29 نوفمبر أيضًا «وصلت إلى البوابة» (مع عرض 11:25 و13:39). وعند التحقق نحو الساعة 05:40 يوم 1 ديسمبر، عرض موقع Trip.com أيضًا رحلة 29 نوفمبر «وصلت» (اتفاق موقعين). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 09:40 يوم 4 ديسمبر، ظهرت رحلة الأربعاء 2 ديسمبر أيضًا بحالة «وصلت إلى البوابة» (مع عرض 11:31 و13:20)، ورحلة الجمعة 4 ديسمبر بحالة «مخطط لها» (المغادرة 11:30 والوصول 13:40). ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 18:40 يوم 5 ديسمبر، ظهرت رحلة الجمعة 4 ديسمبر أيضًا بحالة «وصلت إلى البوابة» (مع عرض 11:43 و13:36) بعد رحلة الأربعاء 2 ديسمبر، ورحلة الأحد 6 ديسمبر بحالة «مخطط لها». ليس إعلانًا رسميًا من شركة الطيران. وعند التحقق نحو الساعة 21:40 يوم 6 ديسمبر، ظهرت رحلة الأحد 6 ديسمبر أيضًا بحالة «وصلت إلى البوابة» (مع عرض 11:36 و13:24). ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 알울라→도하 QR1203: 이전 확인 포함 11/1 이후 금·일 정기편과 수요일 편이 ‘게이트 도착’ 또는 ‘착륙’으로 표시(11/13·11/15 편은 1곳 기준, 11/25·11/27·11/29 편은 Trip.com도 ‘도착’ 표시해 2곳 일치). 12/14 00:40경 확인 때 12/9(수) 편 11:34·13:20, 12/11(금) 편 11:34·13:28, 12/13(일) 편 11:40·13:34 ‘게이트 도착’ 표시. 결항 표시 없음. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways AlUla→Doha QR1203: including earlier checks, the regular Fri/Sun flights and the Wednesday flights since 1 Nov were shown as ‘arrived at gate’ or ‘landed’ (the 13 Nov and 15 Nov flights from one site only; the 25, 27 and 29 Nov flights also shown as ‘arrived’ by Trip.com, two sites agree). At the check around 00:40 on 14 Dec, the Wed 9 Dec flight (11:34, 13:20), Fri 11 Dec flight (11:34, 13:28) and Sun 13 Dec flight (11:40, 13:34) were shown as ‘arrived at gate’. No cancellation shown. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1203 من العُلا إلى الدوحة: بما في ذلك التحققات السابقة، ظهرت رحلات الجمعة والأحد المنتظمة ورحلات الأربعاء منذ 1 نوفمبر بحالة «وصلت إلى البوابة» أو «هبطت» (سجلّا رحلتَي 13 و15 نوفمبر من موقع واحد فقط، ورحلات 25 و27 و29 نوفمبر عرضها موقع Trip.com أيضًا «وصلت»، اتفاق موقعين). وعند التحقق نحو الساعة 00:40 يوم 14 ديسمبر، ظهرت رحلة الأربعاء 9 ديسمبر (11:34 و13:20) ورحلة الجمعة 11 ديسمبر (11:34 و13:28) ورحلة الأحد 13 ديسمبر (11:40 و13:34) بحالة «وصلت إلى البوابة». لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://aviability.com/en/flight/qr1203-qatar-airways"
   },
@@ -1747,16 +1746,16 @@
   {
    "n": 53,
    "name": {
-    "ko": "aviability 항공편 현황 (QR1175, 12/12 21:40경 확인)",
-    "en": "aviability flight status (QR1175, checked around 21:40 on 12 Dec)",
-    "ar": "حالة الرحلات على aviability (QR1175، تم التحقق نحو الساعة 21:40 في 12 ديسمبر)"
+    "ko": "aviability 항공편 현황 (QR1175, 12/14 00:40경 확인)",
+    "en": "aviability flight status (QR1175, checked around 00:40 on 14 Dec)",
+    "ar": "حالة الرحلات على aviability (QR1175، تم التحقق نحو الساعة 00:40 في 14 ديسمبر)"
    },
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 11/4~11/22, 11/24~12/12 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(최근 12/10(목) 편 04:59·06:46, 12/11(금) 편 04:57·07:02, 12/12(토) 편 04:52·06:49 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시. 12/13 편 ‘출발 예정’, 12/14 편 ‘예정’(04:50·06:55). 결항 표시 없음. 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, the 4–22 Nov and 24 Nov–12 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (most recently, 10 Dec (Thu) flight: 04:59 and 06:46 shown; 11 Dec (Fri) flight: 04:57 and 07:02 shown; 12 Dec (Sat) flight: 04:52 and 06:49 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’. The 13 Dec flight is shown as ‘Departure expected’ and the 14 Dec flight as ‘Planned’ (04:50 and 06:55). No cancellation shown. Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت الرحلات من 4 إلى 22 نوفمبر ومن 24 نوفمبر إلى 12 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (ومن أحدثها رحلة 10 ديسمبر (الخميس): 04:59 و06:46، ورحلة 11 ديسمبر (الجمعة): 04:57 و07:02، ورحلة 12 ديسمبر (السبت): 04:52 و06:49 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول». وتظهر رحلة 13 ديسمبر بحالة «الإقلاع متوقع» ورحلة 14 ديسمبر بحالة «مخطط لها» (04:50 و06:55). لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 메디나→도하 QR1175: 이전 확인 포함 11/4~11/22, 11/24~12/13 편 모두 ‘게이트 도착(Arrived at gate)’ 또는 ‘착륙(Landed)’ 표시(최근 12/12(토) 편 04:52·06:49, 12/13(일) 편 05:03·07:02 표시). 11/23(월) 편은 ‘출도착 미확인(Departure and arrival unconfirmed)’ 표시. 12/14 편 ‘출발 예정’(04:50·06:55), 12/15 편 ‘예정’. 결항 표시 없음. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Madinah→Doha QR1175: including earlier checks, the 4–22 Nov and 24 Nov–13 Dec flights were all shown as ‘Arrived at gate’ or ‘Landed’ (most recently, 12 Dec (Sat) flight: 04:52 and 06:49 shown; 13 Dec (Sun) flight: 05:03 and 07:02 shown). The 23 Nov (Mon) flight was shown as ‘Departure and arrival unconfirmed’. The 14 Dec flight is shown as ‘Departure expected’ (04:50 and 06:55) and the 15 Dec flight as ‘Planned’. No cancellation shown. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: بما في ذلك عمليات التحقق السابقة، ظهرت الرحلات من 4 إلى 22 نوفمبر ومن 24 نوفمبر إلى 13 ديسمبر جميعها بحالة «وصلت إلى البوابة» أو «هبطت» (ومن أحدثها رحلة 12 ديسمبر (السبت): 04:52 و06:49، ورحلة 13 ديسمبر (الأحد): 05:03 و07:02 بحسب المعروض). وظهرت رحلة 23 نوفمبر (الاثنين) بحالة «لم تُؤكَّد المغادرة والوصول». وتظهر رحلة 14 ديسمبر بحالة «الإقلاع متوقع» (04:50 و06:55) ورحلة 15 ديسمبر بحالة «مخطط لها». لا يظهر أي إلغاء. ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
@@ -1795,16 +1794,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/13 22:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 22:36 on 13 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 22:36 يوم 13 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/14 00:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 00:40 on 14 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:40 يوم 14 ديسمبر)"
    },
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/13 22:36경 en-za 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en-za page around 22:36 on 13 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en-za نحو الساعة 22:36 يوم 13 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/14 00:40경 en-za 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en-za page around 00:40 on 14 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en-za نحو الساعة 00:40 يوم 14 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en-za/travel-alerts.html"
   },
@@ -2226,54 +2225,6 @@
   },
   {
    "n": 83,
-   "date": "2026-12-08",
-   "kind": "언론 보도",
-   "url": "https://www.arabnews.com/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3015658",
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 12/8 15:04 게재·19:24 갱신)",
-    "en": "Arab News (published 15:04, updated 19:24 on 8 Dec)",
-    "ar": "عرب نيوز (نُشر الساعة 15:04 وحُدّث الساعة 19:24 في 8 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/8(화) 게재·갱신: 연합군 대변인 투르키 알말리키가 카미스무샤이트의 민간 주유소가 후티 드론의 표적이 됐고 초기 추정 4명이 다쳤다고 발표. 사우디 에너지부는 근로자 4명이 다쳤고(상태는 위중~보통) 모두 치료 중이며, 공격으로 난 화재는 진화됐고 일부 운영이 예방 차원에서 일시 중단됐으나 서비스는 계속되며 피해를 평가하고 중단된 운영 재개를 추진 중이라고 밝힘. 연합군은 사우디 서부 지역을 겨냥한 후티 드론 1기도 요격·파괴했다고 발표. 공항 언급 없음.",
-    "en": "Published/updated 8 Dec (Tue): coalition spokesman Turki al-Maliki said a civilian gas station in Khamis Mushait was targeted by a Houthi drone and four people were injured according to preliminary estimates. The Saudi Ministry of Energy said four workers were injured (critical to moderate condition) and all are receiving medical care; the fire caused by the attack was brought under control, some operations were temporarily suspended as a precaution while services continued, and damage is being assessed with work under way to resume the suspended operations. The coalition also said a Houthi drone targeting the western region was intercepted and destroyed. No airport mentioned.",
-    "ar": "نُشر وحُدّث يوم الثلاثاء 8 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي أن محطة وقود مدنية في خميس مشيط استُهدفت بطائرة مسيّرة حوثية وأن 4 أشخاص أُصيبوا وفق التقديرات الأولية. وذكرت وزارة الطاقة السعودية أن 4 عمال أُصيبوا تتراوح حالاتهم بين الحرجة والمتوسطة ويتلقون جميعًا الرعاية الطبية، وأنه تمت السيطرة على الحريق الناجم عن الهجوم، وعُلّق بعض العمليات مؤقتًا من باب الاحتياط مع استمرار الخدمات، ويجري تقييم الأضرار والعمل على استئناف العمليات المعلّقة. وأعلن التحالف أيضًا اعتراض وتدمير طائرة مسيّرة حوثية أُطلقت باتجاه المنطقة الغربية. دون ذكر أي مطار."
-   }
-  },
-  {
-   "n": 84,
-   "date": "2026-12-08",
-   "kind": "언론 보도",
-   "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-four-injured-in-houthi-drone-attack-on-gas-station-1.500775606",
-   "name": {
-    "ko": "걸프뉴스 (Gulf News, 12/8 15:55 갱신)",
-    "en": "Gulf News (updated 15:55 on 8 Dec)",
-    "ar": "غلف نيوز (حُدّث الساعة 15:55 في 8 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/8(화): 사우디 남서부 카미스무샤이트의 민간 주유소를 겨냥한 드론 공격으로 4명이 다쳤다고 연합군(대변인 투르키 알말리키)이 초기 추정으로 발표. 부상자·시설 피해 규모는 바로 확인되지 않음. 연합군은 사우디 서부를 향한 다른 후티 드론 1기도 요격·파괴했다고 발표(요격 위치 미발표). 공항·항공편 언급 없음.",
-    "en": "8 Dec (Tue): the coalition (spokesman Turki al-Maliki) said, based on preliminary estimates, that four people were injured in a drone attack targeting a civilian gas station in Khamis Mushait, southwestern Saudi Arabia. Further details of the injured and the extent of damage were not immediately available. The coalition also said it intercepted and destroyed another Houthi drone heading toward western Saudi Arabia (interception location not given). No mention of airports or flights.",
-    "ar": "الثلاثاء 8 ديسمبر: أعلن التحالف (المتحدث تركي المالكي) وفق التقديرات الأولية إصابة 4 أشخاص في هجوم بطائرة مسيّرة استهدف محطة وقود مدنية في خميس مشيط جنوب غربي السعودية. ولم تتوفر على الفور تفاصيل إضافية عن المصابين أو حجم الأضرار. وأعلن التحالف أيضًا اعتراض وتدمير طائرة مسيّرة حوثية أخرى متجهة نحو غرب السعودية (دون تحديد موقع الاعتراض). دون ذكر المطارات أو الرحلات."
-   }
-  },
-  {
-   "n": 85,
-   "date": "2026-12-08",
-   "kind": "언론 보도",
-   "url": "https://www.jpost.com/middle-east/article-917525",
-   "name": {
-    "ko": "예루살렘포스트 (Jerusalem Post, 12/8 18:03 게재)",
-    "en": "The Jerusalem Post (published 18:03 on 8 Dec)",
-    "ar": "جيروزاليم بوست (نُشر الساعة 18:03 في 8 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/8(화) 게재: 연합군이 후티 드론이 카미스무샤이트의 가스 시설을 공격했다고 발표. 국영통신은 4명이 다쳤고 가스 시설 운영이 일시 중단됐다고 보도했으며, 사우디 에너지부 관계자는 당국이 피해를 평가하고 운영 재개를 추진 중이라고 밝힘. 공항 언급 없음.",
-    "en": "Published 8 Dec (Tue): the coalition said a Houthi drone struck a gas facility in Khamis Mushait. The state news agency reported four people injured and a temporary halt to operations at the facility; a Saudi Energy Ministry official said authorities were assessing the damage and working to resume operations. No airport mentioned.",
-    "ar": "نُشر يوم الثلاثاء 8 ديسمبر: أعلن التحالف أن طائرة مسيّرة حوثية أصابت منشأة غاز في خميس مشيط. وأفادت وكالة الأنباء الرسمية بإصابة 4 أشخاص وتوقف العمليات في المنشأة مؤقتًا، وقال مسؤول في وزارة الطاقة السعودية إن السلطات تقيّم الأضرار وتعمل على استئناف العمليات. دون ذكر أي مطار."
-   }
-  },
-  {
-   "n": 86,
    "name": {
     "ko": "튀르키예투데이 (Türkiye Today, 12/8 22:03 GMT+3)",
     "en": "Türkiye Today (8 Dec, 22:03 GMT+3)",
@@ -2289,7 +2240,7 @@
    }
   },
   {
-   "n": 87,
+   "n": 84,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
@@ -2305,7 +2256,7 @@
    }
   },
   {
-   "n": 88,
+   "n": 85,
    "name": {
     "ko": "AFP (Times of Israel 게재, 12/9 02:38 이스라엘 시각)",
     "en": "AFP (via The Times of Israel, 9 Dec 02:38 Israel time)",
@@ -2321,7 +2272,7 @@
    }
   },
   {
-   "n": 89,
+   "n": 86,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/9 게재)",
     "en": "Al Jazeera (published 9 Dec)",
@@ -2337,7 +2288,7 @@
    }
   },
   {
-   "n": 90,
+   "n": 87,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port",
@@ -2353,7 +2304,7 @@
    }
   },
   {
-   "n": 91,
+   "n": 88,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://tribune.com.pk/story/2645099/yemens-houthis-issue-evacuation-warnings-for-jeddah-port-riyadh-financial-district",
@@ -2369,7 +2320,7 @@
    }
   },
   {
-   "n": 92,
+   "n": 89,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/11)",
     "en": "US Mission to Saudi Arabia security alert (11 Dec)",
@@ -2385,7 +2336,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/"
   },
   {
-   "n": 93,
+   "n": 90,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
@@ -2401,7 +2352,7 @@
    }
   },
   {
-   "n": 94,
+   "n": 91,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://www.24newshd.tv/12-Dec-2026/saudis-intercept-two-houthi-missiles-drones-fired-riyadh",
@@ -2417,7 +2368,7 @@
    }
   },
   {
-   "n": 95,
+   "n": 92,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
@@ -2433,7 +2384,7 @@
    }
   },
   {
-   "n": 96,
+   "n": 93,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://uk.news.yahoo.com/houthis-claim-strikes-saudi-arabia-215937607.html",
@@ -2449,7 +2400,7 @@
    }
   },
   {
-   "n": 97,
+   "n": 94,
    "date": "2026-12-13",
    "kind": "언론 보도",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-fired-houthis-towards-riyadh-intercepted-saudi-led-coalition-says",
@@ -2465,7 +2416,7 @@
    }
   },
   {
-   "n": 98,
+   "n": 95,
    "date": "2026-12-13",
    "kind": "정부 발표",
    "url": "https://www.defconlevel.com/alert/2026-12-13-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-destroy-uav-launched-by-houthi-militia-toward-riyadh-region",
@@ -2481,7 +2432,7 @@
    }
   },
   {
-   "n": 99,
+   "n": 96,
    "name": {
     "ko": "Planefinder 항공편 이력 (QR1175, 12/13 10:36경 확인)",
     "en": "Planefinder flight history (QR1175, checked around 10:36 on 13 Dec)",
@@ -2497,7 +2448,7 @@
    "url": "https://planefinder.net/data/flight/QR1175"
   },
   {
-   "n": 100,
+   "n": 97,
    "name": {
     "ko": "데일리스타 (The Daily Star, 방글라데시, 12/13)",
     "en": "The Daily Star (Bangladesh, 13 Dec)",
@@ -2513,7 +2464,7 @@
    }
   },
   {
-   "n": 101,
+   "n": 98,
    "name": {
     "ko": "RTV 온라인 (RTV Online, 방글라데시, 12/12)",
     "en": "RTV Online (Bangladesh, 12 Dec)",

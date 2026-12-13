@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T15:38:00+03:00",
+ "updated_at": "2026-12-13T16:36:00+03:00",
  "window_start": "2026-12-13",
  "pills": [
   {
@@ -54,13 +54,13 @@
     81,
     82,
     86,
+    87,
+    88,
     89,
     90,
     91,
-    92,
-    93,
-    99,
-    100
+    97,
+    98
    ]
   },
   {
@@ -86,12 +86,12 @@
     56,
     69,
     75,
-    92,
+    90,
+    91,
     93,
+    94,
     95,
-    96,
-    97,
-    98
+    96
    ]
   },
   {
@@ -128,7 +128,7 @@
    },
    "refs": [
     7,
-    94
+    92
    ]
   }
  ],
@@ -173,12 +173,12 @@
     52,
     56,
     75,
-    92,
+    90,
+    91,
     93,
+    94,
     95,
-    96,
-    97,
-    98
+    96
    ]
   },
   {
@@ -219,9 +219,9 @@
     53,
     56,
     76,
-    95,
-    96,
-    101
+    93,
+    94,
+    99
    ]
   },
   {
@@ -393,13 +393,13 @@
     81,
     82,
     86,
+    87,
+    88,
     89,
     90,
     91,
-    92,
-    93,
-    99,
-    100
+    97,
+    98
    ]
   },
   {
@@ -830,16 +830,16 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/8 지잔 지역이 후티 미사일 공격을 받았으나 부상자 없음, 피해 내용 미발표, 연합군 발표, 공항 영향 언급 없음)",
-    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 8 Dec the Jazan region came under a Houthi missile attack, with no injuries and no details of damage disclosed; coalition statement, no mention of airport impact)",
-    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها تعرّض منطقة جازان لهجوم صاروخي حوثي في 8 ديسمبر دون إصابات، ولم تُعلَن تفاصيل الأضرار؛ وفق بيان التحالف، دون ذكر أي تأثير على المطار)"
+    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/10 지잔 주 사므타 지역에서 후티 미사일 공격으로 방글라데시인 근로자 2명 사망·1명 부상, 방글라데시 외교부 발표, 사우디 측 발표는 확인되지 않음, 공항 영향 언급 없음)",
+    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 10 Dec a Houthi missile attack in the Samta area of Jazan Province killed two Bangladeshi workers and injured one; Bangladesh Foreign Ministry statement, no Saudi statement found, no mention of airport impact)",
+    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها هجوم صاروخي حوثي في 10 ديسمبر على محافظة صامطة بمنطقة جازان أسفر عن مقتل عاملَين بنغلاديشيَّين وإصابة ثالث؛ وفق بيان وزارة الخارجية البنغلاديشية، ولم يُرصَد بيان سعودي، دون ذكر أي تأثير على المطار)"
    },
    "refs": [
     4,
     72,
     73,
-    87,
-    88
+    100,
+    101
    ]
   },
   {
@@ -907,7 +907,7 @@
     "ar": "لا تشمل هذه الأرقام وقت الانتظار عند الحدود. وذكرت السفارة الأمريكية في السعودية في 11 ديسمبر أن جميع المنافذ الحدودية البرية تعمل (دون ذكر منفذ سلوى/أبو سمرة بالاسم)، ولم يُرصَد أي إعلان منفصل بشأن منفذ سلوى/أبو سمرة."
    },
    "refs": [
-    94
+    92
    ]
   }
  ],
@@ -1795,16 +1795,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/13 15:38경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 15:38 on 13 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 15:38 يوم 13 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/13 16:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 16:36 on 13 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 16:36 يوم 13 ديسمبر)"
    },
    "date": "2026-12-13",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/13 15:38경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 15:38 on 13 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 15:38 يوم 13 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/13 16:36경 en-za 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en-za page around 16:36 on 13 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en-za نحو الساعة 16:36 يوم 13 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2290,38 +2290,6 @@
   },
   {
    "n": 87,
-   "name": {
-    "ko": "미들이스트아이 (Middle East Eye, 12/8 18:39 GMT)",
-    "en": "Middle East Eye (8 Dec, 18:39 GMT)",
-    "ar": "ميدل إيست آي (Middle East Eye، 8 ديسمبر، 18:39 بتوقيت غرينتش)"
-   },
-   "date": "2026-12-08",
-   "kind": "언론 보도",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-carried-out-missile-attack-jazan",
-   "what": {
-    "ko": "12/8(화) 게재: 연합군 대변인 투르키 알말리키가 X에서 후티가 지잔 지역에 미사일 공격을 했으며 부상자는 보고되지 않았고 관계 당국이 현장 작업을 시작했다고 발표. 피해 세부 없음. 연합군은 이 공격에 쓰인 사다의 탄도미사일 발사대를 파괴했다고 밝힘. 공항 언급 없음.",
-    "en": "Published Tue 8 Dec: coalition spokesman Turki Al-Maliki said on X that the Houthis carried out a missile attack on the Jazan region, that no injuries were reported and that the relevant authorities had begun work at the site. No details of damage. The coalition said it destroyed the ballistic missile launch platform in Saada used in the attack. No mention of the airport.",
-    "ar": "نُشر الثلاثاء 8 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي عبر منصة X أن الحوثيين نفّذوا هجومًا صاروخيًا على منطقة جازان، وأنه لم يُبلَّغ عن إصابات، وأن الجهات المختصة باشرت العمل في الموقع. دون تفاصيل عن الأضرار. وقال التحالف إنه دمّر منصة إطلاق الصواريخ الباليستية في صعدة التي استُخدمت في الهجوم. دون ذكر المطار."
-   }
-  },
-  {
-   "n": 88,
-   "name": {
-    "ko": "신화통신 (Xinhua, 12/9)",
-    "en": "Xinhua (9 Dec)",
-    "ar": "وكالة شينخوا (9 ديسمبر)"
-   },
-   "date": "2026-12-09",
-   "kind": "언론 보도",
-   "url": "https://english.news.cn/20261209/380fbac60065472ea92896f5b2c4da8c/c.html",
-   "what": {
-    "ko": "12/9 게재(12/8 사나발): 후티 대변인 야흐야 사리가 알마시라 TV를 통해 리야드 킹덤센터에 대피 경고를 내고 ‘정당한 표적’이라고 지칭(후티 측 경고). 같은 날 연합군 대변인 투르키 알말리키는 지잔 지역이 후티 미사일 위협·공격을 받았으나 부상자는 없다고 발표. 킹덤센터 피해 보도는 없음.",
-    "en": "Published 9 Dec (Sanaa dateline 8 Dec): Houthi spokesman Yahya Saree issued an evacuation warning for the Kingdom Centre in Riyadh via Al-Masirah TV, calling it a ‘legitimate target’ (Houthi warning). Earlier that day coalition spokesman Turki Al-Maliki said the Jazan region was hit by a Houthi missile threat and attack, with no injuries reported. No report of damage to the Kingdom Centre.",
-    "ar": "نُشر في 9 ديسمبر (من صنعاء في 8 ديسمبر): أصدر المتحدث باسم الحوثيين يحيى سريع عبر قناة المسيرة تحذيرًا بإخلاء مركز المملكة في الرياض، واصفًا إياه بأنه ‘هدف مشروع’ (تحذير حوثي). وفي وقت سابق من اليوم نفسه، أعلن المتحدث باسم التحالف تركي المالكي أن منطقة جازان تعرّضت لتهديد وهجوم صاروخي حوثي دون إصابات. ولم تَرِد تقارير عن أضرار في مركز المملكة."
-   }
-  },
-  {
-   "n": 89,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
@@ -2337,7 +2305,7 @@
    }
   },
   {
-   "n": 90,
+   "n": 88,
    "name": {
     "ko": "AFP (Times of Israel 게재, 12/9 02:38 이스라엘 시각)",
     "en": "AFP (via The Times of Israel, 9 Dec 02:38 Israel time)",
@@ -2353,7 +2321,7 @@
    }
   },
   {
-   "n": 91,
+   "n": 89,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/9 게재)",
     "en": "Al Jazeera (published 9 Dec)",
@@ -2369,7 +2337,7 @@
    }
   },
   {
-   "n": 92,
+   "n": 90,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port",
@@ -2385,7 +2353,7 @@
    }
   },
   {
-   "n": 93,
+   "n": 91,
    "date": "2026-12-11",
    "kind": "언론 보도",
    "url": "https://tribune.com.pk/story/2645099/yemens-houthis-issue-evacuation-warnings-for-jeddah-port-riyadh-financial-district",
@@ -2401,7 +2369,7 @@
    }
   },
   {
-   "n": 94,
+   "n": 92,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/11)",
     "en": "US Mission to Saudi Arabia security alert (11 Dec)",
@@ -2417,7 +2385,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/"
   },
   {
-   "n": 95,
+   "n": 93,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
@@ -2433,7 +2401,7 @@
    }
   },
   {
-   "n": 96,
+   "n": 94,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://www.24newshd.tv/12-Dec-2026/saudis-intercept-two-houthi-missiles-drones-fired-riyadh",
@@ -2449,7 +2417,7 @@
    }
   },
   {
-   "n": 97,
+   "n": 95,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
@@ -2465,7 +2433,7 @@
    }
   },
   {
-   "n": 98,
+   "n": 96,
    "date": "2026-12-12",
    "kind": "언론 보도",
    "url": "https://uk.news.yahoo.com/houthis-claim-strikes-saudi-arabia-215937607.html",
@@ -2481,7 +2449,7 @@
    }
   },
   {
-   "n": 99,
+   "n": 97,
    "date": "2026-12-13",
    "kind": "언론 보도",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-fired-houthis-towards-riyadh-intercepted-saudi-led-coalition-says",
@@ -2497,7 +2465,7 @@
    }
   },
   {
-   "n": 100,
+   "n": 98,
    "date": "2026-12-13",
    "kind": "정부 발표",
    "url": "https://www.defconlevel.com/alert/2026-12-13-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-destroy-uav-launched-by-houthi-militia-toward-riyadh-region",
@@ -2513,7 +2481,7 @@
    }
   },
   {
-   "n": 101,
+   "n": 99,
    "name": {
     "ko": "Planefinder 항공편 이력 (QR1175, 12/13 10:36경 확인)",
     "en": "Planefinder flight history (QR1175, checked around 10:36 on 13 Dec)",
@@ -2527,6 +2495,38 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: تُظهر قائمة الرحلات السابقة رحلات 10 ديسمبر (04:40، 06:46) و11 ديسمبر (04:44، 07:01) و12 ديسمبر (04:37، 06:49) و13 ديسمبر (الأحد) (04:48، 07:02) مع أوقات المغادرة والوصول الفعلية (بالتوقيت المحلي +03). ورحلة 14 ديسمبر مجدولة (04:50، 06:55). ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://planefinder.net/data/flight/QR1175"
+  },
+  {
+   "n": 100,
+   "name": {
+    "ko": "데일리스타 (The Daily Star, 방글라데시, 12/13)",
+    "en": "The Daily Star (Bangladesh, 13 Dec)",
+    "ar": "ذا ديلي ستار (The Daily Star، بنغلاديش، 13 ديسمبر)"
+   },
+   "date": "2026-12-13",
+   "kind": "언론 보도",
+   "url": "https://www.thedailystar.net/news/news/bangladesh-condemns-houthi-missile-attack-saudi-arabia-killed-two-nationals-4359481",
+   "what": {
+    "ko": "12/13 게재: 방글라데시 외교부가 보도자료에서 12/10 사우디 지잔 주 사므타 지역에서 후티 미사일 공격으로 방글라데시인 2명이 숨지고 1명이 다쳤다며(부상자는 위험한 상태 아님) 규탄. 두 사람은 지잔의 군 기지에서 요리사로 일한 것으로 전해짐. 공항 언급 없음.",
+    "en": "Published 13 Dec: Bangladesh's Foreign Ministry, in a press release, condemned a Houthi missile attack on 10 Dec in the Samta area of Jazan Province, Saudi Arabia, that killed two Bangladeshi nationals and injured one (the injured person is out of danger). The two reportedly worked as cooks at an army camp in Jazan. No mention of the airport.",
+    "ar": "نُشر في 13 ديسمبر: أدانت وزارة الخارجية البنغلاديشية في بيان صحفي هجومًا صاروخيًا حوثيًا وقع في 10 ديسمبر في منطقة صامطة بمنطقة جازان في السعودية، أسفر عن مقتل مواطنَين بنغلاديشيَّين وإصابة ثالث (المصاب خارج دائرة الخطر). وأفادت التقارير بأن الاثنين كانا يعملان طاهيَين في معسكر للجيش في جازان. دون ذكر المطار."
+   }
+  },
+  {
+   "n": 101,
+   "name": {
+    "ko": "RTV 온라인 (RTV Online, 방글라데시, 12/12)",
+    "en": "RTV Online (Bangladesh, 12 Dec)",
+    "ar": "آر تي في أونلاين (RTV Online، بنغلاديش، 12 ديسمبر)"
+   },
+   "date": "2026-12-12",
+   "kind": "언론 보도",
+   "url": "https://rtvonline.com/english/bangladesh/277889",
+   "what": {
+    "ko": "12/12 10:07 게재: 12/10(목) 방글라데시 시각 11시경 사우디 지잔의 군 기지에서 후티 미사일 공격으로 방글라데시인 2명이 현장에서 숨졌다고 유족과 현지 행정관을 인용해 보도. 공항 언급 없음.",
+    "en": "Published 10:07 on 12 Dec: citing family members and a local administrator, reported that two Bangladeshi expatriates were killed on the spot in a Houthi missile strike on a military camp in Jazan, Saudi Arabia, around 11:00 Bangladesh time on Thu 10 Dec. No mention of the airport.",
+    "ar": "نُشر الساعة 10:07 يوم 12 ديسمبر: نقلًا عن ذوي الضحايا ومسؤول إداري محلي، أفاد بمقتل مغتربَين بنغلاديشيَّين في الحال جراء ضربة صاروخية حوثية على معسكر عسكري في جازان بالسعودية نحو الساعة 11:00 بتوقيت بنغلاديش يوم الخميس 10 ديسمبر. دون ذكر المطار."
+   }
   }
  ]
 }

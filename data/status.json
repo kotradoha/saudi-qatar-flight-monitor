@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:40:00+03:00",
+ "updated_at": "2026-12-17T20:36:00+03:00",
  "window_start": "2026-12-17",
  "pills": [
   {
@@ -9,8 +9,8 @@
     "ar": "<b>الأربعاء 16 ديسمبر: استهداف محطة كهرباء في جازان</b>: استهدف مقذوف محطة كهرباء في منطقة جازان، ما أدى إلى انقطاع الكهرباء عن عدد محدود من المشتركين (أُعيدت لمعظمهم) دون وقوع إصابات (الانقطاع وإعادة الخدمة وعدم وقوع إصابات وفق وزارة الطاقة السعودية، وأعلن التحالف أن المقذوف أطلقه الحوثيون، دون ذكر أي تأثير على المطارات أو الرحلات)"
    },
    "refs": [
-    103,
-    104
+    101,
+    102
    ]
   },
   {
@@ -46,9 +46,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='red'>리야드→도하 직항은 아직 불안정합니다.</span> 카타르항공은 11/11 공지에서 11/13부터 리야드 노선 매일 운항 재개를 밝혔고(11/15 갱신 공지는 사우디에서 아브하·타이프만 중단으로 명시), QR1173편은 11/13~11/30 매일 운항한 기록이 있으나 12/1 이후 운항 기록이 없고 12/3·12/5 편(1곳 기준)과 다른 편(QR1165·QR1167)은 결항으로 표시됩니다(항공편 추적 사이트 기준, 일부는 1곳 기준, 항공사 공식 발표 아님). 사우디아 SV540편은 불규칙하게 운항하며(항공편 추적 사이트 기준, 일부 1곳 기준, 항공사 공식 발표 아님) 운항 재개 발표는 확인되지 않았습니다. 12/9 새벽에는 후티가 전날 대피를 요구하며 공격을 예고한 리야드의 고층 빌딩 킹덤센터 타워가 발사체에 맞아 물적 피해가 났고 13명이 다쳤습니다(부상은 사우디 민방위청, 피해는 연합군·건물 소유주 발표, 공항 영향 보도 없음). 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있으며(최근 12/16 리야드 지역을 향한 순항미사일 1기 요격, 연합군 발표, 피해·사상자 언급 없음), 후티는 리야드 공항 공격을 거듭 주장하고(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음) 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고했고, 12/11에는 리야드 킹압둘라 금융지구 타워 안팎의 사람들에게 대피를 요구했으며(후티 측 경고), 12/15에는 리야드의 정유시설·발전소·파이살리아 타워를 공격했다고 주장했습니다(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약했더라도 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>Direct flights from Riyadh to Doha remain unstable.</span> Qatar Airways’ notice of 11 Nov said daily flights on the Riyadh route would resume from 13 Nov (the notice updated on 15 Nov lists only Abha and Taif as suspended in Saudi Arabia), and flight QR1173 has records of operating every day from 13 to 30 Nov but none since 1 Dec, with its 3 Dec and 5 Dec flights shown as cancelled (based on one site), and other flights (QR1165, QR1167) are shown as cancelled (according to flight-tracking sites, partly based on one site; not an official airline announcement). Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official airline announcement), and no announcement of resumed flights has been confirmed. Early on 9 Dec the Kingdom Centre tower, a skyscraper in Riyadh whose evacuation the Houthis had demanded the day before while threatening to attack it, was hit by a projectile, sustaining material damage, and 13 people were injured (injuries per Saudi Civil Defense; damage per the coalition and the building's owner; no reported airport impact). Interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 16 Dec of one cruise missile heading for the Riyadh region, per the coalition, with no mention of damage or casualties). The Houthis repeatedly claim attacks on Riyadh airport (Houthi claims, not confirmed; no reported impact on the airport or flights), on 5 Dec warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 11 Dec told people in and around the towers of Riyadh’s King Abdullah Financial District to evacuate (Houthi warnings), and on 15 Dec claimed to have attacked an oil refinery, a power station and Al Faisaliah Tower in Riyadh (Houthi claim; no Saudi confirmation; unconfirmed). Even if you have a booking, always check with the airline that the flight will operate.",
-    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض إلى الدوحة غير مستقرة.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية على خط الرياض اعتبارًا من 13 نوفمبر (ولا يذكر الإشعار المحدَّث في 15 نوفمبر من المدن السعودية معلَّقةً سوى أبها والطائف)، وسُجّل تسيير الرحلة QR1173 يوميًا من 13 إلى 30 نوفمبر، غير أنه لا توجد سجلات لتسييرها منذ 1 ديسمبر، وتظهر رحلتاها ليومي 3 و5 ديسمبر ملغاتين (وفق موقع واحد)، كما أن رحلات أخرى (QR1165 وQR1167) تظهر ملغاة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران). وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران)، ولم يتأكّد صدور إعلان باستئناف الرحلات. وفجر 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة، وهو ناطحة سحاب في الرياض كان الحوثيون قد طالبوا في اليوم السابق بإخلائه وهدّدوا باستهدافه، فلحقت به أضرار مادية وأُصيب 13 شخصًا (الإصابات وفق الدفاع المدني السعودي، والأضرار وفق التحالف ومالك المبنى، ولم يُبلَّغ عن أي تأثير على المطار). وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ جوّال (كروز) واحد كان متجهًا إلى منطقة الرياض في 16 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ويكرّر الحوثيون ادعاء مهاجمة مطار الرياض (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، ودعوا في 11 ديسمبر الموجودين في أبراج مركز الملك عبدالله المالي بالرياض ومحيطها إلى الإخلاء (تحذيرات حوثية)، وادّعوا في 15 ديسمبر أنهم هاجموا مصفاة نفط ومحطة كهرباء وبرج الفيصلية في الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). وحتى إن كان لديك حجز، يُرجى التأكد لدى شركة الطيران من تسيير الرحلة."
+    "ko": "<span class='red'>리야드→도하 직항은 아직 불안정합니다.</span> 카타르항공은 11/11 공지에서 11/13부터 리야드 노선 매일 운항 재개를 밝혔고(11/15 갱신 공지는 사우디에서 아브하·타이프만 중단으로 명시), QR1173편은 11/13~11/30 매일 운항한 기록이 있으나 12/1 이후 운항 기록이 없고 12/3·12/5 편(1곳 기준)과 다른 편(QR1165·QR1167)은 결항으로 표시됩니다(항공편 추적 사이트 기준, 일부는 1곳 기준, 항공사 공식 발표 아님). 사우디아 SV540편은 불규칙하게 운항하며(항공편 추적 사이트 기준, 일부 1곳 기준, 항공사 공식 발표 아님) 운항 재개 발표는 확인되지 않았습니다. 12/9 새벽에는 후티가 전날 대피를 요구하며 공격을 예고한 리야드의 고층 빌딩 킹덤센터 타워가 발사체에 맞아 물적 피해가 났고 13명이 다쳤습니다(부상은 사우디 민방위청, 피해는 연합군·건물 소유주 발표, 공항 영향 보도 없음). 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있으며(최근 12/17 리야드 지역을 향한 드론 2기 요격, 연합군 발표, 피해·사상자 언급 없음), 후티는 리야드 공항 공격을 거듭 주장하고(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음) 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고했고, 12/11에는 리야드 킹압둘라 금융지구 타워 안팎의 사람들에게 대피를 요구했으며(후티 측 경고), 12/15에는 리야드의 정유시설·발전소·파이살리아 타워를 공격했다고 주장했습니다(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약했더라도 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>Direct flights from Riyadh to Doha remain unstable.</span> Qatar Airways’ notice of 11 Nov said daily flights on the Riyadh route would resume from 13 Nov (the notice updated on 15 Nov lists only Abha and Taif as suspended in Saudi Arabia), and flight QR1173 has records of operating every day from 13 to 30 Nov but none since 1 Dec, with its 3 Dec and 5 Dec flights shown as cancelled (based on one site), and other flights (QR1165, QR1167) are shown as cancelled (according to flight-tracking sites, partly based on one site; not an official airline announcement). Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official airline announcement), and no announcement of resumed flights has been confirmed. Early on 9 Dec the Kingdom Centre tower, a skyscraper in Riyadh whose evacuation the Houthis had demanded the day before while threatening to attack it, was hit by a projectile, sustaining material damage, and 13 people were injured (injuries per Saudi Civil Defense; damage per the coalition and the building's owner; no reported airport impact). Interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 17 Dec of two drones heading for the Riyadh region, per the coalition, with no mention of damage or casualties). The Houthis repeatedly claim attacks on Riyadh airport (Houthi claims, not confirmed; no reported impact on the airport or flights), on 5 Dec warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 11 Dec told people in and around the towers of Riyadh’s King Abdullah Financial District to evacuate (Houthi warnings), and on 15 Dec claimed to have attacked an oil refinery, a power station and Al Faisaliah Tower in Riyadh (Houthi claim; no Saudi confirmation; unconfirmed). Even if you have a booking, always check with the airline that the flight will operate.",
+    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض إلى الدوحة غير مستقرة.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية على خط الرياض اعتبارًا من 13 نوفمبر (ولا يذكر الإشعار المحدَّث في 15 نوفمبر من المدن السعودية معلَّقةً سوى أبها والطائف)، وسُجّل تسيير الرحلة QR1173 يوميًا من 13 إلى 30 نوفمبر، غير أنه لا توجد سجلات لتسييرها منذ 1 ديسمبر، وتظهر رحلتاها ليومي 3 و5 ديسمبر ملغاتين (وفق موقع واحد)، كما أن رحلات أخرى (QR1165 وQR1167) تظهر ملغاة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران). وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران)، ولم يتأكّد صدور إعلان باستئناف الرحلات. وفجر 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة، وهو ناطحة سحاب في الرياض كان الحوثيون قد طالبوا في اليوم السابق بإخلائه وهدّدوا باستهدافه، فلحقت به أضرار مادية وأُصيب 13 شخصًا (الإصابات وفق الدفاع المدني السعودي، والأضرار وفق التحالف ومالك المبنى، ولم يُبلَّغ عن أي تأثير على المطار). وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض طائرتين مسيّرتين كانتا متجهتين إلى منطقة الرياض في 17 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ويكرّر الحوثيون ادعاء مهاجمة مطار الرياض (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، ودعوا في 11 ديسمبر الموجودين في أبراج مركز الملك عبدالله المالي بالرياض ومحيطها إلى الإخلاء (تحذيرات حوثية)، وادّعوا في 15 ديسمبر أنهم هاجموا مصفاة نفط ومحطة كهرباء وبرج الفيصلية في الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). وحتى إن كان لديك حجز، يُرجى التأكد لدى شركة الطيران من تسيير الرحلة."
    },
    "refs": [
     32,
@@ -72,8 +72,8 @@
     88,
     99,
     100,
-    101,
-    102
+    105,
+    106
    ]
   },
   {
@@ -134,8 +134,8 @@
     77,
     78,
     98,
-    105,
-    106
+    103,
+    104
    ]
   },
   {
@@ -293,8 +293,8 @@
     77,
     78,
     98,
-    105,
-    106
+    103,
+    104
    ]
   },
   {
@@ -393,9 +393,9 @@
     "ar": "الموعد المقرر لرحلة الخطوط السعودية SV540: الإقلاع من الرياض 12:40 والوصول إلى الدوحة 14:00 · أُعيد فتح المطار جزئيًا اعتبارًا من 25 أكتوبر للرحلات الداخلية وبعض الرحلات الدولية لشركات الطيران السعودية فقط (وفق إعلان المطار) · تُسيَّر بعض الرحلات التي تتخذ من الرياض مقرًا لها من مطار القصيم (وفق السفارة الأمريكية في السعودية)"
    },
    "note": {
-    "ko": "12/9 새벽 후티가 전날 대피를 요구하며 공격을 예고한 리야드의 고층 빌딩 킹덤센터 타워가 발사체에 맞아 물적 피해가 났고 13명이 다침(부상은 사우디 민방위청, 피해는 연합군·건물 소유주 발표, 공항 영향 보도 없음). 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있음(최근 12/16 리야드 지역을 향한 순항미사일 1기 요격, 연합군 발표, 피해·사상자 언급 없음). 후티는 10/24 리야드 공항을 ‘군사 목표’로 지칭하며 이용하지 말라고 경고했고 이후 공격을 거듭 주장(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음), 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고, 12/11에는 리야드 킹압둘라 금융지구 타워 안팎의 사람들에게 대피를 요구(후티 측 경고), 12/15에는 리야드의 정유시설·발전소·파이살리아 타워 공격을 주장(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약 사이트 판매편도 항공사에 운항 여부를 꼭 확인. 대안: 육로 또는 국내선으로 제다 이동",
-    "en": "Early on 9 Dec the Kingdom Centre tower, a skyscraper in Riyadh whose evacuation the Houthis had demanded the day before while threatening to attack it, was hit by a projectile, sustaining material damage, and 13 people were injured (injuries per Saudi Civil Defense; damage per the coalition and the building's owner; no reported airport impact). Interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 16 Dec of one cruise missile heading for the Riyadh region, per the coalition, with no mention of damage or casualties). On 24 Oct the Houthis called Riyadh airport a ‘military target’ and warned against using it, and have since repeatedly claimed attacks on it (Houthi claims, not confirmed; no reported impact on the airport or flights); on 5 Dec they warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 11 Dec told people in and around the towers of Riyadh’s King Abdullah Financial District to evacuate (Houthi warnings), and on 15 Dec claimed to have attacked an oil refinery, a power station and Al Faisaliah Tower in Riyadh (Houthi claim; no Saudi confirmation; unconfirmed). Even for flights on sale on booking sites, always check with the airline that they will operate. Alternatives: travel by road, or take a domestic flight to Jeddah",
-    "ar": "فجر 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة، وهو ناطحة سحاب في الرياض كان الحوثيون قد طالبوا في اليوم السابق بإخلائه وهدّدوا باستهدافه، فلحقت به أضرار مادية وأُصيب 13 شخصًا (الإصابات وفق الدفاع المدني السعودي، والأضرار وفق التحالف ومالك المبنى، ولم يُبلَّغ عن أي تأثير على المطار). وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ جوّال (كروز) واحد كان متجهًا إلى منطقة الرياض في 16 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ووصف الحوثيون في 24 أكتوبر مطار الرياض بأنه ‘هدف عسكري’ وحذّروا من استخدامه، ثم كرّروا ادعاء مهاجمته (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، ودعوا في 11 ديسمبر الموجودين في أبراج مركز الملك عبدالله المالي بالرياض ومحيطها إلى الإخلاء (تحذيرات حوثية)، وادّعوا في 15 ديسمبر أنهم هاجموا مصفاة نفط ومحطة كهرباء وبرج الفيصلية في الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). ويُرجى التأكد لدى شركة الطيران من تسيير الرحلات حتى لو كانت معروضة للبيع في مواقع الحجز. البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
+    "ko": "12/9 새벽 후티가 전날 대피를 요구하며 공격을 예고한 리야드의 고층 빌딩 킹덤센터 타워가 발사체에 맞아 물적 피해가 났고 13명이 다침(부상은 사우디 민방위청, 피해는 연합군·건물 소유주 발표, 공항 영향 보도 없음). 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있음(최근 12/17 리야드 지역을 향한 드론 2기 요격, 연합군 발표, 피해·사상자 언급 없음). 후티는 10/24 리야드 공항을 ‘군사 목표’로 지칭하며 이용하지 말라고 경고했고 이후 공격을 거듭 주장(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음), 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고, 12/11에는 리야드 킹압둘라 금융지구 타워 안팎의 사람들에게 대피를 요구(후티 측 경고), 12/15에는 리야드의 정유시설·발전소·파이살리아 타워 공격을 주장(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약 사이트 판매편도 항공사에 운항 여부를 꼭 확인. 대안: 육로 또는 국내선으로 제다 이동",
+    "en": "Early on 9 Dec the Kingdom Centre tower, a skyscraper in Riyadh whose evacuation the Houthis had demanded the day before while threatening to attack it, was hit by a projectile, sustaining material damage, and 13 people were injured (injuries per Saudi Civil Defense; damage per the coalition and the building's owner; no reported airport impact). Interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 17 Dec of two drones heading for the Riyadh region, per the coalition, with no mention of damage or casualties). On 24 Oct the Houthis called Riyadh airport a ‘military target’ and warned against using it, and have since repeatedly claimed attacks on it (Houthi claims, not confirmed; no reported impact on the airport or flights); on 5 Dec they warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 11 Dec told people in and around the towers of Riyadh’s King Abdullah Financial District to evacuate (Houthi warnings), and on 15 Dec claimed to have attacked an oil refinery, a power station and Al Faisaliah Tower in Riyadh (Houthi claim; no Saudi confirmation; unconfirmed). Even for flights on sale on booking sites, always check with the airline that they will operate. Alternatives: travel by road, or take a domestic flight to Jeddah",
+    "ar": "فجر 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة، وهو ناطحة سحاب في الرياض كان الحوثيون قد طالبوا في اليوم السابق بإخلائه وهدّدوا باستهدافه، فلحقت به أضرار مادية وأُصيب 13 شخصًا (الإصابات وفق الدفاع المدني السعودي، والأضرار وفق التحالف ومالك المبنى، ولم يُبلَّغ عن أي تأثير على المطار). وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض طائرتين مسيّرتين كانتا متجهتين إلى منطقة الرياض في 17 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ووصف الحوثيون في 24 أكتوبر مطار الرياض بأنه ‘هدف عسكري’ وحذّروا من استخدامه، ثم كرّروا ادعاء مهاجمته (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، ودعوا في 11 ديسمبر الموجودين في أبراج مركز الملك عبدالله المالي بالرياض ومحيطها إلى الإخلاء (تحذيرات حوثية)، وادّعوا في 15 ديسمبر أنهم هاجموا مصفاة نفط ومحطة كهرباء وبرج الفيصلية في الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). ويُرجى التأكد لدى شركة الطيران من تسيير الرحلات حتى لو كانت معروضة للبيع في مواقع الحجز. البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
    },
    "refs": [
     10,
@@ -424,8 +424,8 @@
     88,
     99,
     100,
-    101,
-    102
+    105,
+    106
    ]
   },
   {
@@ -459,8 +459,8 @@
    "refs": [
     56,
     73,
-    103,
-    104
+    101,
+    102
    ]
   }
  ],
@@ -863,8 +863,8 @@
     4,
     72,
     73,
-    103,
-    104
+    101,
+    102
    ]
   },
   {
@@ -2541,38 +2541,6 @@
    "n": 101,
    "date": "2026-12-16",
    "kind": "언론 보도",
-   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5353253-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-   "name": {
-    "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/16) — 연합군, 리야드 지역 향한 후티 순항미사일 요격",
-    "en": "Asharq Al-Awsat (16 Dec) — Coalition intercepts Houthi cruise missile heading for the Riyadh region",
-    "ar": "الشرق الأوسط (16 ديسمبر) — التحالف يعترض صاروخ كروز حوثيًا باتجاه منطقة الرياض"
-   },
-   "what": {
-    "ko": "12/16(수) 07:24(리야드) 게재: 연합군 대변인 투르키 알말리키가 방공망이 후티가 리야드 지역을 향해 발사한 순항미사일(크루즈) 1기를 요격·파괴했다고 발표. 피해·사상자·공항 영향 언급 없음.",
-    "en": "Published 16 Dec (Wed) 07:24 Riyadh time: coalition spokesman Turki al-Maliki said air defences intercepted and destroyed one cruise missile fired by the Houthis toward the Riyadh region. No mention of damage, casualties or airport impact.",
-    "ar": "نُشر في 16 ديسمبر (الأربعاء) الساعة 07:24 بتوقيت الرياض: أعلن المتحدث باسم التحالف تركي المالكي أن الدفاعات الجوية اعترضت ودمّرت صاروخًا جوّالًا (كروز) واحدًا أطلقه الحوثيون باتجاه منطقة الرياض. دون ذكر أضرار أو إصابات أو تأثير على المطار."
-   }
-  },
-  {
-   "n": 102,
-   "date": "2026-12-16",
-   "kind": "언론 보도",
-   "url": "https://www.youm7.com/story/2026/12/16/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D8%A3%D8%B7%D9%84%D9%82%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87/7657198",
-   "name": {
-    "ko": "윰7 (Youm7, 12/16) — 연합군, 리야드 지역 향한 후티 순항미사일 요격",
-    "en": "Youm7 (16 Dec) — Coalition intercepts Houthi cruise missile heading for the Riyadh region",
-    "ar": "اليوم السابع (16 ديسمبر) — التحالف يعترض صاروخ كروز حوثيًا باتجاه منطقة الرياض"
-   },
-   "what": {
-    "ko": "12/16(수) 09:17 게재: 연합군이 이날 후티가 리야드 지역을 향해 발사한 순항미사일 1기를 요격했다고 발표. 피해·사상자·공항 영향 언급 없음.",
-    "en": "Published 16 Dec (Wed) 09:17: the coalition announced that day the interception of one cruise missile fired by the Houthis toward the Riyadh region. No mention of damage, casualties or airport impact.",
-    "ar": "نُشر في 16 ديسمبر (الأربعاء) الساعة 09:17: أعلن التحالف في اليوم نفسه اعتراض صاروخ كروز واحد أطلقه الحوثيون باتجاه منطقة الرياض. دون ذكر أضرار أو إصابات أو تأثير على المطار."
-   }
-  },
-  {
-   "n": 103,
-   "date": "2026-12-16",
-   "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765",
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/16) — 지잔 발전소 후티 발사체 공격, 부상자 없음",
@@ -2586,7 +2554,7 @@
    }
   },
   {
-   "n": 104,
+   "n": 102,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
@@ -2602,7 +2570,7 @@
    }
   },
   {
-   "n": 105,
+   "n": 103,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "name": {
@@ -2618,7 +2586,7 @@
    "url": "https://anewz.tv/region/middle-east/28227/saudi-arabia-intercepts-houthi-missiles-after-jazan-attack/news"
   },
   {
-   "n": 106,
+   "n": 104,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "name": {
@@ -2632,6 +2600,38 @@
     "ar": "نُشر في 17 ديسمبر الساعة 05:47 (بتوقيت الرياض): وفق وكالة الأنباء السعودية، أعلن المتحدث باسم التحالف اللواء الركن تركي المالكي أن الدفاعات الجوية اعترضت ودمّرت صاروخين باليستيين أطلقهما الحوثيون نحو شرق السعودية. ولم تُذكر أضرار أو إصابات أو أي مطار."
    },
    "url": "https://www.defconlevel.com/alert/2026-12-17-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-two-ballistic-missiles-toward-eastern-saudi-arabia"
+  },
+  {
+   "n": 105,
+   "name": {
+    "ko": "아나돌루통신 (Anadolu Agency, 12/17) — 연합군, 리야드 향한 후티 드론 2기 요격",
+    "en": "Anadolu Agency (17 Dec) — Coalition intercepts two Houthi drones targeting Riyadh",
+    "ar": "وكالة الأناضول (17 ديسمبر) — التحالف يعترض طائرتين مسيّرتين حوثيتين استهدفتا الرياض"
+   },
+   "date": "2026-12-17",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/17(목) 게재: 연합군 대변인 투르키 알말리키가 X 성명에서 후티가 리야드를 향해 발사한 드론 2기를 요격했다고 발표. 같은 날 앞서 동부 지역을 향한 탄도미사일 2기 요격도 언급. 이번 요격 관련 피해·사상자·공항 영향 언급 없음.",
+    "en": "Published Thu 17 Dec: coalition spokesman Turki al-Maliki said in a statement on X that two Houthi drones launched toward Riyadh were intercepted. Also mentions the earlier interception that day of two ballistic missiles aimed at the Eastern region. No damage, casualties or airport impact mentioned for these interceptions.",
+    "ar": "نُشر الخميس 17 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيان على منصة X اعتراض طائرتين مسيّرتين أطلقهما الحوثيون باتجاه الرياض، وأشار إلى اعتراض صاروخين باليستيين باتجاه المنطقة الشرقية في وقت سابق من اليوم نفسه. لم تُذكر أضرار أو إصابات أو تأثير على المطار بشأن عمليات الاعتراض هذه."
+   },
+   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-riyadh/4163085"
+  },
+  {
+   "n": 106,
+   "name": {
+    "ko": "사우디 국영통신(SPA) 보도 요약 (DEFCONLevel 게재, 12/17) — 연합군, 리야드 지역 향한 드론 2기 요격",
+    "en": "Saudi Press Agency (SPA) report summary (via DEFCONLevel, 17 Dec) — Coalition intercepts two drones toward Riyadh region",
+    "ar": "ملخص تقرير وكالة الأنباء السعودية (واس) (عبر DEFCONLevel، 17 ديسمبر) — التحالف يعترض طائرتين مسيّرتين باتجاه منطقة الرياض"
+   },
+   "date": "2026-12-17",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/17 16:44 UTC 게재: SPA 보도에 따르면 연합군 대변인 투르키 알말리키 소장이 방공망이 후티가 리야드 지역을 향해 발사한 드론 2기를 요격·파괴했다고 발표. 피해·사상자·공항 언급 없음.",
+    "en": "Published 17 Dec 16:44 UTC: per SPA, coalition spokesman Maj. Gen. Turki Al-Malki said air defences intercepted and destroyed two drones launched by the Houthis toward the Riyadh region. No damage, casualties or airport mentioned.",
+    "ar": "نُشر في 17 ديسمبر الساعة 16:44 بالتوقيت العالمي: وفق واس، أعلن المتحدث باسم التحالف اللواء تركي المالكي أن الدفاعات الجوية اعترضت ودمّرت طائرتين مسيّرتين أطلقهما الحوثيون باتجاه منطقة الرياض. لم تُذكر أضرار أو إصابات أو المطار."
+   },
+   "url": "https://www.defconlevel.com/alert/2026-12-17-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-two-uavs-launched-by-houthi-militia-toward-riyadh-region"
   }
  ]
 }

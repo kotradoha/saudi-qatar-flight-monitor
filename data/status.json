@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-17T03:36:00+03:00",
+ "updated_at": "2026-12-17T04:36:00+03:00",
  "window_start": "2026-12-17",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>12/16(수) 지잔 발전소 피격</b>: 지잔 지역 발전소가 발사체의 공격을 받아 일부 가입자에게 정전이 발생했고(대부분 복구) 사상자는 없음 (정전·복구·사상자 없음은 사우디 에너지부 발표, 후티 발사체라는 것은 연합군 발표, 공항·항공편 영향 언급 없음)",
+    "en": "<b>Wed 16 Dec: power plant attacked in Jazan</b>: a projectile attack targeted a power plant in the Jazan region, cutting electricity to a limited number of subscribers (most since restored), with no casualties (outage, restoration and no casualties per the Saudi Energy Ministry; the coalition said the projectile was fired by the Houthis; no mention of impact on airports or flights)",
+    "ar": "<b>الأربعاء 16 ديسمبر: استهداف محطة كهرباء في جازان</b>: استهدف مقذوف محطة كهرباء في منطقة جازان، ما أدى إلى انقطاع الكهرباء عن عدد محدود من المشتركين (أُعيدت لمعظمهم) دون وقوع إصابات (الانقطاع وإعادة الخدمة وعدم وقوع إصابات وفق وزارة الطاقة السعودية، وأعلن التحالف أن المقذوف أطلقه الحوثيون، دون ذكر أي تأثير على المطارات أو الرحلات)"
+   },
+   "refs": [
+    104,
+    105
+   ]
+  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -59,10 +70,10 @@
     86,
     87,
     88,
+    100,
+    101,
     102,
-    103,
-    104,
-    105
+    103
    ]
   },
   {
@@ -90,12 +101,12 @@
     75,
     90,
     91,
-    96,
+    94,
+    95,
     97,
-    99,
+    98,
     100,
-    102,
-    103
+    101
    ]
   },
   {
@@ -122,8 +133,8 @@
     70,
     77,
     78,
-    98,
-    101
+    96,
+    99
    ]
   },
   {
@@ -181,12 +192,12 @@
     75,
     90,
     91,
-    96,
+    94,
+    95,
     97,
-    99,
+    98,
     100,
-    102,
-    103
+    101
    ]
   },
   {
@@ -228,8 +239,8 @@
     56,
     76,
     92,
-    99,
-    100
+    97,
+    98
    ]
   },
   {
@@ -280,8 +291,8 @@
     70,
     77,
     78,
-    98,
-    101
+    96,
+    99
    ]
   },
   {
@@ -317,7 +328,7 @@
     43,
     50,
     56,
-    95
+    93
    ]
   },
   {
@@ -409,10 +420,10 @@
     86,
     87,
     88,
+    100,
+    101,
     102,
-    103,
-    104,
-    105
+    103
    ]
   },
   {
@@ -439,15 +450,15 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(12/10 지잔 주 사므타 지역에서 후티 미사일 공격으로 방글라데시인 근로자 2명 사망·1명 부상, 방글라데시 외교부 발표, 사우디 측 발표는 확인되지 않음, 공항 영향 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (on 10 Dec a Houthi missile attack in the Samta area of Jazan Province killed two Bangladeshi workers and injured one; Bangladesh Foreign Ministry statement, no Saudi statement found, no mention of airport impact).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (منها هجوم صاروخي حوثي في 10 ديسمبر على محافظة صامطة بمنطقة جازان أسفر عن مقتل عاملَين بنغلاديشيَّين وإصابة ثالث؛ وفق بيان وزارة الخارجية البنغلاديشية، ولم يُرصَد بيان سعودي، دون ذكر أي تأثير على المطار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/16 지잔 지역 발전소가 발사체 공격을 받아 일부 정전, 사상자 없음, 사우디 에너지부 발표, 연합군은 후티 발사체라고 발표, 공항 영향 언급 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 16 Dec a projectile attack targeted a power plant in the Jazan region, causing a partial power outage with no casualties, per the Saudi Energy Ministry; the coalition said the projectile was fired by the Houthis; no mention of airport impact).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 16 ديسمبر حين استهدف مقذوف محطة كهرباء في منطقة جازان، ما تسبب في انقطاع جزئي للكهرباء دون وقوع إصابات، وفق وزارة الطاقة السعودية، وأعلن التحالف أن المقذوف أطلقه الحوثيون، دون ذكر أي تأثير على المطار)."
    },
    "refs": [
     56,
     73,
-    93,
-    94
+    104,
+    105
    ]
   }
  ],
@@ -842,16 +853,16 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(12/10 지잔 주 사므타 지역에서 후티 미사일 공격으로 방글라데시인 근로자 2명 사망·1명 부상, 방글라데시 외교부 발표, 사우디 측 발표는 확인되지 않음, 공항 영향 언급 없음)",
-    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (on 10 Dec a Houthi missile attack in the Samta area of Jazan Province killed two Bangladeshi workers and injured one; Bangladesh Foreign Ministry statement, no Saudi statement found, no mention of airport impact)",
-    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (منها هجوم صاروخي حوثي في 10 ديسمبر على محافظة صامطة بمنطقة جازان أسفر عن مقتل عاملَين بنغلاديشيَّين وإصابة ثالث؛ وفق بيان وزارة الخارجية البنغلاديشية، ولم يُرصَد بيان سعودي، دون ذكر أي تأثير على المطار)"
+    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/16 지잔 지역 발전소가 발사체 공격을 받아 일부 정전, 사상자 없음, 사우디 에너지부 발표, 연합군은 후티 발사체라고 발표, 공항 영향 언급 없음)",
+    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 16 Dec a projectile attack targeted a power plant in the Jazan region, causing a partial power outage with no casualties, per the Saudi Energy Ministry; the coalition said the projectile was fired by the Houthis; no mention of airport impact)",
+    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها في 16 ديسمبر حين استهدف مقذوف محطة كهرباء في منطقة جازان، ما تسبب في انقطاع جزئي للكهرباء دون وقوع إصابات، وفق وزارة الطاقة السعودية، وأعلن التحالف أن المقذوف أطلقه الحوثيون، دون ذكر أي تأثير على المطار)"
    },
    "refs": [
     4,
     72,
     73,
-    93,
-    94
+    104,
+    105
    ]
   },
   {
@@ -1807,18 +1818,18 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/17 03:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 03:36 on 17 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:36 يوم 17 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/17 04:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 04:36 on 17 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:36 يوم 17 ديسمبر)"
    },
    "date": "2026-12-17",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/17 03:36경 en-cn 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en-cn page around 03:36 on 17 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en-cn نحو الساعة 03:36 يوم 17 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/17 04:36경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 04:36 on 17 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 04:36 يوم 17 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
-   "url": "https://www.qatarairways.com/en-cn/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
   {
    "n": 57,
@@ -2399,38 +2410,6 @@
   {
    "n": 93,
    "name": {
-    "ko": "데일리스타 (The Daily Star, 방글라데시, 12/13)",
-    "en": "The Daily Star (Bangladesh, 13 Dec)",
-    "ar": "ذا ديلي ستار (The Daily Star، بنغلاديش، 13 ديسمبر)"
-   },
-   "date": "2026-12-13",
-   "kind": "언론 보도",
-   "url": "https://www.thedailystar.net/news/news/bangladesh-condemns-houthi-missile-attack-saudi-arabia-killed-two-nationals-4359481",
-   "what": {
-    "ko": "12/13 게재: 방글라데시 외교부가 보도자료에서 12/10 사우디 지잔 주 사므타 지역에서 후티 미사일 공격으로 방글라데시인 2명이 숨지고 1명이 다쳤다며(부상자는 위험한 상태 아님) 규탄. 두 사람은 지잔의 군 기지에서 요리사로 일한 것으로 전해짐. 공항 언급 없음.",
-    "en": "Published 13 Dec: Bangladesh's Foreign Ministry, in a press release, condemned a Houthi missile attack on 10 Dec in the Samta area of Jazan Province, Saudi Arabia, that killed two Bangladeshi nationals and injured one (the injured person is out of danger). The two reportedly worked as cooks at an army camp in Jazan. No mention of the airport.",
-    "ar": "نُشر في 13 ديسمبر: أدانت وزارة الخارجية البنغلاديشية في بيان صحفي هجومًا صاروخيًا حوثيًا وقع في 10 ديسمبر في منطقة صامطة بمنطقة جازان في السعودية، أسفر عن مقتل مواطنَين بنغلاديشيَّين وإصابة ثالث (المصاب خارج دائرة الخطر). وأفادت التقارير بأن الاثنين كانا يعملان طاهيَين في معسكر للجيش في جازان. دون ذكر المطار."
-   }
-  },
-  {
-   "n": 94,
-   "name": {
-    "ko": "RTV 온라인 (RTV Online, 방글라데시, 12/12)",
-    "en": "RTV Online (Bangladesh, 12 Dec)",
-    "ar": "آر تي في أونلاين (RTV Online، بنغلاديش، 12 ديسمبر)"
-   },
-   "date": "2026-12-12",
-   "kind": "언론 보도",
-   "url": "https://rtvonline.com/english/bangladesh/277889",
-   "what": {
-    "ko": "12/12 10:07 게재: 12/10(목) 방글라데시 시각 11시경 사우디 지잔의 군 기지에서 후티 미사일 공격으로 방글라데시인 2명이 현장에서 숨졌다고 유족과 현지 행정관을 인용해 보도. 공항 언급 없음.",
-    "en": "Published 10:07 on 12 Dec: citing family members and a local administrator, reported that two Bangladeshi expatriates were killed on the spot in a Houthi missile strike on a military camp in Jazan, Saudi Arabia, around 11:00 Bangladesh time on Thu 10 Dec. No mention of the airport.",
-    "ar": "نُشر الساعة 10:07 يوم 12 ديسمبر: نقلًا عن ذوي الضحايا ومسؤول إداري محلي، أفاد بمقتل مغتربَين بنغلاديشيَّين في الحال جراء ضربة صاروخية حوثية على معسكر عسكري في جازان بالسعودية نحو الساعة 11:00 بتوقيت بنغلاديش يوم الخميس 10 ديسمبر. دون ذكر المطار."
-   }
-  },
-  {
-   "n": 95,
-   "name": {
     "ko": "Flightradar24 항공편 이력 (QR1229, 12/14 19:36경 확인)",
     "en": "Flightradar24 flight history (QR1229, checked around 19:36 on 14 Dec)",
     "ar": "سجل الرحلات على Flightradar24 (QR1229، تم التحقق نحو الساعة 19:36 يوم 14 ديسمبر)"
@@ -2445,7 +2424,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 96,
+   "n": 94,
    "name": {
     "ko": "신화통신 (Xinhua, 12/14) — 후티, 제다 항 즉시 대피 요구",
     "en": "Xinhua (14 Dec) — Houthis call for immediate evacuation of Jeddah port",
@@ -2461,7 +2440,7 @@
    "url": "https://english.news.cn/20261214/f159ef18f02043958922a2093f03ceea/c.html"
   },
   {
-   "n": 97,
+   "n": 95,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/14) — 후티, 제다 항 즉시 대피 요구",
     "en": "Anadolu Agency (14 Dec) — Houthis call for immediate evacuation of Jeddah port",
@@ -2477,7 +2456,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthis-call-for-immediate-evacuation-of-saudi-arabia-s-jeddah-port/4158511"
   },
   {
-   "n": 98,
+   "n": 96,
    "date": "2026-12-15",
    "kind": "언론 보도",
    "name": {
@@ -2493,7 +2472,7 @@
    "url": "https://whtc.com/2026/12/14/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile/"
   },
   {
-   "n": 99,
+   "n": 97,
    "date": "2026-12-15",
    "kind": "언론 보도",
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-6-houthi-drones-targeting-saudi-arabia/4159700",
@@ -2509,7 +2488,7 @@
    }
   },
   {
-   "n": 100,
+   "n": 98,
    "date": "2026-12-15",
    "kind": "언론 보도",
    "url": "https://www.dhakatribune.com/world/middle-east/427626/saudi-led-coalition-says-forces-intercept-6-drones",
@@ -2525,7 +2504,7 @@
    }
   },
   {
-   "n": 101,
+   "n": 99,
    "date": "2026-12-16",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
@@ -2541,7 +2520,7 @@
    }
   },
   {
-   "n": 102,
+   "n": 100,
    "date": "2026-12-15",
    "kind": "언론 보도",
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
@@ -2557,7 +2536,7 @@
    }
   },
   {
-   "n": 103,
+   "n": 101,
    "date": "2026-12-15",
    "kind": "언론 보도",
    "url": "https://english.aaj.tv/news/330485041/houthi-rebels-say-launched-six-attacks-on-saudi-arabia",
@@ -2573,7 +2552,7 @@
    }
   },
   {
-   "n": 104,
+   "n": 102,
    "date": "2026-12-16",
    "kind": "언론 보도",
    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5353253-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
@@ -2589,7 +2568,7 @@
    }
   },
   {
-   "n": 105,
+   "n": 103,
    "date": "2026-12-16",
    "kind": "언론 보도",
    "url": "https://www.youm7.com/story/2026/12/16/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D8%A3%D8%B7%D9%84%D9%82%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87/7657198",
@@ -2602,6 +2581,38 @@
     "ko": "12/16(수) 09:17 게재: 연합군이 이날 후티가 리야드 지역을 향해 발사한 순항미사일 1기를 요격했다고 발표. 피해·사상자·공항 영향 언급 없음.",
     "en": "Published 16 Dec (Wed) 09:17: the coalition announced that day the interception of one cruise missile fired by the Houthis toward the Riyadh region. No mention of damage, casualties or airport impact.",
     "ar": "نُشر في 16 ديسمبر (الأربعاء) الساعة 09:17: أعلن التحالف في اليوم نفسه اعتراض صاروخ كروز واحد أطلقه الحوثيون باتجاه منطقة الرياض. دون ذكر أضرار أو إصابات أو تأثير على المطار."
+   }
+  },
+  {
+   "n": 104,
+   "date": "2026-12-16",
+   "kind": "언론 보도",
+   "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765",
+   "name": {
+    "ko": "아랍뉴스 (Arab News, 12/16) — 지잔 발전소 후티 발사체 공격, 부상자 없음",
+    "en": "Arab News (16 Dec) — No injuries after Houthis fire projectile at Jazan power plant",
+    "ar": "عرب نيوز (Arab News، 16 ديسمبر) — لا إصابات بعد إطلاق الحوثيين مقذوفًا على محطة كهرباء في جازان"
+   },
+   "what": {
+    "ko": "12/16 23:43(리야드 시각) 게재, 12/17 갱신: 연합군이 12/16(수) 후티가 쏜 발사체가 지잔 지역 발전소를 겨냥했다고 발표. 사우디 국영통신(SPA)은 에너지부 소식통을 인용해 부상자는 없고 일부 가입자에게 정전이 발생했으며 대부분 복구, 나머지 복구 중이라고 보도. 공항 언급 없음.",
+    "en": "Published 23:43 (Riyadh time) on 16 Dec, updated 17 Dec: the coalition said a projectile fired by the Houthis targeted a power plant in the Jazan region on Wed 16 Dec. The Saudi Press Agency, citing an Energy Ministry source, reported no injuries and a power outage for a limited number of customers, most of whom have been reconnected, with restoration under way for the rest. No mention of the airport.",
+    "ar": "نُشر الساعة 23:43 (بتوقيت الرياض) يوم 16 ديسمبر، وحُدِّث يوم 17 ديسمبر: أعلن التحالف أن مقذوفًا أطلقه الحوثيون استهدف محطة كهرباء في منطقة جازان يوم الأربعاء 16 ديسمبر. ونقلت وكالة الأنباء السعودية (واس) عن مصدر في وزارة الطاقة عدم وقوع إصابات وانقطاع الكهرباء عن عدد محدود من المشتركين أُعيدت الخدمة لمعظمهم، والعمل جارٍ لإعادتها للبقية. دون ذكر المطار."
+   }
+  },
+  {
+   "n": 105,
+   "date": "2026-12-17",
+   "kind": "언론 보도",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+   "name": {
+    "ko": "알자지라 (Al Jazeera 라이브블로그, 12/17) — 후티의 사우디 발전소 공격으로 제한적 정전",
+    "en": "Al Jazeera live blog (17 Dec) — Houthi attack on Saudi power plant causes limited outage",
+    "ar": "الجزيرة (مدونة مباشرة، 17 ديسمبر) — هجوم حوثي على محطة كهرباء سعودية يتسبب في انقطاع محدود"
+   },
+   "what": {
+    "ko": "12/17 게재: 사우디 에너지부가 남부 지잔 지역 발전소 공격으로 제한된 수의 가입자에게 전력 공급이 끊겼으나 사상자는 없으며 복구 중이라고 발표. 공항·항공편 언급 없음.",
+    "en": "Published 17 Dec: Saudi Arabia's Energy Ministry said an attack on a power plant in the southern Jazan region disrupted electricity supplies to a limited number of subscribers but caused no casualties, and that power is being restored. No mention of airports or flights.",
+    "ar": "نُشر في 17 ديسمبر: أعلنت وزارة الطاقة السعودية أن هجومًا على محطة كهرباء في منطقة جازان جنوبي البلاد تسبّب في انقطاع الكهرباء عن عدد محدود من المشتركين دون وقوع إصابات، وأن العمل جارٍ لإعادة التيار. دون ذكر المطارات أو الرحلات."
    }
   }
  ]

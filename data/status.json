@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:36:00+03:00",
+ "updated_at": "2026-12-20T06:40:00+03:00",
  "window_start": "2026-12-20",
  "pills": [
   {
@@ -1816,16 +1816,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/20 05:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 05:36 on 20 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:36 يوم 20 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/20 06:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:40 on 20 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:40 يوم 20 ديسمبر)"
    },
    "date": "2026-12-20",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/20 05:36경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 05:36 on 20 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 05:36 يوم 20 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/20 06:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 06:40 on 20 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 06:40 يوم 20 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2328,16 +2328,16 @@
   {
    "n": 88,
    "name": {
-    "ko": "Planefinder 항공편 이력 (QR1175, 12/19 03:36경 확인)",
-    "en": "Planefinder flight history (QR1175, checked around 03:36 on 19 Dec)",
-    "ar": "سجل الرحلات على Planefinder (QR1175، تم التحقق نحو الساعة 03:36 في 19 ديسمبر)"
+    "ko": "Planefinder 항공편 이력 (QR1175, 12/20 06:40경 확인)",
+    "en": "Planefinder flight history (QR1175, checked around 06:40 on 20 Dec)",
+    "ar": "سجل الرحلات على Planefinder (QR1175، تم التحقق نحو الساعة 06:40 في 20 ديسمبر)"
    },
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "kind": "항공편 추적",
    "what": {
-    "ko": "카타르항공 메디나→도하 QR1175: 지난 편 목록에 12/10(04:40·06:46), 12/11(04:44·07:01), 12/12(04:37·06:49), 12/13(일)(04:48·07:02), 12/14(월)(04:51·06:51), 12/15(화)(04:48·06:50), 12/16(수)(04:41·06:45), 12/17(목)(04:50·07:51), 12/18(금)(04:50·07:18) 편이 실제 출발·도착 시각과 함께 표시(현지 시각 +03). 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Madinah→Doha QR1175: the past-flights list shows the flights of 10 Dec (04:40, 06:46), 11 Dec (04:44, 07:01), 12 Dec (04:37, 06:49), 13 Dec (Sun) (04:48, 07:02), 14 Dec (Mon) (04:51, 06:51), 15 Dec (Tue) (04:48, 06:50), 16 Dec (Wed) (04:41, 06:45), 17 Dec (Thu) (04:50, 07:51) and 18 Dec (Fri) (04:50, 07:18) with actual departure and arrival times (local time +03). Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: تُظهر قائمة الرحلات السابقة رحلات 10 ديسمبر (04:40، 06:46) و11 ديسمبر (04:44، 07:01) و12 ديسمبر (04:37، 06:49) و13 ديسمبر (الأحد) (04:48، 07:02) و14 ديسمبر (الاثنين) (04:51، 06:51) و15 ديسمبر (الثلاثاء) (04:48، 06:50) و16 ديسمبر (الأربعاء) (04:41، 06:45) و17 ديسمبر (الخميس) (04:50، 07:51) و18 ديسمبر (الجمعة) (04:50، 07:18) مع أوقات المغادرة والوصول الفعلية (بالتوقيت المحلي +03). ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 메디나→도하 QR1175: 지난 편 목록에 12/10(04:40·06:46), 12/11(04:44·07:01), 12/12(04:37·06:49), 12/13(일)(04:48·07:02), 12/14(월)(04:51·06:51), 12/15(화)(04:48·06:50), 12/16(수)(04:41·06:45), 12/17(목)(04:50·07:51), 12/18(금)(04:50·07:18), 12/19(토)(04:50·06:46) 편이 실제 출발·도착 시각과 함께 표시(현지 시각 +03). 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Madinah→Doha QR1175: the past-flights list shows the flights of 10 Dec (04:40, 06:46), 11 Dec (04:44, 07:01), 12 Dec (04:37, 06:49), 13 Dec (Sun) (04:48, 07:02), 14 Dec (Mon) (04:51, 06:51), 15 Dec (Tue) (04:48, 06:50), 16 Dec (Wed) (04:41, 06:45), 17 Dec (Thu) (04:50, 07:51), 18 Dec (Fri) (04:50, 07:18) and 19 Dec (Sat) (04:50, 06:46) with actual departure and arrival times (local time +03). Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1175 من المدينة المنورة إلى الدوحة: تُظهر قائمة الرحلات السابقة رحلات 10 ديسمبر (04:40، 06:46) و11 ديسمبر (04:44، 07:01) و12 ديسمبر (04:37، 06:49) و13 ديسمبر (الأحد) (04:48، 07:02) و14 ديسمبر (الاثنين) (04:51، 06:51) و15 ديسمبر (الثلاثاء) (04:48، 06:50) و16 ديسمبر (الأربعاء) (04:41، 06:45) و17 ديسمبر (الخميس) (04:50، 07:51) و18 ديسمبر (الجمعة) (04:50، 07:18) و19 ديسمبر (السبت) (04:50، 06:46) مع أوقات المغادرة والوصول الفعلية (بالتوقيت المحلي +03). ليس إعلانًا رسميًا من شركة الطيران."
    },
    "url": "https://planefinder.net/data/flight/QR1175"
   },
@@ -2391,18 +2391,18 @@
   },
   {
    "n": 92,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
    "name": {
-    "ko": "Planefinder 항공편 이력 (QR1155, 12/19 03:36경 확인)",
-    "en": "Planefinder flight history (QR1155, checked around 03:36 on 19 Dec)",
-    "ar": "سجل رحلات Planefinder (QR1155، تم التحقق نحو الساعة 03:36 في 19 ديسمبر)"
+    "ko": "Planefinder 항공편 이력 (QR1155, 12/20 06:40경 확인)",
+    "en": "Planefinder flight history (QR1155, checked around 06:40 on 20 Dec)",
+    "ar": "سجل رحلات Planefinder (QR1155، تم التحقق نحو الساعة 06:40 في 20 ديسمبر)"
    },
    "what": {
-    "ko": "카타르항공 담맘→도하 QR1155: 지난 편 목록에 12/1~12/16 편이 매일 실제 출발·도착 시각과 함께 표시(예: 12/13 19:15·20:12, 12/14(월) 19:08·20:08, 12/15(화) 19:00·19:59, 12/16(수) 19:18·20:20, 현지 시각 +03; 12/10 편은 21:55 출발). 12/19 03:36경 확인 때 12/18(금) 편(18:51·19:46)도 표시됐고, 12/17(목) 편은 목록에 없음(결항 여부는 페이지에 나오지 않음). 항공사 공식 발표 아님.",
-    "en": "Qatar Airways Dammam→Doha QR1155: the past-flights list shows the 1 to 16 Dec flights daily with actual departure and arrival times (e.g. 13 Dec 19:15/20:12, Mon 14 Dec 19:08/20:08, Tue 15 Dec 19:00/19:59, Wed 16 Dec 19:18/20:20, local time +03; the 10 Dec flight departed 21:55). At a check around 03:36 on 19 Dec, the 18 Dec (Fri) flight (18:51/19:46) was also shown, while the 17 Dec (Thu) flight was not listed (the page does not say whether it was cancelled). Not an official airline announcement.",
-    "ar": "رحلة الخطوط الجوية القطرية QR1155 من الدمام إلى الدوحة: تُظهر قائمة الرحلات السابقة رحلات 1 إلى 16 ديسمبر يوميًا مع مواعيد الإقلاع والوصول الفعلية (مثلًا 13 ديسمبر 19:15/20:12، والإثنين 14 ديسمبر 19:08/20:08، والثلاثاء 15 ديسمبر 19:00/19:59، والأربعاء 16 ديسمبر 19:18/20:20، بالتوقيت المحلي +03؛ وأقلعت رحلة 10 ديسمبر عند 21:55). وعند التحقق نحو الساعة 03:36 في 19 ديسمبر ظهرت أيضًا رحلة 18 ديسمبر (الجمعة) (18:51/19:46)، ولم تُدرج رحلة 17 ديسمبر (الخميس) في القائمة (ولا تبيّن الصفحة ما إذا كانت قد أُلغيت). ليس إعلانًا رسميًا من شركة الطيران."
+    "ko": "카타르항공 담맘→도하 QR1155: 지난 편 목록에 12/1~12/16 편이 매일 실제 출발·도착 시각과 함께 표시(예: 12/13 19:15·20:12, 12/14(월) 19:08·20:08, 12/15(화) 19:00·19:59, 12/16(수) 19:18·20:20, 현지 시각 +03; 12/10 편은 21:55 출발). 12/19 03:36경 확인 때 12/18(금) 편(18:51·19:46)도 표시됐고, 12/17(목) 편은 목록에 없음(결항 여부는 페이지에 나오지 않음). 12/20 06:40경 확인 때 12/19(토) 편(19:22·20:22)도 표시. 항공사 공식 발표 아님.",
+    "en": "Qatar Airways Dammam→Doha QR1155: the past-flights list shows the 1 to 16 Dec flights daily with actual departure and arrival times (e.g. 13 Dec 19:15/20:12, Mon 14 Dec 19:08/20:08, Tue 15 Dec 19:00/19:59, Wed 16 Dec 19:18/20:20, local time +03; the 10 Dec flight departed 21:55). At a check around 03:36 on 19 Dec, the 18 Dec (Fri) flight (18:51/19:46) was also shown, while the 17 Dec (Thu) flight was not listed (the page does not say whether it was cancelled). At a check around 06:40 on 20 Dec, the 19 Dec (Sat) flight (19:22/20:22) was also shown. Not an official airline announcement.",
+    "ar": "رحلة الخطوط الجوية القطرية QR1155 من الدمام إلى الدوحة: تُظهر قائمة الرحلات السابقة رحلات 1 إلى 16 ديسمبر يوميًا مع مواعيد الإقلاع والوصول الفعلية (مثلًا 13 ديسمبر 19:15/20:12، والإثنين 14 ديسمبر 19:08/20:08، والثلاثاء 15 ديسمبر 19:00/19:59، والأربعاء 16 ديسمبر 19:18/20:20، بالتوقيت المحلي +03؛ وأقلعت رحلة 10 ديسمبر عند 21:55). وعند التحقق نحو الساعة 03:36 في 19 ديسمبر ظهرت أيضًا رحلة 18 ديسمبر (الجمعة) (18:51/19:46)، ولم تُدرج رحلة 17 ديسمبر (الخميس) في القائمة (ولا تبيّن الصفحة ما إذا كانت قد أُلغيت). وعند التحقق نحو الساعة 06:40 في 20 ديسمبر ظهرت أيضًا رحلة 19 ديسمبر (السبت) (19:22/20:22). ليس إعلانًا رسميًا من شركة الطيران."
    }
   },
   {

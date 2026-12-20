@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:40:00+03:00",
+ "updated_at": "2026-12-21T01:41:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
@@ -9,8 +9,8 @@
     "ar": "<b>20 ديسمبر (الأحد) هجوم بطائرة مسيّرة على شركة غاز في جدة</b>: تعرّضت شركة خزين للغاز في جدة لهجوم بطائرة مسيّرة حوثية، وتعاين الجهات المختصة الموقع، ولم يُعلن عن أضرار أو إصابات (بيان التحالف؛ لا تقارير عن تأثير على المطارات أو الرحلات)"
    },
    "refs": [
-    102,
-    103
+    98,
+    99
    ]
   },
   {
@@ -46,9 +46,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='red'>리야드→도하 직항은 아직 불안정합니다.</span> 카타르항공은 11/11 공지에서 11/13부터 리야드 노선 매일 운항 재개를 밝혔고(11/15 갱신 공지는 사우디에서 아브하·타이프만 중단으로 명시), QR1173편은 11/13~11/30 매일 운항한 기록이 있으나 12/1 이후 운항 기록이 없고 12/3·12/5 편(1곳 기준)과 다른 편(QR1165·QR1167)은 결항으로 표시됩니다(항공편 추적 사이트 기준, 일부는 1곳 기준, 항공사 공식 발표 아님). 사우디아 SV540편은 불규칙하게 운항하며(항공편 추적 사이트 기준, 일부 1곳 기준, 항공사 공식 발표 아님) 운항 재개 발표는 확인되지 않았습니다. 12/9에는 리야드 킹덤센터 타워가 발사체에 맞아 13명이 다쳤고(사우디 민방위청 발표, 공항 영향 보도 없음), 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있습니다(최근 12/19 리야드 지역을 향한 순항미사일 1기·드론 1기 요격, 연합군 발표, 피해·사상자 언급 없음). 후티는 리야드 공항 공격을 거듭 주장하고(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음) 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고했으며(후티 측 경고), 12/18에는 리야드의 정유시설·발전소를 공격했다고 주장했습니다(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약했더라도 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>Direct flights from Riyadh to Doha remain unstable.</span> Qatar Airways’ notice of 11 Nov said daily flights on the Riyadh route would resume from 13 Nov (the notice updated on 15 Nov lists only Abha and Taif as suspended in Saudi Arabia), and flight QR1173 has records of operating every day from 13 to 30 Nov but none since 1 Dec, with its 3 Dec and 5 Dec flights shown as cancelled (based on one site), and other flights (QR1165, QR1167) are shown as cancelled (according to flight-tracking sites, partly based on one site; not an official airline announcement). Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official airline announcement), and no announcement of resumed flights has been confirmed. On 9 Dec the Kingdom Centre tower in Riyadh was hit by a projectile and 13 people were injured (per Saudi Civil Defense; no reported airport impact), and interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 19 Dec of a cruise missile and a drone heading for the Riyadh region, per the coalition, with no mention of damage or casualties). The Houthis repeatedly claim attacks on Riyadh airport (Houthi claims, not confirmed; no reported impact on the airport or flights), on 5 Dec warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe (Houthi warning), and on 18 Dec claimed to have attacked an oil refinery and a power station in Riyadh (Houthi claim; no Saudi confirmation; unconfirmed). Even if you have a booking, always check with the airline that the flight will operate.",
-    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض إلى الدوحة غير مستقرة.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية على خط الرياض اعتبارًا من 13 نوفمبر (ولا يذكر الإشعار المحدَّث في 15 نوفمبر من المدن السعودية معلَّقةً سوى أبها والطائف)، وسُجّل تسيير الرحلة QR1173 يوميًا من 13 إلى 30 نوفمبر، غير أنه لا توجد سجلات لتسييرها منذ 1 ديسمبر، وتظهر رحلتاها ليومي 3 و5 ديسمبر ملغاتين (وفق موقع واحد)، كما أن رحلات أخرى (QR1165 وQR1167) تظهر ملغاة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران). وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران)، ولم يتأكّد صدور إعلان باستئناف الرحلات. وفي 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة في الرياض وأُصيب 13 شخصًا (وفق الدفاع المدني السعودي، ولم يُبلَّغ عن أي تأثير على المطار)، وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ كروز وطائرة مسيّرة كانا متجهين إلى منطقة الرياض في 19 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ويكرّر الحوثيون ادعاء مهاجمة مطار الرياض (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة (تحذير حوثي)، وادّعوا في 18 ديسمبر أنهم هاجموا مصفاة نفط ومحطة كهرباء في الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). وحتى إن كان لديك حجز، يُرجى التأكد لدى شركة الطيران من تسيير الرحلة."
+    "ko": "<span class='red'>리야드→도하 직항은 아직 불안정합니다.</span> 카타르항공은 11/11 공지에서 11/13부터 리야드 노선 매일 운항 재개를 밝혔고(11/15 갱신 공지는 사우디에서 아브하·타이프만 중단으로 명시), QR1173편은 11/13~11/30 매일 운항한 기록이 있으나 12/1 이후 운항 기록이 없고 12/3·12/5 편(1곳 기준)과 다른 편(QR1165·QR1167)은 결항으로 표시됩니다(항공편 추적 사이트 기준, 일부는 1곳 기준, 항공사 공식 발표 아님). 사우디아 SV540편은 불규칙하게 운항하며(항공편 추적 사이트 기준, 일부 1곳 기준, 항공사 공식 발표 아님) 운항 재개 발표는 확인되지 않았습니다. 12/9에는 리야드 킹덤센터 타워가 발사체에 맞아 13명이 다쳤고(사우디 민방위청 발표, 공항 영향 보도 없음), 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있습니다(최근 12/19 리야드 지역을 향한 순항미사일 1기·드론 1기 요격, 연합군 발표, 피해·사상자 언급 없음). 후티는 리야드 공항 공격을 거듭 주장하고(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음) 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고했으며(후티 측 경고), 12/20에는 리야드 지역의 동서 송유관 펌프장을 공격했다고 주장했습니다(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약했더라도 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>Direct flights from Riyadh to Doha remain unstable.</span> Qatar Airways’ notice of 11 Nov said daily flights on the Riyadh route would resume from 13 Nov (the notice updated on 15 Nov lists only Abha and Taif as suspended in Saudi Arabia), and flight QR1173 has records of operating every day from 13 to 30 Nov but none since 1 Dec, with its 3 Dec and 5 Dec flights shown as cancelled (based on one site), and other flights (QR1165, QR1167) are shown as cancelled (according to flight-tracking sites, partly based on one site; not an official airline announcement). Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official airline announcement), and no announcement of resumed flights has been confirmed. On 9 Dec the Kingdom Centre tower in Riyadh was hit by a projectile and 13 people were injured (per Saudi Civil Defense; no reported airport impact), and interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 19 Dec of a cruise missile and a drone heading for the Riyadh region, per the coalition, with no mention of damage or casualties). The Houthis repeatedly claim attacks on Riyadh airport (Houthi claims, not confirmed; no reported impact on the airport or flights), on 5 Dec warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe (Houthi warning), and on 20 Dec claimed to have attacked a pumping station on the East-West oil pipeline in the Riyadh region (Houthi claim; no Saudi confirmation; unconfirmed). Even if you have a booking, always check with the airline that the flight will operate.",
+    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض إلى الدوحة غير مستقرة.</span> أفاد إشعار الخطوط الجوية القطرية في 11 نوفمبر باستئناف الرحلات اليومية على خط الرياض اعتبارًا من 13 نوفمبر (ولا يذكر الإشعار المحدَّث في 15 نوفمبر من المدن السعودية معلَّقةً سوى أبها والطائف)، وسُجّل تسيير الرحلة QR1173 يوميًا من 13 إلى 30 نوفمبر، غير أنه لا توجد سجلات لتسييرها منذ 1 ديسمبر، وتظهر رحلتاها ليومي 3 و5 ديسمبر ملغاتين (وفق موقع واحد)، كما أن رحلات أخرى (QR1165 وQR1167) تظهر ملغاة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران). وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا من شركة الطيران)، ولم يتأكّد صدور إعلان باستئناف الرحلات. وفي 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة في الرياض وأُصيب 13 شخصًا (وفق الدفاع المدني السعودي، ولم يُبلَّغ عن أي تأثير على المطار)، وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ كروز وطائرة مسيّرة كانا متجهين إلى منطقة الرياض في 19 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ويكرّر الحوثيون ادعاء مهاجمة مطار الرياض (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة (تحذير حوثي)، وادّعوا في 20 ديسمبر أنهم هاجموا محطة ضخ على خط أنابيب النفط شرق-غرب في منطقة الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). وحتى إن كان لديك حجز، يُرجى التأكد لدى شركة الطيران من تسيير الرحلة."
    },
    "refs": [
     38,
@@ -63,17 +63,17 @@
     81,
     83,
     84,
-    91,
-    92,
-    98,
-    99
+    94,
+    95,
+    100,
+    101
    ]
   },
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 카타르항공 QR1185와 메디나 QR1175는 10/25 이후 매일 운항 기록이 있고(항공편 추적 사이트 기준, 항공사 공식 발표 아님; QR1185·QR1175 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), 카타르항공 공지에도 두 도시 운항 중단 언급은 없습니다. 다만 제다 노선은 하루 7회에서 4회로 줄었고(10/19 보도, 기간·해당 편 미발표) QR1183편은 10/26 이후 운항 기록이 없다가 11/23~12/20 편이 도착으로 표시됐습니다(항공편 추적 사이트 기준, 12/10~12/16 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림). 후티는 12/19 제다 항을 비롯한 홍해 연안의 모든 사우디 항구를 공격하겠다며 직원·노동자·인근 주민의 즉시 대피와 해운사의 선박 철수를 요구했습니다(후티 측 경고). 12/20에는 제다의 가스회사 카진(Khazeen)이 후티 드론 공격을 받아 당국이 현장을 조사 중입니다(연합군 발표, 피해·사상자 발표 없음). 공항 영향 보도는 없습니다.",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Qatar Airways QR1185 from Jeddah and QR1175 from Madinah have records of operating every day since 25 Oct (according to flight-tracking sites, not an official airline announcement; another site shows the 23 Nov QR1185 and QR1175 flights as ‘departure and arrival unconfirmed’, so sources differ), and Qatar Airways’ notice makes no mention of suspending flights in either city. However, the Jeddah route has been cut from seven to four flights a day (19 Oct reports; duration and affected flights not announced), and flight QR1183, which had no operating record from 26 Oct onward, was shown as arrived on 23 Nov–20 Dec (according to flight-tracking sites; the 10–16 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ). On 19 Dec, the Houthis threatened to target Jeddah port and all Saudi ports on the Red Sea coast and demanded that employees, workers and nearby residents evacuate immediately and that shipping companies withdraw their vessels (Houthi warning). On 20 Dec, the Khazeen gas company in Jeddah was attacked by a Houthi drone and the authorities are inspecting the site (per the coalition; no damage or casualties announced). No impact on the airport has been reported.",
-    "ar": "<span class='grn'>تُعدّ جدة والمدينة المنورة أكثر الخيارات استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير رحلتي الخطوط الجوية القطرية QR1185 من جدة وQR1175 من المدينة المنورة يوميًا منذ 25 أكتوبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران؛ ويعرض موقع آخر رحلتي QR1185 وQR1175 ليوم 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق للرحلات في المدينتين. غير أن رحلات خط جدة خُفِّضت من 7 رحلات إلى 4 رحلات يوميًا (تقارير 19 أكتوبر، دون إعلان المدة أو الرحلات المعنية)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 20 ديسمبر على أنها وصلت (وفق مواقع تتبّع الرحلات؛ وتستند رحلات 10 إلى 16 ديسمبر إلى موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة). وهدّد الحوثيون في 19 ديسمبر باستهداف ميناء جدة وجميع الموانئ السعودية على ساحل البحر الأحمر، وطالبوا الموظفين والعمالَ والمقيمين بالقرب منها بإخلائها فورًا وشركاتِ الشحن بسحب سفنها (تحذير حوثي). وفي 20 ديسمبر تعرّضت شركة خزين للغاز في جدة لهجوم بطائرة مسيّرة حوثية، وتعاين الجهات المختصة الموقع (وفق التحالف، دون إعلان عن أضرار أو إصابات). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 카타르항공 QR1185와 메디나 QR1175는 10/25 이후 매일 운항 기록이 있고(항공편 추적 사이트 기준, 항공사 공식 발표 아님; QR1185·QR1175 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), 카타르항공 공지에도 두 도시 운항 중단 언급은 없습니다. 다만 제다 노선은 하루 7회에서 4회로 줄었고(10/19 보도, 기간·해당 편 미발표) QR1183편은 10/26 이후 운항 기록이 없다가 11/23~12/20 편이 도착으로 표시됐습니다(항공편 추적 사이트 기준, 12/10~12/16 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림). 후티는 12/19 제다 항을 비롯한 홍해 연안의 모든 사우디 항구를 공격하겠다며 직원·노동자·인근 주민의 즉시 대피와 해운사의 선박 철수를 요구했습니다(후티 측 경고). 12/20에는 제다의 가스회사 카진(Khazeen)이 후티 드론 공격을 받아 당국이 현장을 조사 중입니다(연합군 발표, 피해·사상자 발표 없음). 후티는 같은 날 제다 항과 국영가스산업화회사(National Gas and Industrialization Company)을 공격했다고 주장했습니다(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 공항 영향 보도는 없습니다.",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Qatar Airways QR1185 from Jeddah and QR1175 from Madinah have records of operating every day since 25 Oct (according to flight-tracking sites, not an official airline announcement; another site shows the 23 Nov QR1185 and QR1175 flights as ‘departure and arrival unconfirmed’, so sources differ), and Qatar Airways’ notice makes no mention of suspending flights in either city. However, the Jeddah route has been cut from seven to four flights a day (19 Oct reports; duration and affected flights not announced), and flight QR1183, which had no operating record from 26 Oct onward, was shown as arrived on 23 Nov–20 Dec (according to flight-tracking sites; the 10–16 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ). On 19 Dec, the Houthis threatened to target Jeddah port and all Saudi ports on the Red Sea coast and demanded that employees, workers and nearby residents evacuate immediately and that shipping companies withdraw their vessels (Houthi warning). On 20 Dec, the Khazeen gas company in Jeddah was attacked by a Houthi drone and the authorities are inspecting the site (per the coalition; no damage or casualties announced). The Houthis claimed on the same day to have attacked Jeddah port and the National Gas and Industrialization Company (Houthi claim; no Saudi confirmation; unconfirmed). No impact on the airport has been reported.",
+    "ar": "<span class='grn'>تُعدّ جدة والمدينة المنورة أكثر الخيارات استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير رحلتي الخطوط الجوية القطرية QR1185 من جدة وQR1175 من المدينة المنورة يوميًا منذ 25 أكتوبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران؛ ويعرض موقع آخر رحلتي QR1185 وQR1175 ليوم 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق للرحلات في المدينتين. غير أن رحلات خط جدة خُفِّضت من 7 رحلات إلى 4 رحلات يوميًا (تقارير 19 أكتوبر، دون إعلان المدة أو الرحلات المعنية)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 20 ديسمبر على أنها وصلت (وفق مواقع تتبّع الرحلات؛ وتستند رحلات 10 إلى 16 ديسمبر إلى موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة). وهدّد الحوثيون في 19 ديسمبر باستهداف ميناء جدة وجميع الموانئ السعودية على ساحل البحر الأحمر، وطالبوا الموظفين والعمالَ والمقيمين بالقرب منها بإخلائها فورًا وشركاتِ الشحن بسحب سفنها (تحذير حوثي). وفي 20 ديسمبر تعرّضت شركة خزين للغاز في جدة لهجوم بطائرة مسيّرة حوثية، وتعاين الجهات المختصة الموقع (وفق التحالف، دون إعلان عن أضرار أو إصابات). وادّعى الحوثيون في اليوم نفسه أنهم هاجموا ميناء جدة والشركة الوطنية للغاز والتصنيع (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     8,
@@ -92,10 +92,12 @@
     56,
     69,
     75,
+    96,
+    97,
+    98,
+    99,
     100,
-    101,
-    102,
-    103
+    101
    ]
   },
   {
@@ -164,9 +166,9 @@
     "ar": "رحلة الخطوط الجوية القطرية QR1185 تغادر جدة 05:10 وتصل إلى الدوحة 07:30 (حسب الجدول) · لم تتأكّد مواعيد بقية الرحلات بعد التخفيض"
    },
    "note": {
-    "ko": "QR1185는 10/25 이후 매일 운항 기록(11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), QR1183은 10/26 이후 운항 기록이 없다가 11/23~12/20 편이 도착 표시(12/10~12/16 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림)(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 카타르항공 공지에 제다 운항 중단 언급 없음, 감편 기간·해당 편 미발표. 후티는 12/19 제다 항을 비롯한 홍해 연안의 모든 사우디 항구를 공격하겠다며 직원·노동자·인근 주민의 즉시 대피와 해운사의 선박 철수를 요구(후티 측 경고). 12/20 제다의 가스회사 카진(Khazeen)이 후티 드론 공격을 받아 당국이 현장 조사 중(연합군 발표, 피해·사상자 발표 없음). 공항 영향 보도 없음.",
-    "en": "QR1185 has records of operating every day since 25 Oct (another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ); QR1183 had no operating record from 26 Oct until its 23 Nov–20 Dec flights were shown as arrived (the 10–16 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ) (according to flight-tracking sites, not an official airline announcement). Qatar Airways’ notice makes no mention of suspending Jeddah flights; duration of the reduction and affected flights not announced. On 19 Dec, the Houthis threatened to target Jeddah port and all Saudi ports on the Red Sea coast and demanded that employees, workers and nearby residents evacuate immediately and that shipping companies withdraw their vessels (Houthi warning). On 20 Dec, the Khazeen gas company in Jeddah was attacked by a Houthi drone; the authorities are inspecting the site (per the coalition; no damage or casualties announced). No impact on the airport reported.",
-    "ar": "سُجّل تسيير الرحلة QR1185 يوميًا منذ 25 أكتوبر (ويعرض موقع آخر رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 20 ديسمبر على أنها وصلت (وتستند رحلات 10 إلى 16 ديسمبر إلى موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة) (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق لرحلات جدة، ولم تُعلن مدة التخفيض ولا الرحلات المعنية. وهدّد الحوثيون في 19 ديسمبر باستهداف ميناء جدة وجميع الموانئ السعودية على ساحل البحر الأحمر، وطالبوا الموظفين والعمالَ والمقيمين بالقرب منها بإخلائها فورًا وشركاتِ الشحن بسحب سفنها (تحذير حوثي). وفي 20 ديسمبر تعرّضت شركة خزين للغاز في جدة لهجوم بطائرة مسيّرة حوثية، وتعاين الجهات المختصة الموقع (وفق التحالف، دون إعلان عن أضرار أو إصابات). ولم تُذكر أي آثار على المطار."
+    "ko": "QR1185는 10/25 이후 매일 운항 기록(11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림), QR1183은 10/26 이후 운항 기록이 없다가 11/23~12/20 편이 도착 표시(12/10~12/16 편은 1곳 기준, 11/23 편은 다른 1곳이 출도착 미확인으로 표시해 엇갈림)(항공편 추적 사이트 기준, 항공사 공식 발표 아님). 카타르항공 공지에 제다 운항 중단 언급 없음, 감편 기간·해당 편 미발표. 후티는 12/19 제다 항을 비롯한 홍해 연안의 모든 사우디 항구를 공격하겠다며 직원·노동자·인근 주민의 즉시 대피와 해운사의 선박 철수를 요구(후티 측 경고). 12/20 제다의 가스회사 카진(Khazeen)이 후티 드론 공격을 받아 당국이 현장 조사 중(연합군 발표, 피해·사상자 발표 없음). 후티는 같은 날 제다 항과 국영가스산업화회사(National Gas and Industrialization Company) 공격을 주장(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 공항 영향 보도 없음.",
+    "en": "QR1185 has records of operating every day since 25 Oct (another site shows the 23 Nov flight as ‘departure and arrival unconfirmed’, so sources differ); QR1183 had no operating record from 26 Oct until its 23 Nov–20 Dec flights were shown as arrived (the 10–16 Dec flights are based on one site, and another site shows the 23 Nov flight’s departure and arrival as unconfirmed, so sources differ) (according to flight-tracking sites, not an official airline announcement). Qatar Airways’ notice makes no mention of suspending Jeddah flights; duration of the reduction and affected flights not announced. On 19 Dec, the Houthis threatened to target Jeddah port and all Saudi ports on the Red Sea coast and demanded that employees, workers and nearby residents evacuate immediately and that shipping companies withdraw their vessels (Houthi warning). On 20 Dec, the Khazeen gas company in Jeddah was attacked by a Houthi drone; the authorities are inspecting the site (per the coalition; no damage or casualties announced). The Houthis claimed on the same day to have attacked Jeddah port and the National Gas and Industrialization Company (Houthi claim; no Saudi confirmation; unconfirmed). No impact on the airport reported.",
+    "ar": "سُجّل تسيير الرحلة QR1185 يوميًا منذ 25 أكتوبر (ويعرض موقع آخر رحلة 23 نوفمبر بحالة «لم تُؤكَّد المغادرة والوصول»، فالمصادر متباينة)، ولم يكن هناك سجل لتسيير الرحلة QR1183 منذ 26 أكتوبر إلى أن ظهرت رحلات 23 نوفمبر إلى 20 ديسمبر على أنها وصلت (وتستند رحلات 10 إلى 16 ديسمبر إلى موقع واحد، بينما يعرض موقع آخر رحلة 23 نوفمبر بحالة لم يتأكد فيها إقلاعها ووصولها، فالمصادر متباينة) (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا من شركة الطيران). ولا يذكر إشعار الخطوط الجوية القطرية أي تعليق لرحلات جدة، ولم تُعلن مدة التخفيض ولا الرحلات المعنية. وهدّد الحوثيون في 19 ديسمبر باستهداف ميناء جدة وجميع الموانئ السعودية على ساحل البحر الأحمر، وطالبوا الموظفين والعمالَ والمقيمين بالقرب منها بإخلائها فورًا وشركاتِ الشحن بسحب سفنها (تحذير حوثي). وفي 20 ديسمبر تعرّضت شركة خزين للغاز في جدة لهجوم بطائرة مسيّرة حوثية، وتعاين الجهات المختصة الموقع (وفق التحالف، دون إعلان عن أضرار أو إصابات). وادّعى الحوثيون في اليوم نفسه أنهم هاجموا ميناء جدة والشركة الوطنية للغاز والتصنيع (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). ولم تُذكر أي آثار على المطار."
    },
    "refs": [
     8,
@@ -180,10 +182,12 @@
     52,
     56,
     75,
+    96,
+    97,
+    98,
+    99,
     100,
-    101,
-    102,
-    103
+    101
    ]
   },
   {
@@ -225,8 +229,8 @@
     56,
     76,
     86,
-    102,
-    103
+    98,
+    99
    ]
   },
   {
@@ -378,9 +382,9 @@
     "ar": "الموعد المقرر لرحلة الخطوط السعودية SV540: الإقلاع من الرياض 12:40 والوصول إلى الدوحة 14:00 · أُعيد فتح المطار جزئيًا اعتبارًا من 25 أكتوبر للرحلات الداخلية وبعض الرحلات الدولية لشركات الطيران السعودية فقط (وفق إعلان المطار) · تُسيَّر بعض الرحلات التي تتخذ من الرياض مقرًا لها من مطار القصيم (وفق السفارة الأمريكية في السعودية)"
    },
    "note": {
-    "ko": "12/9 리야드 킹덤센터 타워가 발사체에 맞아 13명이 다침(사우디 민방위청 발표, 공항 영향 보도 없음). 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있음(최근 12/19 리야드 지역을 향한 순항미사일 1기·드론 1기 요격, 연합군 발표, 피해·사상자 언급 없음). 후티는 10/24 리야드 공항을 ‘군사 목표’로 지칭하며 이용하지 말라고 경고했고 이후 공격을 거듭 주장(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음), 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고(후티 측 경고), 12/18에는 리야드의 정유시설·발전소 공격을 주장(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약 사이트 판매편도 항공사에 운항 여부를 꼭 확인. 대안: 육로 또는 국내선으로 제다 이동",
-    "en": "On 9 Dec the Kingdom Centre tower in Riyadh was hit by a projectile and 13 people were injured (per Saudi Civil Defense; no reported airport impact). Interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 19 Dec of a cruise missile and a drone heading for the Riyadh region, per the coalition, with no mention of damage or casualties). On 24 Oct the Houthis called Riyadh airport a ‘military target’ and warned against using it, and have since repeatedly claimed attacks on it (Houthi claims, not confirmed; no reported impact on the airport or flights); on 5 Dec they warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe (Houthi warning), and on 18 Dec claimed to have attacked an oil refinery and a power station in Riyadh (Houthi claim; no Saudi confirmation; unconfirmed). Even for flights on sale on booking sites, always check with the airline that they will operate. Alternatives: travel by road, or take a domestic flight to Jeddah",
-    "ar": "في 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة في الرياض وأُصيب 13 شخصًا (وفق الدفاع المدني السعودي، ولم يُبلَّغ عن أي تأثير على المطار). وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ كروز وطائرة مسيّرة كانا متجهين إلى منطقة الرياض في 19 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ووصف الحوثيون في 24 أكتوبر مطار الرياض بأنه ‘هدف عسكري’ وحذّروا من استخدامه، ثم كرّروا ادعاء مهاجمته (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة (تحذير حوثي)، وادّعوا في 18 ديسمبر أنهم هاجموا مصفاة نفط ومحطة كهرباء في الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). ويُرجى التأكد لدى شركة الطيران من تسيير الرحلات حتى لو كانت معروضة للبيع في مواقع الحجز. البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
+    "ko": "12/9 리야드 킹덤센터 타워가 발사체에 맞아 13명이 다침(사우디 민방위청 발표, 공항 영향 보도 없음). 리야드를 향한 미사일·드론 요격도 11/6부터 이어지고 있음(최근 12/19 리야드 지역을 향한 순항미사일 1기·드론 1기 요격, 연합군 발표, 피해·사상자 언급 없음). 후티는 10/24 리야드 공항을 ‘군사 목표’로 지칭하며 이용하지 말라고 경고했고 이후 공격을 거듭 주장(후티 측 주장, 확인되지 않음, 공항·항공편 영향 보도 없음), 12/5에는 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 항공사들에 경고(후티 측 경고), 12/20에는 리야드 지역의 동서 송유관 펌프장 공격을 주장(후티 측 주장, 사우디 측 확인 없음, 확인되지 않음). 예약 사이트 판매편도 항공사에 운항 여부를 꼭 확인. 대안: 육로 또는 국내선으로 제다 이동",
+    "en": "On 9 Dec the Kingdom Centre tower in Riyadh was hit by a projectile and 13 people were injured (per Saudi Civil Defense; no reported airport impact). Interceptions of missiles and drones heading for Riyadh have also continued since 6 Nov (most recently the interception on 19 Dec of a cruise missile and a drone heading for the Riyadh region, per the coalition, with no mention of damage or casualties). On 24 Oct the Houthis called Riyadh airport a ‘military target’ and warned against using it, and have since repeatedly claimed attacks on it (Houthi claims, not confirmed; no reported impact on the airport or flights); on 5 Dec they warned airlines that Saudi airspace except over Makkah and Madinah would soon be unsafe (Houthi warning), and on 20 Dec claimed to have attacked a pumping station on the East-West oil pipeline in the Riyadh region (Houthi claim; no Saudi confirmation; unconfirmed). Even for flights on sale on booking sites, always check with the airline that they will operate. Alternatives: travel by road, or take a domestic flight to Jeddah",
+    "ar": "في 9 ديسمبر أصاب مقذوفٌ برج مركز المملكة في الرياض وأُصيب 13 شخصًا (وفق الدفاع المدني السعودي، ولم يُبلَّغ عن أي تأثير على المطار). وتتواصل كذلك منذ 6 نوفمبر عمليات اعتراض صواريخ وطائرات مسيّرة متجهة إلى الرياض (آخرها اعتراض صاروخ كروز وطائرة مسيّرة كانا متجهين إلى منطقة الرياض في 19 ديسمبر، وفق التحالف، دون ذكر أضرار أو إصابات). ووصف الحوثيون في 24 أكتوبر مطار الرياض بأنه ‘هدف عسكري’ وحذّروا من استخدامه، ثم كرّروا ادعاء مهاجمته (ادعاءات حوثية لم تتأكّد، ولم يُبلَّغ عن أي تأثير على المطار أو الرحلات)، وفي 5 ديسمبر حذّروا شركات الطيران من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة (تحذير حوثي)، وادّعوا في 20 ديسمبر أنهم هاجموا محطة ضخ على خط أنابيب النفط شرق-غرب في منطقة الرياض (ادعاء حوثي، دون تأكيد من الجانب السعودي، ولم يتأكد ذلك). ويُرجى التأكد لدى شركة الطيران من تسيير الرحلات حتى لو كانت معروضة للبيع في مواقع الحجز. البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
    },
    "refs": [
     10,
@@ -403,10 +407,10 @@
     82,
     83,
     84,
-    91,
-    92,
-    98,
-    99
+    94,
+    95,
+    100,
+    101
    ]
   },
   {
@@ -433,18 +437,18 @@
     "ar": "معلّق حاليًا (دون إعلان موعد للاستئناف)"
    },
    "note": {
-    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/18 지잔 지역 알마다야 배전소가 발사체에 맞아 변압기 1대에 불이 났다가 진화, 극히 일부 가입자 정전 후 모두 복구, 부상자 없음, 사우디 에너지부 발표; 12/19에는 후티가 사브야·알마다야·알우사일라 발전소 3곳을 공격했다고 주장, 후티 측 주장, 사우디 측 확인 없음, 확인되지 않음; 공항 영향 언급 없음).",
-    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 18 Dec a projectile hit an electricity distribution station in Al-Madaya in the Jazan region, causing a fire in one transformer that was brought under control and an outage for a very limited number of subscribers that has since been fully restored, with no injuries, per the Saudi Energy Ministry; on 19 Dec the Houthis claimed to have attacked three power stations in Sabya, Al-Madaya and Al-Usaylah, a Houthi claim not confirmed by Saudi Arabia and unverified; no mention of airport impact).",
-    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 18 ديسمبر حين أصاب مقذوف محطة توزيع كهرباء في المضايا بمنطقة جازان، ما أدى إلى اندلاع حريق في أحد محولاتها تمت السيطرة عليه وانقطاع الكهرباء عن عدد محدود جدًا من المشتركين أُعيدت إليهم جميعًا لاحقًا، دون وقوع إصابات، وفق وزارة الطاقة السعودية؛ وفي 19 ديسمبر زعم الحوثيون أنهم هاجموا ثلاث محطات كهرباء في صبيا والمضايا والعسيلة، وهو ادعاء حوثي لم تؤكده السعودية ولم يتم التحقق منه؛ دون ذكر أي تأثير على المطار)."
+    "ko": "카타르항공 공지에 아브하 출도착편 일시 중단 명시(재개일 미발표). 남부 지역을 향한 공격·요격·경보가 이어지고 있음(최근 12/18 지잔 지역 알마다야 배전소가 발사체에 맞아 변압기 1대에 불이 났다가 진화, 극히 일부 가입자 정전 후 모두 복구, 부상자 없음, 사우디 에너지부 발표; 12/20에는 후티가 지잔 항을 공격했다고 주장, 후티 측 주장, 사우디 측 확인 없음, 확인되지 않음; 공항 영향 언급 없음).",
+    "en": "Qatar Airways’ notice states that flights to and from Abha are temporarily suspended (no resumption date announced). Attacks, interceptions and alerts concerning the Southern Region continue (most recently, on 18 Dec a projectile hit an electricity distribution station in Al-Madaya in the Jazan region, causing a fire in one transformer that was brought under control and an outage for a very limited number of subscribers that has since been fully restored, with no injuries, per the Saudi Energy Ministry; on 20 Dec the Houthis claimed to have attacked Jazan port, a Houthi claim not confirmed by Saudi Arabia and unverified; no mention of airport impact).",
+    "ar": "ينصّ إشعار الخطوط الجوية القطرية على تعليق الرحلات من أبها وإليها مؤقتًا (دون إعلان موعد للاستئناف). وتتواصل الهجمات وعمليات الاعتراض والإنذارات المتعلقة بالمنطقة الجنوبية (آخرها في 18 ديسمبر حين أصاب مقذوف محطة توزيع كهرباء في المضايا بمنطقة جازان، ما أدى إلى اندلاع حريق في أحد محولاتها تمت السيطرة عليه وانقطاع الكهرباء عن عدد محدود جدًا من المشتركين أُعيدت إليهم جميعًا لاحقًا، دون وقوع إصابات، وفق وزارة الطاقة السعودية؛ وفي 20 ديسمبر زعم الحوثيون أنهم هاجموا ميناء جازان، وهو ادعاء حوثي لم تؤكده السعودية ولم يتم التحقق منه؛ دون ذكر أي تأثير على المطار)."
    },
    "refs": [
     56,
     73,
+    91,
+    92,
     93,
-    94,
-    95,
-    96,
-    97
+    100,
+    101
    ]
   }
  ],
@@ -839,19 +843,19 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/18 지잔 지역 알마다야 배전소가 발사체에 맞아 변압기 1대에 불이 났다가 진화, 극히 일부 가입자 정전 후 모두 복구, 부상자 없음, 사우디 에너지부 발표; 12/19에는 후티가 사브야·알마다야·알우사일라 발전소 3곳을 공격했다고 주장, 후티 측 주장, 사우디 측 확인 없음, 확인되지 않음; 공항 영향 언급 없음)",
-    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 18 Dec a projectile hit an electricity distribution station in Al-Madaya in the Jazan region, causing a fire in one transformer that was brought under control and an outage for a very limited number of subscribers that has since been fully restored, with no injuries, per the Saudi Energy Ministry; on 19 Dec the Houthis claimed to have attacked three power stations in Sabya, Al-Madaya and Al-Usaylah, a Houthi claim not confirmed by Saudi Arabia and unverified; no mention of airport impact)",
-    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها في 18 ديسمبر حين أصاب مقذوف محطة توزيع كهرباء في المضايا بمنطقة جازان، ما أدى إلى اندلاع حريق في أحد محولاتها تمت السيطرة عليه وانقطاع الكهرباء عن عدد محدود جدًا من المشتركين أُعيدت إليهم جميعًا لاحقًا، دون وقوع إصابات، وفق وزارة الطاقة السعودية؛ وفي 19 ديسمبر زعم الحوثيون أنهم هاجموا ثلاث محطات كهرباء في صبيا والمضايا والعسيلة، وهو ادعاء حوثي لم تؤكده السعودية ولم يتم التحقق منه؛ دون ذكر أي تأثير على المطار)"
+    "ko": "노선 없음 · 항공 전문지(ch-aviation) 보도: 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 공격·요격·경보가 이어지고 있음(최근 12/18 지잔 지역 알마다야 배전소가 발사체에 맞아 변압기 1대에 불이 났다가 진화, 극히 일부 가입자 정전 후 모두 복구, 부상자 없음, 사우디 에너지부 발표; 12/20에는 후티가 지잔 항을 공격했다고 주장, 후티 측 주장, 사우디 측 확인 없음, 확인되지 않음; 공항 영향 언급 없음)",
+    "en": "No route · aviation trade press (ch-aviation) report: airport closed until 15 Oct; whether it has operated since is unconfirmed · attacks, interceptions and alerts are continuing (most recently, on 18 Dec a projectile hit an electricity distribution station in Al-Madaya in the Jazan region, causing a fire in one transformer that was brought under control and an outage for a very limited number of subscribers that has since been fully restored, with no injuries, per the Saudi Energy Ministry; on 20 Dec the Houthis claimed to have attacked Jazan port, a Houthi claim not confirmed by Saudi Arabia and unverified; no mention of airport impact)",
+    "ar": "لا يوجد خط · تقرير مجلة متخصصة في الطيران (ch-aviation): المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · تتواصل الهجمات وعمليات الاعتراض والإنذارات (آخرها في 18 ديسمبر حين أصاب مقذوف محطة توزيع كهرباء في المضايا بمنطقة جازان، ما أدى إلى اندلاع حريق في أحد محولاتها تمت السيطرة عليه وانقطاع الكهرباء عن عدد محدود جدًا من المشتركين أُعيدت إليهم جميعًا لاحقًا، دون وقوع إصابات، وفق وزارة الطاقة السعودية؛ وفي 20 ديسمبر زعم الحوثيون أنهم هاجموا ميناء جازان، وهو ادعاء حوثي لم تؤكده السعودية ولم يتم التحقق منه؛ دون ذكر أي تأثير على المطار)"
    },
    "refs": [
     4,
     72,
     73,
+    91,
+    92,
     93,
-    94,
-    95,
-    96,
-    97
+    100,
+    101
    ]
   },
   {
@@ -1807,16 +1811,16 @@
   {
    "n": 56,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 00:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 00:40 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:40 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 01:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 01:40 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 01:40 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
    "what": {
-    "ko": "12/21 00:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
-    "en": "Latest version checked on the en page around 00:40 on 21 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
-    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 00:40 يوم 21 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
+    "ko": "12/21 01:40경 en 페이지에서 확인한 최신 버전(최종 갱신 ‘11/15 13:54 GMT+3(도하)’로 표시, 이전 확인 때 일부 페이지는 ‘11/15 16:54(도하)’로 표시): 사우디 노선 가운데 아브하(AHB)·타이프(TIF) 출도착편만 ‘일시 중단 유지’라고 명시(재개일 미기재), 리야드·담맘 등 다른 도시 중단 언급 없음. 직전 11/11 16:54 버전은 11/13부터 리야드(RUH), 11/14부터 담맘(DMM) 매일 운항 재개와 아브하·타이프 일시 중단 유지를 명시. 일부 언어·지역 페이지에는 더 오래된 10/12 16:54 버전(아브하·리야드·담맘 일시 중단, 페이지에 따라 리야드·담맘만 표기)이 표시되기도 하나, 더 새 버전이 있어 지난 버전으로 판단. 제다·메디나·얀부·타북·카심·하일·알울라는 어느 버전에도 언급 없음.",
+    "en": "Latest version checked on the en page around 01:40 on 21 Dec (shown as last updated ‘15 Nov 13:54 GMT+3 (Doha)’; at earlier checks some pages showed ‘15 Nov 16:54 (Doha)’): among Saudi routes, it states only that flights to and from Abha (AHB) and Taif (TIF) ‘remain temporarily suspended’ (no resumption date given); no suspension of Riyadh, Dammam or other cities is mentioned. The previous version of 11 Nov 16:54 stated that daily flights would resume to Riyadh (RUH) from 13 Nov and to Dammam (DMM) from 14 Nov, and that Abha and Taif would remain temporarily suspended. Some language/region pages sometimes show an older version of 12 Oct 16:54 (Abha, Riyadh and Dammam temporarily suspended; some pages list only Riyadh and Dammam), judged outdated because a newer version exists. Jeddah, Madinah, Yanbu, Tabuk, Qassim, Hail and AlUla are not mentioned in any version.",
+    "ar": "أحدث نسخة جرى التحقق منها على صفحة en نحو الساعة 01:40 يوم 21 ديسمبر (يظهر فيها آخر تحديث «15 نوفمبر 13:54 بتوقيت GMT+3 (الدوحة)»، بينما أظهرت بعض الصفحات في عمليات تحقق سابقة «15 نوفمبر 16:54 (بتوقيت الدوحة)»): من بين الخطوط السعودية، لا تنص إلا على «استمرار التعليق المؤقت» للرحلات من أبها (AHB) والطائف (TIF) وإليهما (دون تحديد موعد للاستئناف)، ولا تذكر تعليق رحلات الرياض أو الدمام أو مدن أخرى. وكانت النسخة السابقة (11 نوفمبر 16:54) تنص على استئناف الرحلات اليومية إلى الرياض (RUH) اعتبارًا من 13 نوفمبر وإلى الدمام (DMM) اعتبارًا من 14 نوفمبر، واستمرار التعليق المؤقت لرحلات أبها والطائف. وتعرض بعض صفحات اللغات والمناطق أحيانًا نسخة أقدم (12 أكتوبر 16:54، مع تعليق مؤقت لأبها والرياض والدمام، وتقتصر بعض الصفحات على ذكر الرياض والدمام)، وقد اعتُبرت قديمة لوجود نسخة أحدث. ولا تُذكر جدة والمدينة المنورة وينبع وتبوك والقصيم وحائل والعُلا في أي من النسخ."
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
@@ -2365,39 +2369,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-17-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-two-ballistic-missiles-toward-eastern-saudi-arabia"
   },
   {
-   "date": "2026-12-18",
-   "kind": "언론 보도",
-   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-targeted-energy-facilities-191539071.html",
-   "name": {
-    "ko": "로이터 (Reuters, Yahoo News 게재, 12/18 19:15 UTC) — 후티, 사우디 에너지 시설 공격 주장",
-    "en": "Reuters (via Yahoo News, 18 Dec 19:15 UTC) — Houthis claim attacks on Saudi energy facilities",
-    "ar": "رويترز (عبر Yahoo News، 18 ديسمبر 19:15 بتوقيت UTC) — الحوثيون يدّعون مهاجمة منشآت طاقة سعودية"
-   },
-   "what": {
-    "ko": "12/18(금) 게재: 후티 대변인 야흐야 사리가 텔레그램에서 리야드·지잔의 정유시설 2곳·발전소 2곳과 동부 주 가스 시설을 공격했다고 주장(후티 측 주장). 연합군은 X에서 후티가 지잔의 배전소를 공격했다고 발표, 앞서 사우디 민방위청이 지잔에 ‘잠재적 위험’ 경보. 피해·사상자 수치 없음, 이번 주장과 공항 연결 없음.",
-    "en": "Published Fri 18 Dec: Houthi spokesman Yahya Saree claimed on Telegram attacks on two refineries and two power stations in Riyadh and Jazan and a gas facility in the Eastern Province (Houthi claim). The coalition said on X that the Houthis attacked an electricity distribution station in Jazan; earlier, Saudi Civil Defense issued a ‘potential danger’ alert in Jazan. No damage or casualty figures; no airport linked to these claims.",
-    "ar": "نُشر الجمعة 18 ديسمبر: ادّعى المتحدث باسم الحوثيين يحيى سريع عبر تيليغرام مهاجمة مصفاتين ومحطتي كهرباء في الرياض وجازان ومنشأة غاز في المنطقة الشرقية (ادعاء حوثي). وأعلن التحالف عبر X أن الحوثيين هاجموا محطة توزيع كهرباء في جازان، وكان الدفاع المدني السعودي قد أصدر قبل ذلك إنذارًا بـ«خطر محتمل» في جازان. لا أرقام للأضرار أو الإصابات، ولا ربط لهذه الادعاءات بأي مطار."
-   },
-   "n": 91
-  },
-  {
-   "date": "2026-12-18",
-   "kind": "언론 보도",
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/houthis-claim-string-strikes-saudi-arabia-and-yemen",
-   "name": {
-    "ko": "미들이스트아이 (Middle East Eye, 12/18 15:14 GMT) — 후티, 리야드 정유시설·발전소 등 공격 주장",
-    "en": "Middle East Eye (18 Dec 15:14 GMT) — Houthis claim attacks on Riyadh refinery, power station and other targets",
-    "ar": "ميدل إيست آي (18 ديسمبر 15:14 بتوقيت غرينتش) — الحوثيون يدّعون مهاجمة مصفاة ومحطة كهرباء في الرياض وأهداف أخرى"
-   },
-   "what": {
-    "ko": "12/18 게재: 후티 대변인 야흐야 사리가 리야드의 정유시설·증류탑·제9발전소, 지잔의 발전소·정유시설, 동부 주 하위야 가스 공장을 공격했다고 주장(후티 측 주장). 사우디 측 확인·부인 없음, 공항 언급 없음.",
-    "en": "Published 18 Dec: Houthi spokesman Yahya Saree claimed attacks on an oil refinery, distillation towers and the ninth power station in Riyadh, a power station and oil refinery in Jazan, and the Hawiyah gas plant in the Eastern Province (Houthi claim). No Saudi confirmation or denial; no airport mentioned.",
-    "ar": "نُشر في 18 ديسمبر: ادّعى المتحدث باسم الحوثيين يحيى سريع مهاجمة مصفاة نفط وأبراج تقطير ومحطة الكهرباء التاسعة في الرياض، ومحطة كهرباء ومصفاة نفط في جازان، ومعمل غاز الحوية في المنطقة الشرقية (ادعاء حوثي). لا تأكيد ولا نفي من الجانب السعودي، ولا ذكر لأي مطار."
-   },
-   "n": 92
-  },
-  {
-   "n": 93,
+   "n": 91,
    "name": {
     "ko": "신화통신 (Xinhua, 12/19) — 사우디 에너지부, 지잔 배전소 발사체 피격·부상자 없음",
     "en": "Xinhua (19 Dec) — Saudi Energy Ministry: Jazan power distribution station hit by projectile, no injuries",
@@ -2413,7 +2385,7 @@
    "url": "https://english.news.cn/20261219/608636deefb54d0293729aa9f12f39f2/c.html"
   },
   {
-   "n": 94,
+   "n": 92,
    "name": {
     "ko": "뉴아랍 (The New Arab, 12/19) — 후티 에너지시설 공격 주장, 사우디는 지잔 배전소 피격 확인",
     "en": "The New Arab (19 Dec) — Houthis claim energy strikes; Saudi Arabia confirms Jazan distribution station hit",
@@ -2442,42 +2414,10 @@
     "en": "Published Fri 18 Dec: the coalition said the Houthis attacked an electricity distribution station in Al-Madaya, Jazan province. The coalition gave no immediate details on casualties or damage. No airport mentioned.",
     "ar": "نُشر الجمعة 18 ديسمبر: أعلن التحالف أن الحوثيين هاجموا محطة توزيع كهرباء في المضايا بمنطقة جازان، ولم يقدّم تفاصيل فورية عن الإصابات أو الأضرار. لا ذكر لأي مطار."
    },
-   "n": 95
+   "n": 93
   },
   {
-   "n": 96,
-   "date": "2026-12-19",
-   "kind": "언론 보도",
-   "url": "https://www.anews.com.tr/middle-east/2026/12/19/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia",
-   "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19 18:30) — 후티, 지잔 발전소 3곳 공격 주장",
-    "en": "Anadolu Agency (via A News, 19 Dec 18:30) — Houthis claim attacks on 3 power stations in Jazan",
-    "ar": "وكالة الأناضول (عبر A News، 19 ديسمبر 18:30) — الحوثيون يزعمون مهاجمة 3 محطات كهرباء في جازان"
-   },
-   "what": {
-    "ko": "12/19(토) 게재: 후티 군 대변인 야히야 사리가 X에서 지잔의 사브야·알마다야·알우사일라 발전소를 공격해 큰 피해와 광범위한 정전을 일으켰다고 주장(후티 측 주장, 공격 시점 미기재). 사우디 측이 확인한 것은 앞선 알마다야 배전소 피격(에너지부: 변압기 1대 화재 진화, 정전 모두 복구, 사상자 없음)뿐. 공항 언급 없음.",
-    "en": "Published Sat 19 Dec: Houthi military spokesman Yahya Saree claimed on X attacks on power stations in Sabya, Al-Madaya and Al-Usaylah in Jazan, causing major damage and widespread outages (Houthi claim, timing not stated). The only Saudi-confirmed incident is the earlier hit on the Al-Madaya distribution station (Energy Ministry: one transformer fire contained, power fully restored, no casualties). No mention of airports.",
-    "ar": "نُشر السبت 19 ديسمبر: زعم المتحدث العسكري الحوثي يحيى سريع على منصة X مهاجمة محطات كهرباء في صبيا والمضايا والعسيلة بجازان، ما تسبب في أضرار كبيرة وانقطاعات واسعة (ادعاء حوثي، دون تحديد التوقيت). والحادثة الوحيدة التي أكدتها السعودية هي إصابة محطة توزيع المضايا سابقًا (وزارة الطاقة: حريق في محول واحد تمت السيطرة عليه، وإعادة الكهرباء بالكامل، دون إصابات). لا ذكر للمطارات."
-   }
-  },
-  {
-   "n": 97,
-   "date": "2026-12-19",
-   "kind": "언론 보도",
-   "url": "https://www.jpost.com/middle-east/article-918696",
-   "name": {
-    "ko": "예루살렘포스트 (Jerusalem Post, 12/19 17:59) — 후티, 지잔 발전소 3곳 공격 주장",
-    "en": "The Jerusalem Post (19 Dec 17:59) — Houthis claim strikes on 3 power stations in Jazan",
-    "ar": "جيروزاليم بوست (19 ديسمبر 17:59) — الحوثيون يزعمون ضرب 3 محطات كهرباء في جازان"
-   },
-   "what": {
-    "ko": "12/19(토) 게재: 후티가 토요일, 지잔의 발전소 3곳(알마다야 재차 포함)을 공격했다고 주장함(후티 측 주장, 공격 시점은 기사에 미기재). 사우디 측의 즉각적인 확인은 없다고 보도. 사상자·공항 언급 없음.",
-    "en": "Published Sat 19 Dec: the Houthis claimed on Saturday to have struck three power stations in Jazan, including Al-Madaya a second time (Houthi claim). Reports no immediate Saudi confirmation. No mention of casualties or airports.",
-    "ar": "نُشر السبت 19 ديسمبر: زعم الحوثيون يوم السبت أنهم ضربوا ثلاث محطات كهرباء في جازان، منها المضايا للمرة الثانية (ادعاء حوثي). وأفاد بعدم صدور تأكيد سعودي فوري. لا ذكر للإصابات أو المطارات."
-   }
-  },
-  {
-   "n": 98,
+   "n": 94,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/19) — 연합군, 리야드 지역 향한 후티 순항미사일·드론 요격",
     "en": "Anadolu Agency (19 Dec) — Coalition intercepts Houthi cruise missile and drone targeting Riyadh region",
@@ -2493,7 +2433,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821"
   },
   {
-   "n": 99,
+   "n": 95,
    "name": {
     "ko": "사우디 국영통신(SPA) 보도 요약 (DEFCONLevel 게재, 12/19 20:21 UTC) — 연합군, 리야드 지역 향한 순항미사일·드론 요격",
     "en": "Saudi Press Agency (SPA) report summary (via DEFCONLevel, 19 Dec 20:21 UTC) — Coalition intercepts cruise missile and drone toward Riyadh region",
@@ -2509,7 +2449,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-19-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-and-destroy-cruise-missile-and-uav-toward-riyadh-region"
   },
   {
-   "n": 100,
+   "n": 96,
    "name": {
     "ko": "로이터 (Reuters, Yahoo News 게재, 12/19 19:47 UTC) — 후티, 사우디 항구 위협",
     "en": "Reuters (via Yahoo News, 19 Dec 19:47 UTC) — Houthis threaten Saudi ports",
@@ -2525,7 +2465,7 @@
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
   },
   {
-   "n": 101,
+   "n": 97,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19) — 후티, 제다 등 홍해 연안 사우디 항구 공격 위협",
     "en": "Anadolu Agency (via A News, 19 Dec) — Houthis threaten to target Jeddah and all Saudi Red Sea ports",
@@ -2541,7 +2481,7 @@
    "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast"
   },
   {
-   "n": 102,
+   "n": 98,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Arab News (20 Dec) — Coalition: Houthi drone attacks Jeddah gas company",
@@ -2557,7 +2497,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
   },
   {
-   "n": 103,
+   "n": 99,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Asharq Al-Awsat (20 Dec) — Coalition: Houthi drone attack targets gas company in Jeddah",
@@ -2571,6 +2511,38 @@
     "ar": "نُشر في 20 ديسمبر الساعة 07:27 بتوقيت UTC: أعلن المتحدث باسم التحالف تركي المالكي أن شركة خزين للغاز في جدة تعرّضت لهجوم بطائرة مسيّرة أطلقتها ميليشيا الحوثي. لا ذكر لأضرار أو حريق أو إصابات أو تأثير على المطار."
    },
    "url": "https://english.aawsat.com/gulf/5354774-coalition-houthi-drone-attack-targets-gas-company-jeddah"
+  },
+  {
+   "n": 100,
+   "name": {
+    "ko": "아나돌루통신 (Anadolu Agency, 12/20) — 후티, 사우디 항구·에너지시설 3곳 공격 주장",
+    "en": "Anadolu Agency (20 Dec) — Houthis claim 3 attacks on Saudi ports and energy facilities",
+    "ar": "وكالة الأناضول (20 ديسمبر) — الحوثيون يدّعون تنفيذ 3 هجمات على موانئ ومنشآت طاقة سعودية"
+   },
+   "date": "2026-12-20",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/20(일) 게재: 후티 군 대변인 야히야 사리가 ① 국영가스산업화회사(National Gas and Industrialization Company)와 제다 항(피해·화재 발생 주장), ② 지잔 항(피해 주장), ③ 리야드 지역 동서 송유관 펌프장(목표 달성 주장)을 공격했다고 주장(후티 측 주장). 라스이사 항 공격에 대한 대응이라고 밝힘. 사우디 당국의 즉각적인 논평 없음, 사상자 수치 없음, 공항 언급 없음.",
+    "en": "Published Sun 20 Dec: Houthi military spokesman Yahya Saree claimed attacks on (1) the National Gas and Industrialization Company and Jeddah port (claiming damage and fires), (2) Jazan port (claiming damage) and (3) a pumping station on the East-West oil pipeline in the Riyadh region (claiming it achieved its objective) (Houthi claim), saying they were a response to strikes on Ras Isa port. No immediate comment from Saudi authorities; no casualty figures; no mention of airports.",
+    "ar": "نُشر الأحد 20 ديسمبر: ادّعى المتحدث العسكري باسم الحوثيين يحيى سريع تنفيذ هجمات على (1) الشركة الوطنية للغاز والتصنيع وميناء جدة (مدّعيًا وقوع أضرار وحرائق)، و(2) ميناء جازان (مدّعيًا وقوع أضرار)، و(3) محطة ضخ على خط أنابيب النفط شرق-غرب في منطقة الرياض (مدّعيًا أنها حققت هدفها) (ادعاء حوثي)، وقال إنها ردّ على ضربات استهدفت ميناء رأس عيسى. لا تعليق فوري من السلطات السعودية، ولا أرقام عن إصابات، ولا ذكر للمطارات."
+   },
+   "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
+  },
+  {
+   "n": 101,
+   "name": {
+    "ko": "로야뉴스 (Roya News, 12/20 23:30 도하) — 후티, 제다·지잔·리야드 3곳 공격 주장",
+    "en": "Roya News (20 Dec, 23:30 Doha) — Houthis claim three strikes on Jeddah, Jazan and Riyadh",
+    "ar": "رؤيا الإخبارية (20 ديسمبر، 23:30 بتوقيت الدوحة) — الحوثيون يدّعون ثلاث ضربات على جدة وجازان والرياض"
+   },
+   "date": "2026-12-20",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/20 23:30(UTC+3) 게재: 후티 대변인 야히야 사리가 일요일 국영가스산업화회사와 제다 항, 지잔 항, 리야드의 동서 송유관 제5펌프장을 공격했다고 주장(후티 측 주장). 독립적으로 확인되지 않았다고 보도, 사우디 측 확인 보도 없음, 공항 언급 없음.",
+    "en": "Published 20 Dec 23:30 (UTC+3): Houthi spokesman Yahya Saree claimed Sunday attacks on the National Gas and Industrialization Company and Jeddah port, Jazan port, and Pumping Station No. 5 on the East-West pipeline in Riyadh (Houthi claim). Reported as not independently verified; no Saudi confirmation reported; no mention of airports.",
+    "ar": "نُشر في 20 ديسمبر الساعة 23:30 (UTC+3): ادّعى المتحدث باسم الحوثيين يحيى سريع تنفيذ هجمات يوم الأحد على الشركة الوطنية للغاز والتصنيع وميناء جدة، وميناء جازان، ومحطة الضخ رقم 5 على خط أنابيب شرق-غرب في الرياض (ادعاء حوثي). وأفاد التقرير بأنه لم يجرِ التحقق من ذلك بشكل مستقل، ولم يُذكر أي تأكيد سعودي، ولا ذكر للمطارات."
+   },
+   "url": "https://en.royanews.tv/news/77456/Houthis-claim-three-strikes-targeting-Jeddah,-Jazan,-Riyadh"
   }
  ]
 }

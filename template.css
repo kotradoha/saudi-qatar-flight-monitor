@@ -9,8 +9,8 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,Bli
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px;margin-bottom:12px}
 h1{font-size:22px;margin:0;letter-spacing:-.01em}
 .ts{font-size:13px;color:var(--mut)} .ts b{color:var(--fg)}
-.meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
-.pill{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 9px;background:var(--panel)}
+.meta{display:grid;grid-template-columns:1fr;gap:6px;margin:8px 0 14px}
+.pill{display:block;font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:8px;padding:6px 12px;background:var(--panel)}
 .pill b{color:var(--fg);font-weight:600}
 .sum{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--fg);border-radius:10px;padding:14px 16px;margin-bottom:16px}
 .sum h2{font-size:15px;margin:0 0 8px}
@@ -22,8 +22,8 @@ h2.sec{font-size:16px;margin:22px 0 4px} p.sub{margin:0 0 10px;font-size:13px;co
 .qc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;border-top:5px solid var(--mut)}
 .qc.ok{border-top-color:var(--ok)} .qc.part{border-top-color:var(--part)} .qc.cx,.qc.closed{border-top-color:var(--cx)}
 .qh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.qcity{font-size:18px;font-weight:700} .qcity small{font-size:12px;color:var(--mut);font-weight:500}
-.qv{font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.qcity{font-size:18px;font-weight:700;white-space:nowrap} .qcity small{font-size:12px;color:var(--mut);font-weight:500}
+.qv{font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;text-align:center}
 .ok .qv{background:var(--okbg);color:var(--ok)} .part .qv{background:var(--partbg);color:var(--part)} .cx .qv{background:var(--cxbg);color:var(--cx)} .closed .qv{background:var(--closedbg);color:#fff}
 .qcar{font-size:13px;margin-top:6px;font-weight:600} .qt{font-size:13px;margin-top:4px} .qn{font-size:12px;color:var(--mut);margin-top:6px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}

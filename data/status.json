@@ -9,8 +9,8 @@
     "ar": "<b>21 ديسمبر (الاثنين) هجوم على رصيف الميناء الصناعي في جازان</b>: لم يُعلن عن أضرار أو إصابات (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
-    49,
-    50
+    48,
+    49
    ]
   },
   {
@@ -20,8 +20,8 @@
     "ar": "<b>20 ديسمبر (الأحد) هجوم بطائرة مسيّرة على شركة غاز في جدة</b>: لم يُعلن عن أضرار أو إصابات (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
-    46,
-    47
+    45,
+    46
    ]
   },
   {
@@ -32,16 +32,6 @@
    },
    "refs": [
     4
-   ]
-  },
-  {
-   "text": {
-    "ko": "사우디 출발편 결항 비율 <b>45%</b> (10/8~10/25 누적, Cirium 집계)",
-    "en": "Departures from Saudi airports cancelled: <b>45%</b> (8–25 Oct cumulative, Cirium data)",
-    "ar": "نسبة إلغاء الرحلات المغادرة من المطارات السعودية: <b>45%</b> (تراكميًا من 8 إلى 25 أكتوبر، وفق بيانات Cirium)"
-   },
-   "refs": [
-    13
    ]
   }
  ],
@@ -54,11 +44,11 @@
    },
    "refs": [
     6,
-    15,
-    20,
+    14,
+    19,
+    23,
     24,
-    25,
-    33
+    32
    ]
   },
   {
@@ -69,11 +59,11 @@
    },
    "refs": [
     5,
+    28,
     29,
     30,
     31,
-    32,
-    40
+    39
    ]
   },
   {
@@ -84,11 +74,11 @@
    },
    "refs": [
     5,
-    19,
-    23,
+    18,
+    22,
+    25,
     26,
-    27,
-    28
+    27
    ]
   },
   {
@@ -98,12 +88,12 @@
     "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 9 ديسمبر أُصيب برج مركز المملكة في الرياض وجُرح 13 شخصًا (وفق الدفاع المدني السعودي)، وفي 19 ديسمبر اعتُرض صاروخ وطائرة مسيّرة كانا متجهين إلى منطقة الرياض (وفق التحالف). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
+    33,
     34,
     35,
-    36,
+    42,
     43,
-    44,
-    45
+    44
    ]
   }
  ],
@@ -138,15 +128,15 @@
    },
    "refs": [
     6,
-    15,
-    18,
-    20,
-    24,
-    26,
-    33,
+    14,
+    17,
+    19,
+    23,
+    25,
+    32,
+    45,
     46,
-    47,
-    48
+    47
    ]
   },
   {
@@ -178,9 +168,9 @@
     "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
+    24,
     25,
-    26,
-    38
+    37
    ]
   },
   {
@@ -214,14 +204,14 @@
    "refs": [
     8,
     9,
-    26,
+    25,
+    28,
     29,
     30,
     31,
-    32,
+    39,
     40,
-    41,
-    42
+    41
    ]
   },
   {
@@ -253,9 +243,9 @@
     "ar": "سُجّل تسييرها في كل موعد مجدول حتى 17 ديسمبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
-    22,
-    26,
-    39
+    21,
+    25,
+    38
    ]
   },
   {
@@ -287,8 +277,8 @@
     "ar": "سجلات تسيير حتى 18 ديسمبر (وفق مواقع تتبّع الرحلات، والرحلات الأخيرة وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
-    21,
-    26
+    20,
+    25
    ]
   },
   {
@@ -324,13 +314,13 @@
     10,
     11,
     12,
-    19,
-    23,
+    18,
+    22,
+    25,
     26,
     27,
-    28,
-    43,
-    51
+    42,
+    50
    ]
   },
   {
@@ -362,9 +352,9 @@
     "ar": "في جازان المجاورة تعرّض رصيف الميناء الصناعي لهجوم (بيان التحالف، 21 ديسمبر). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
-    26,
-    49,
-    50
+    25,
+    48,
+    49
    ]
   }
  ],
@@ -395,9 +385,9 @@
     "미정"
    ],
    "refs": [
+    25,
     26,
-    27,
-    28
+    27
    ]
   },
   {
@@ -426,8 +416,8 @@
     "미정"
    ],
    "refs": [
-    19,
-    23
+    18,
+    22
    ]
   },
   {
@@ -487,8 +477,8 @@
    ],
    "refs": [
     6,
-    15,
-    33
+    14,
+    32
    ]
   },
   {
@@ -518,7 +508,7 @@
    ],
    "refs": [
     1,
-    18
+    17
    ]
   },
   {
@@ -547,8 +537,8 @@
     "예정"
    ],
    "refs": [
-    25,
-    26
+    24,
+    25
    ]
   },
   {
@@ -577,10 +567,10 @@
     "미정"
    ],
    "refs": [
-    26,
-    29,
-    31,
-    40
+    25,
+    28,
+    30,
+    39
    ]
   },
   {
@@ -609,8 +599,8 @@
     "예정"
    ],
    "refs": [
-    22,
-    26
+    21,
+    25
    ]
   },
   {
@@ -639,8 +629,8 @@
     "–"
    ],
    "refs": [
-    21,
-    26
+    20,
+    25
    ]
   },
   {
@@ -669,7 +659,7 @@
     "미정"
    ],
    "refs": [
-    26
+    25
    ]
   }
  ],
@@ -686,9 +676,9 @@
     "ar": "كان الاستئناف مقررًا في 25 أكتوبر (إعلان رسمي في 1 سبتمبر)، لكن سجلات الرحلات تتضارب مع الجدول الرسمي (الأحد والجمعة)، ولم يتأكّد الاستئناف الفعلي"
    },
    "refs": [
-    14,
-    16,
-    17
+    13,
+    15,
+    16
    ]
   },
   {
@@ -704,7 +694,7 @@
    },
    "refs": [
     3,
-    26
+    25
    ]
   },
   {
@@ -750,8 +740,8 @@
    },
    "refs": [
     2,
-    49,
-    50
+    48,
+    49
    ]
   },
   {
@@ -811,7 +801,7 @@
     "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 11 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
    },
    "refs": [
-    37
+    36
    ]
   }
  ],
@@ -1011,22 +1001,6 @@
   {
    "n": 13,
    "name": {
-    "ko": "로이터 (인테르나치오날레 게재, 10/26)",
-    "en": "Reuters (via Internazionale, 26 Oct)",
-    "ar": "رويترز (عبر Internazionale، 26 أكتوبر)"
-   },
-   "date": "2026-10-26",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "Cirium 집계: 10/8~10/25 사우디 공항 출발 예정편의 45%인 7,800편 이상 결항, 리야드 킹칼리드 국제공항은 예정편의 약 86%(4,736편 중 4,071편) 결항, 담맘 42%·아브하 46.7% (10/26 게재)",
-    "en": "Cirium data: more than 7,800 flights, or 45% of all scheduled departures from Saudi airports, were cancelled between 8 and 25 Oct; about 86% of scheduled flights at Riyadh’s King Khalid International Airport (4,071 of 4,736) were cancelled; Dammam 42%, Abha 46.7% (published 26 Oct)",
-    "ar": "بيانات Cirium: أُلغيت أكثر من 7,800 رحلة، أي 45% من جميع الرحلات المغادرة المجدولة من المطارات السعودية، بين 8 و25 أكتوبر؛ وأُلغيت نحو 86% من الرحلات المجدولة في مطار الملك خالد الدولي بالرياض (4,071 من أصل 4,736)؛ والدمام 42%، وأبها 46.7% (نُشر في 26 أكتوبر)"
-   },
-   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/26/how-houthi-attacks-have-grounded-flights-across-saudi-arabia"
-  },
-  {
-   "n": 14,
-   "name": {
     "ko": "카타르항공 보도자료 (9/1)",
     "en": "Qatar Airways press release (1 Sep)",
     "ar": "بيان صحفي للخطوط الجوية القطرية (1 سبتمبر)"
@@ -1041,7 +1015,7 @@
    "url": "https://www.qatarairways.com/press-releases/en-WW/269934-qatar-airways-resumes-flights-to-qassim-taif-tabuk-and-yanbu-in-saudi-arabia/"
   },
   {
-   "n": 15,
+   "n": 14,
    "name": {
     "ko": "Aviability (QR1183)",
     "en": "Aviability (QR1183)",
@@ -1057,7 +1031,7 @@
    "url": "https://aviability.com/en/flight/qr1183-qatar-airways"
   },
   {
-   "n": 16,
+   "n": 15,
    "name": {
     "ko": "Trip.com (QR1195)",
     "en": "Trip.com (QR1195)",
@@ -1073,7 +1047,7 @@
    "url": "https://www.trip.com/flights/status-qr1195/"
   },
   {
-   "n": 17,
+   "n": 16,
    "name": {
     "ko": "Aviability (QR1195)",
     "en": "Aviability (QR1195)",
@@ -1089,7 +1063,7 @@
    "url": "https://aviability.com/en/flight/qr1195-qatar-airways"
   },
   {
-   "n": 18,
+   "n": 17,
    "name": {
     "ko": "Trip.com (SV542)",
     "en": "Trip.com (SV542)",
@@ -1105,7 +1079,7 @@
    "url": "https://www.trip.com/flights/status-sv542/"
   },
   {
-   "n": 19,
+   "n": 18,
    "name": {
     "ko": "Aviability (SV540)",
     "en": "Aviability (SV540)",
@@ -1121,7 +1095,7 @@
    "url": "https://aviability.com/en/flight/sv540-saudia/ruh-doh"
   },
   {
-   "n": 20,
+   "n": 19,
    "name": {
     "ko": "Trip.com (QR1183)",
     "en": "Trip.com (QR1183)",
@@ -1137,7 +1111,7 @@
    "url": "https://us.trip.com/flights/status-qr1183/"
   },
   {
-   "n": 21,
+   "n": 20,
    "name": {
     "ko": "Aviability (QR1203)",
     "en": "Aviability (QR1203)",
@@ -1153,7 +1127,7 @@
    "url": "https://aviability.com/en/flight/qr1203-qatar-airways"
   },
   {
-   "n": 22,
+   "n": 21,
    "name": {
     "ko": "Trip.com (QR1229)",
     "en": "Trip.com (QR1229)",
@@ -1169,7 +1143,7 @@
    "url": "https://www.trip.com/flights/status-qr1229/"
   },
   {
-   "n": 23,
+   "n": 22,
    "name": {
     "ko": "Trip.com (SV540)",
     "en": "Trip.com (SV540)",
@@ -1185,7 +1159,7 @@
    "url": "https://us.trip.com/flights/status-sv540/"
   },
   {
-   "n": 24,
+   "n": 23,
    "name": {
     "ko": "Trip.com (QR1185)",
     "en": "Trip.com (QR1185)",
@@ -1201,7 +1175,7 @@
    "url": "https://www.trip.com/flights/status-qr1185/"
   },
   {
-   "n": 25,
+   "n": 24,
    "name": {
     "ko": "Aviability (QR1175)",
     "en": "Aviability (QR1175)",
@@ -1217,7 +1191,7 @@
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
-   "n": 26,
+   "n": 25,
    "name": {
     "ko": "카타르항공 Travel Alerts (12/21 03:38경 확인)",
     "en": "Qatar Airways Travel Alerts (checked around 03:38 on 21 Dec)",
@@ -1246,10 +1220,10 @@
     "ar": "QR1173 الرياض→الدوحة: تظهر واصلة حتى 30 نوفمبر، وملغاة في 3 و5 ديسمبر، ولا سجلات وصول بعد ذلك (نسخة محفوظة في 18 ديسمبر)"
    },
    "url": "https://ph.trip.com/flights/status-qr1173/",
-   "n": 27
+   "n": 26
   },
   {
-   "n": 28,
+   "n": 27,
    "name": {
     "ko": "Aviability (QR1173)",
     "en": "Aviability (QR1173)",
@@ -1265,7 +1239,7 @@
    "url": "https://aviability.com/en/flight/qr1173-qatar-airways/ruh-doh"
   },
   {
-   "n": 29,
+   "n": 28,
    "name": {
     "ko": "Trip.com (QR1151)",
     "en": "Trip.com (QR1151)",
@@ -1281,7 +1255,7 @@
    "url": "https://www.trip.com/flights/status-qr1151/"
   },
   {
-   "n": 30,
+   "n": 29,
    "name": {
     "ko": "Trip.com (QR1155)",
     "en": "Trip.com (QR1155)",
@@ -1297,7 +1271,7 @@
    "url": "https://www.trip.com/flights/status-qr1155/"
   },
   {
-   "n": 31,
+   "n": 30,
    "name": {
     "ko": "Trip.com (QR1157)",
     "en": "Trip.com (QR1157)",
@@ -1313,7 +1287,7 @@
    "url": "https://www.trip.com/flights/status-qr1157/"
   },
   {
-   "n": 32,
+   "n": 31,
    "name": {
     "ko": "Aviability (QR1157)",
     "en": "Aviability (QR1157)",
@@ -1329,7 +1303,7 @@
    "url": "https://aviability.com/en/flight/qr1157-qatar-airways"
   },
   {
-   "n": 33,
+   "n": 32,
    "date": "2026-12-20",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1185-qatar-airways/jed-doh",
@@ -1345,7 +1319,7 @@
    }
   },
   {
-   "n": 34,
+   "n": 33,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
@@ -1361,7 +1335,7 @@
    }
   },
   {
-   "n": 35,
+   "n": 34,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
@@ -1377,7 +1351,7 @@
    }
   },
   {
-   "n": 36,
+   "n": 35,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/9 게재)",
     "en": "Al Jazeera (published 9 Dec)",
@@ -1393,7 +1367,7 @@
    }
   },
   {
-   "n": 37,
+   "n": 36,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/11)",
     "en": "US Mission to Saudi Arabia security alert (11 Dec)",
@@ -1409,7 +1383,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/"
   },
   {
-   "n": 38,
+   "n": 37,
    "name": {
     "ko": "Planefinder (QR1175)",
     "en": "Planefinder (QR1175)",
@@ -1425,7 +1399,7 @@
    "url": "https://planefinder.net/data/flight/QR1175"
   },
   {
-   "n": 39,
+   "n": 38,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1441,7 +1415,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 40,
+   "n": 39,
    "date": "2026-12-20",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
@@ -1457,7 +1431,7 @@
    }
   },
   {
-   "n": 41,
+   "n": 40,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "name": {
@@ -1473,7 +1447,7 @@
    "url": "https://anewz.tv/region/middle-east/28227/saudi-arabia-intercepts-houthi-missiles-after-jazan-attack/news"
   },
   {
-   "n": 42,
+   "n": 41,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "name": {
@@ -1489,7 +1463,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-17-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-two-ballistic-missiles-toward-eastern-saudi-arabia"
   },
   {
-   "n": 43,
+   "n": 42,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/19) — 연합군, 리야드 지역 향한 후티 순항미사일·드론 요격",
     "en": "Anadolu Agency (19 Dec) — Coalition intercepts Houthi cruise missile and drone targeting Riyadh region",
@@ -1505,7 +1479,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821"
   },
   {
-   "n": 44,
+   "n": 43,
    "name": {
     "ko": "로이터 (Reuters, Yahoo News 게재, 12/19 19:47 UTC) — 후티, 사우디 항구 위협",
     "en": "Reuters (via Yahoo News, 19 Dec 19:47 UTC) — Houthis threaten Saudi ports",
@@ -1521,7 +1495,7 @@
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
   },
   {
-   "n": 45,
+   "n": 44,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19) — 후티, 제다 등 홍해 연안 사우디 항구 공격 위협",
     "en": "Anadolu Agency (via A News, 19 Dec) — Houthis threaten to target Jeddah and all Saudi Red Sea ports",
@@ -1537,7 +1511,7 @@
    "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast"
   },
   {
-   "n": 46,
+   "n": 45,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Arab News (20 Dec) — Coalition: Houthi drone attacks Jeddah gas company",
@@ -1553,7 +1527,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
   },
   {
-   "n": 47,
+   "n": 46,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Asharq Al-Awsat (20 Dec) — Coalition: Houthi drone attack targets gas company in Jeddah",
@@ -1569,7 +1543,7 @@
    "url": "https://english.aawsat.com/gulf/5354774-coalition-houthi-drone-attack-targets-gas-company-jeddah"
   },
   {
-   "n": 48,
+   "n": 47,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/20) — 후티, 사우디 항구·에너지시설 3곳 공격 주장",
     "en": "Anadolu Agency (20 Dec) — Houthis claim 3 attacks on Saudi ports and energy facilities",
@@ -1585,7 +1559,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
   },
   {
-   "n": 49,
+   "n": 48,
    "name": {
     "ko": "로이터 (Reuters, Yahoo News 게재, 12/20 23:00 UTC) — 연합군, 후티가 지잔 산업항 부두 공격",
     "en": "Reuters (via Yahoo News, 23:00 UTC, 20 Dec) — Coalition says Houthis attacked pier at Jazan City industrial port",
@@ -1601,7 +1575,7 @@
    "url": "https://www.yahoo.com/news/world/articles/saudi-led-coalition-says-houthis-230052745.html"
   },
   {
-   "n": 50,
+   "n": 49,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/21) — 연합군, 후티가 지잔 항만 시설 공격",
     "en": "Anadolu Agency (21 Dec) — Coalition: Houthis attack port facility in Jazan province",
@@ -1617,7 +1591,7 @@
    "url": "https://www.aa.com.tr/en/asia-pacific/houthis-attack-port-facility-in-saudi-arabia-s-jazan-province-coalition/4165451"
   },
   {
-   "n": 51,
+   "n": 50,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/21) — 리야드 지역 비상경보 발령 후 해제",
     "en": "Anadolu Agency (21 Dec) — Emergency alert for Riyadh region, later lifted",

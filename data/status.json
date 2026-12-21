@@ -1,16 +1,17 @@
 {
- "updated_at": "2026-12-21T04:40:00+03:00",
+ "updated_at": "2026-12-21T05:44:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
    "text": {
-    "ko": "<b>12/21(월) 지잔 산업항 부두 피격</b>: 피해·사상자 발표 없음 (연합군 발표, 공항 영향 보도 없음)",
-    "en": "<b>21 Dec (Mon) Jazan industrial port pier attacked</b>: no damage or casualties announced (coalition statement; no reported airport impact)",
-    "ar": "<b>21 ديسمبر (الاثنين) هجوم على رصيف الميناء الصناعي في جازان</b>: لم يُعلن عن أضرار أو إصابات (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
+    "ko": "<b>12/21(월) 지잔 산업항 부두 피격</b>: 사상자 없음(아랍뉴스 보도), 피해 규모 미발표 (연합군 발표, 공항 영향 보도 없음)",
+    "en": "<b>21 Dec (Mon) Jazan industrial port pier attacked</b>: no casualties (Arab News report), extent of damage not announced (coalition statement; no reported airport impact)",
+    "ar": "<b>21 ديسمبر (الاثنين) هجوم على رصيف الميناء الصناعي في جازان</b>: لا قتلى ولا جرحى (وفق عرب نيوز)، ولم يُعلن حجم الأضرار (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
     48,
-    49
+    49,
+    55
    ]
   },
   {
@@ -53,9 +54,9 @@
   },
   {
    "html": {
-    "ko": "<span class='amb'>담맘은 일부 편만 운항합니다.</span> QR1151편은 12/20까지, QR1155편은 12/19까지 매일 운항 기록이 있으나, QR1157편은 여러 날짜에 결항으로 표시되고 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(도하까지 약 333km, 약 3.4시간, 국경 대기 제외)도 검토하세요.",
-    "en": "<span class='amb'>Only some flights from Dammam are operating.</span> QR1151 has records of operating every day up to 20 Dec and QR1155 up to 19 Dec, but QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). Also consider travelling by road (about 333 km to Doha, about 3.4 hours, excluding border waiting).",
-    "ar": "<span class='amb'>لا يُسيَّر من الدمام سوى بعض الرحلات.</span> سُجّل تسيير الرحلة QR1151 يوميًا حتى 20 ديسمبر والرحلة QR1155 يوميًا حتى 19 ديسمبر، لكن تظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح أيضًا بالنظر في السفر برًّا (نحو 333 كم إلى الدوحة، نحو 3.4 ساعات، دون احتساب الانتظار عند الحدود)."
+    "ko": "<span class='amb'>담맘은 일부 편만 운항합니다.</span> QR1151·QR1155편은 12/20까지 매일 운항 기록이 있으나, QR1157편은 여러 날짜에 결항으로 표시되고 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(도하까지 약 333km, 약 3.4시간, 국경 대기 제외)도 검토하세요.",
+    "en": "<span class='amb'>Only some flights from Dammam are operating.</span> QR1151 and QR1155 have records of operating every day up to 20 Dec, but QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). Also consider travelling by road (about 333 km to Doha, about 3.4 hours, excluding border waiting).",
+    "ar": "<span class='amb'>لا يُسيَّر من الدمام سوى بعض الرحلات.</span> سُجّل تسيير الرحلتين QR1151 وQR1155 يوميًا حتى 20 ديسمبر، لكن تظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح أيضًا بالنظر في السفر برًّا (نحو 333 كم إلى الدوحة، نحو 3.4 ساعات، دون احتساب الانتظار عند الحدود)."
    },
    "refs": [
     5,
@@ -64,7 +65,8 @@
     30,
     31,
     39,
-    52
+    52,
+    56
    ]
   },
   {
@@ -167,9 +169,9 @@
     "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1151은 12/20까지, QR1155는 12/19까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
-    "en": "QR1151 has records of operating every day up to 20 Dec and QR1155 up to 19 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
-    "ar": "سُجّل تسيير الرحلة QR1151 يوميًا حتى 20 ديسمبر والرحلة QR1155 يوميًا حتى 19 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
+    "ko": "QR1151·QR1155는 12/20까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
+    "en": "QR1151 and QR1155 have records of operating every day up to 20 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
+    "ar": "سُجّل تسيير الرحلتين QR1151 وQR1155 يوميًا حتى 20 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
    },
    "refs": [
     8,
@@ -182,7 +184,8 @@
     39,
     40,
     41,
-    52
+    52,
+    56
    ]
   },
   {
@@ -209,9 +212,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/20 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 20 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~12/20 매일, 사우디아 SV542는 12/16·12/20 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 20 Dec, and Saudia SV542 on 16 and 20 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 20 ديسمبر، ورحلة الخطوط السعودية SV542 في 16 و20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     6,
@@ -624,7 +627,7 @@
    "status": [
     "–",
     "–",
-    "미정",
+    "예정",
     "–",
     "예정",
     "–",
@@ -1073,18 +1076,18 @@
   {
    "n": 17,
    "name": {
-    "ko": "Trip.com (SV542)",
-    "en": "Trip.com (SV542)",
-    "ar": "Trip.com (SV542)"
+    "ko": "Aviability (SV542)",
+    "en": "Aviability (SV542)",
+    "ar": "Aviability (SV542)"
    },
-   "date": "2026-11-30",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV542 제다→도하: 11/1, 11/2, 11/16, 11/22, 11/23, 11/25, 11/29 도착 표시, 12/2 결항 표시",
-    "en": "SV542 Jeddah→Doha: shown as arrived on 1, 2, 16, 22, 23, 25 and 29 Nov; 2 Dec shown as cancelled",
-    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 1 و2 و16 و22 و23 و25 و29 نوفمبر، وملغاة في 2 ديسمبر"
+    "ko": "SV542 제다→도하: 12/16, 12/20 도착 표시, 12/21·12/22 편은 확인 당시 예정. 주 4회 운항으로 안내(요일 미기재)",
+    "en": "SV542 Jeddah→Doha: shown as arrived on 16 and 20 Dec; the 21 and 22 Dec flights were scheduled when checked. Listed as four days a week (days not stated)",
+    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 16 و20 ديسمبر، وكانت رحلتا 21 و22 ديسمبر مجدولتين وقت التحقق. ومدرجة أربعة أيام أسبوعيًا (دون ذكر الأيام)"
    },
-   "url": "https://www.trip.com/flights/status-sv542/"
+   "url": "https://aviability.com/en/flight/sv542-saudia"
   },
   {
    "n": 18,
@@ -1201,9 +1204,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 04:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 04:40 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:40 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 05:44경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 05:44 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:44 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1301,12 +1304,12 @@
     "en": "Aviability (QR1157)",
     "ar": "Aviability (QR1157)"
    },
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1157 담맘→도하: 12/7~12/14 출도착 미확인, 12/15 결항 표시, 운항 기록 없음",
-    "en": "QR1157 Dammam→Doha: departure and arrival unconfirmed 7–14 Dec, shown as cancelled 15 Dec; no operating records",
-    "ar": "QR1157 الدمام→الدوحة: المغادرة والوصول غير مؤكدين من 7 إلى 14 ديسمبر، وتظهر ملغاة في 15 ديسمبر؛ لا سجلات تسيير"
+    "ko": "QR1157 담맘→도하: 12/7~12/14 출도착 미확인, 12/15 결항 표시, 다음 편은 1/1로 표시. 운항 기록 없음",
+    "en": "QR1157 Dammam→Doha: departure and arrival unconfirmed 7–14 Dec, shown as cancelled 15 Dec; next flight shown as 1 Jan. No operating records",
+    "ar": "QR1157 الدمام→الدوحة: المغادرة والوصول غير مؤكدين من 7 إلى 14 ديسمبر، وتظهر ملغاة في 15 ديسمبر؛ والرحلة التالية معروضة في 1 يناير. لا سجلات تسيير"
    },
    "url": "https://aviability.com/en/flight/qr1157-qatar-airways"
   },
@@ -1621,12 +1624,12 @@
     "en": "Flightradar24 (SV540)",
     "ar": "Flightradar24 (SV540)"
    },
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV540 리야드→도하: 12/12, 12/14, 12/16~12/18 착륙 표시",
-    "en": "SV540 Riyadh→Doha: shown as landed on 12, 14 and 16–18 Dec",
-    "ar": "SV540 الرياض→الدوحة: تظهر هابطة في 12 و14 و16–18 ديسمبر"
+    "ko": "SV540 리야드→도하: 12/12, 12/14, 12/16~12/19 착륙 표시",
+    "en": "SV540 Riyadh→Doha: shown as landed on 12, 14 and 16–19 Dec",
+    "ar": "SV540 الرياض→الدوحة: تظهر هابطة في 12 و14 و16–19 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
@@ -1677,6 +1680,38 @@
     "ar": "QR1203 العُلا→الدوحة: تظهر هابطة في 16 و20 ديسمبر (سجل الطائرة A7-AHB)"
    },
    "url": "https://www.flightradar24.com/data/aircraft/a7-ahb"
+  },
+  {
+   "n": 55,
+   "name": {
+    "ko": "아랍뉴스 (Arab News, 12/21) — 연합군, 후티가 지잔 항 부두 공격",
+    "en": "Arab News (21 Dec) — Coalition: Houthis attack pier at Jazan port",
+    "ar": "عرب نيوز (21 ديسمبر) — التحالف: الحوثيون يهاجمون رصيفًا في ميناء جازان"
+   },
+   "date": "2026-12-21",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/21 02:38(리야드 시각) 게재: 연합군이 후티가 지잔 기초·가공산업도시 항만의 부두를 공격했다고 발표. 이번 공격과 지난달 유사 공격 모두 사망·부상자가 없었다고 보도(발표 주체 미기재). 피해 규모와 공항 영향 언급 없음.",
+    "en": "Published 02:38 on 21 Dec (Riyadh time): the coalition said the Houthis had attacked a pier at the port of Jazan City for Primary and Downstream Industries. Reports no deaths or injuries in this attack or a similar one last month (source of this not stated). No mention of the extent of damage or airport impact.",
+    "ar": "نُشر الساعة 02:38 يوم 21 ديسمبر (بتوقيت الرياض): أعلن التحالف أن الحوثيين هاجموا رصيفًا في ميناء مدينة جازان للصناعات الأساسية والتحويلية. وذكر التقرير عدم وقوع قتلى أو جرحى في هذا الهجوم ولا في هجوم مماثل الشهر الماضي (دون ذكر مصدر ذلك). دون ذكر حجم الأضرار أو أي تأثير على المطارات."
+   },
+   "url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215"
+  },
+  {
+   "n": 56,
+   "name": {
+    "ko": "Aviability (QR1155)",
+    "en": "Aviability (QR1155)",
+    "ar": "Aviability (QR1155)"
+   },
+   "date": "2026-12-20",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "QR1155 담맘→도하: 12/20 도착 표시",
+    "en": "QR1155 Dammam→Doha: shown as arrived on 20 Dec",
+    "ar": "QR1155 الدمام→الدوحة: تظهر واصلة في 20 ديسمبر"
+   },
+   "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh"
   }
  ]
 }

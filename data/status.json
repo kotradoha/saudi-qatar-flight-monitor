@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:38:00+03:00",
+ "updated_at": "2026-12-21T07:40:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
@@ -71,9 +71,9 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>리야드 직항은 아직 불안정합니다.</span> 카타르항공은 11/13 재개를 공지했으나 12/1 이후 확인된 운항 기록이 없고, 사우디아 SV540편은 12/19까지 운항 기록이 있으나 불규칙합니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(약 574km, 약 6.5시간, 국경 대기 제외)나 국내선으로 제다를 거치는 방법을 검토하세요.",
-    "en": "<span class='red'>Direct flights from Riyadh remain unstable.</span> Qatar Airways announced a resumption from 13 Nov, but no operating records have been confirmed since 1 Dec; Saudia flight SV540 has operating records up to 19 Dec but is irregular (according to flight-tracking sites, partly based on one site; not an official announcement). Consider travelling by road (about 574 km, about 6.5 hours, excluding border waiting) or taking a domestic flight via Jeddah.",
-    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض غير مستقرة.</span> أعلنت الخطوط الجوية القطرية الاستئناف اعتبارًا من 13 نوفمبر، لكن لم تتأكّد أي سجلات تسيير منذ 1 ديسمبر، ولرحلة الخطوط السعودية SV540 سجلات تسيير حتى 19 ديسمبر لكنها غير منتظمة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح بالنظر في السفر برًّا (نحو 574 كم، نحو 6.5 ساعات، دون احتساب الانتظار عند الحدود) أو التوجّه إلى جدة على متن رحلة داخلية."
+    "ko": "<span class='red'>리야드 직항은 사우디아만 최근 운항 기록이 있어 아직 불안정합니다.</span> 카타르항공은 11/13 재개를 공지했으나 12/1 이후 확인된 운항 기록이 없고, 사우디아 SV540편은 12/2~12/19 월·수·목·금·토 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(약 574km, 약 6.5시간, 국경 대기 제외)나 국내선으로 제다를 거치는 방법을 검토하세요.",
+    "en": "<span class='red'>Direct flights from Riyadh remain unstable, with recent operating records for Saudia only.</span> Qatar Airways announced a resumption from 13 Nov, but no operating records have been confirmed since 1 Dec; Saudia flight SV540 has records of operating on Mon, Wed, Thu, Fri and Sat from 2 to 19 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Consider travelling by road (about 574 km, about 6.5 hours, excluding border waiting) or taking a domestic flight via Jeddah.",
+    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض غير مستقرة، ولا توجد سجلات تسيير حديثة إلا للخطوط السعودية.</span> أعلنت الخطوط الجوية القطرية الاستئناف اعتبارًا من 13 نوفمبر، لكن لم تتأكّد أي سجلات تسيير منذ 1 ديسمبر، وسُجّل تسيير رحلة الخطوط السعودية SV540 أيام الاثنين والأربعاء والخميس والجمعة والسبت من 2 إلى 19 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح بالنظر في السفر برًّا (نحو 574 كم، نحو 6.5 ساعات، دون احتساب الانتظار عند الحدود) أو التوجّه إلى جدة على متن رحلة داخلية."
    },
    "refs": [
     5,
@@ -116,9 +116,9 @@
     "ar": "الرحلات المباشرة غير مستقرة"
    },
    "carriers": {
-    "ko": "카타르항공 12/1 이후 확인된 운항 기록 없음 · 사우디아 불규칙 · 플라이나스 미확인",
-    "en": "Qatar Airways no confirmed operating records since 1 Dec · Saudia irregular · flynas not confirmed",
-    "ar": "الخطوط الجوية القطرية: لا سجلات تسيير مؤكدة منذ 1 ديسمبر · الخطوط السعودية: غير منتظمة · طيران ناس: غير مؤكد"
+    "ko": "카타르항공 12/1 이후 운항 기록 미확인 · 사우디아 12/19까지 운항 기록 · 플라이나스 미확인",
+    "en": "Qatar Airways no confirmed operating records since 1 Dec · Saudia operating records up to 19 Dec · flynas not confirmed",
+    "ar": "الخطوط الجوية القطرية: لا سجلات تسيير مؤكدة منذ 1 ديسمبر · الخطوط السعودية: سجلات تسيير حتى 19 ديسمبر · طيران ناس: غير مؤكد"
    },
    "times": {
     "ko": "SV540 12:40 → 14:00 (예정)",
@@ -253,9 +253,9 @@
     "ar": "QR1175 المغادرة 04:50 والوصول 06:55 (حسب الجدول)"
    },
    "note": {
-    "ko": "11/24~12/20 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating every day from 24 Nov to 20 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "11/24~12/21 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating every day from 24 Nov to 21 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 21 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     24,
@@ -287,9 +287,9 @@
     "ar": "QR1229 المغادرة 17:35 والوصول 19:25 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/17까지 매회 운항 기록(항공편 추적 사이트 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating on every scheduled day up to 17 Dec (according to flight-tracking sites; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 17 ديسمبر (وفق مواقع تتبّع الرحلات، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/19까지 매회 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating on every scheduled day up to 19 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 19 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     21,
@@ -412,14 +412,14 @@
    },
    "status": [
     "미정",
+    "–",
     "미정",
     "미정",
     "미정",
     "미정",
+    "–",
     "미정",
-    "미정",
-    "미정",
-    "미정",
+    "–",
     "미정",
     "미정"
    ],
@@ -807,9 +807,9 @@
   },
   {
    "html": {
-    "ko": "국경 대기 시간 제외. 육로 국경은 모두 운영 중(주사우디 미국대사관, 12/11)이나, 살와 국경은 따로 언급되지 않아 확인되지 않음",
-    "en": "Excludes border waiting time. All land border crossings are operating (US Embassy in Saudi Arabia, 11 Dec), but the Salwa crossing was not named specifically and is unconfirmed",
-    "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 11 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
+    "ko": "국경 대기 시간 제외. 육로 국경은 모두 운영 중(주사우디 미국대사관, 12/16)이나, 살와 국경은 따로 언급되지 않아 확인되지 않음",
+    "en": "Excludes border waiting time. All land border crossings are operating (US Embassy in Saudi Arabia, 16 Dec), but the Salwa crossing was not named specifically and is unconfirmed",
+    "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 16 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
    },
    "refs": [
     36
@@ -1156,18 +1156,18 @@
   {
    "n": 22,
    "name": {
-    "ko": "Trip.com (SV540)",
-    "en": "Trip.com (SV540)",
-    "ar": "Trip.com (SV540)"
+    "ko": "Planefinder (SV540)",
+    "en": "Planefinder (SV540)",
+    "ar": "Planefinder (SV540)"
    },
-   "date": "2026-12-09",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV540 리야드→도하: 12/5, 12/7, 12/9 도착 표시, 12/8·12/13 결항 표시",
-    "en": "SV540 Riyadh→Doha: shown as arrived on 5, 7 and 9 Dec; 8 and 13 Dec shown as cancelled",
-    "ar": "SV540 الرياض→الدوحة: تظهر واصلة في 5 و7 و9 ديسمبر، وملغاة في 8 و13 ديسمبر"
+    "ko": "SV540 리야드→도하: 12/2~12/19 월·수·목·금·토 매회 실제 출발·도착 시각 표시, 12/21 편은 확인 당시 예정",
+    "en": "SV540 Riyadh→Doha: actual departure and arrival times shown on every Mon, Wed, Thu, Fri and Sat 2–19 Dec; the 21 Dec flight was scheduled when checked",
+    "ar": "SV540 الرياض→الدوحة: تظهر أوقات المغادرة والوصول الفعلية كل اثنين وأربعاء وخميس وجمعة وسبت من 2 إلى 19 ديسمبر، وكانت رحلة 21 ديسمبر مجدولة وقت التحقق"
    },
-   "url": "https://www.trip.com/flights/status-sv540/"
+   "url": "https://planefinder.net/data/flight/SV540"
   },
   {
    "n": 23,
@@ -1204,9 +1204,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 06:38경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 06:38 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:38 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 07:38경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 07:38 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 07:38 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1380,18 +1380,18 @@
   {
    "n": 36,
    "name": {
-    "ko": "주사우디 미국대사관 보안 경보 (12/11)",
-    "en": "US Mission to Saudi Arabia security alert (11 Dec)",
-    "ar": "تنبيه أمني من البعثة الأمريكية في السعودية (11 ديسمبر)"
+    "ko": "주사우디 미국대사관 보안 경보 (12/16)",
+    "en": "US Mission to Saudi Arabia security alert (16 Dec)",
+    "ar": "تنبيه أمني من البعثة الأمريكية في السعودية (16 ديسمبر)"
    },
-   "date": "2026-12-11",
+   "date": "2026-12-16",
    "kind": "정부 발표",
    "what": {
-    "ko": "12/11 발령(공식 페이지 접속 오류로 재게재본에서 내용 확인): 후티가 민간 공항을 포함해 사우디를 공격해 민간인 사상자가 났다며 경계 강화를 권고, 경보·결항·공역 폐쇄 등 여행 차질 가능성 경고. 킹파흐드 코즈웨이(바레인행)를 포함한 모든 육로 국경 운영 중(살와 국경은 따로 언급 없음), 리야드·제다·다란 일대 도로 운영 중, 자가용·열차·버스를 항공 대안으로 제시. 공항·항공사 운영 상황을 확인하고 비상 계획을 세우라고 권고",
-    "en": "Issued 11 Dec (content checked via a republished copy because the official page returned an error): says the Houthis have attacked Saudi Arabia, including civilian airports, causing civilian casualties, and advises heightened vigilance, warning of possible alerts, flight cancellations, airspace closures and travel disruptions. All land border crossings, including the King Fahd Causeway to Bahrain, remain operational (the Salwa crossing is not named specifically); highways and roads in and around Riyadh, Jeddah and Dhahran remain operational; private car, train and bus options are suggested as alternatives to air travel. Advises monitoring airport and airline operations and making contingency plans",
-    "ar": "صدر في 11 ديسمبر (جرى التحقق من المحتوى عبر نسخة منشورة في موقع آخر لتعذّر فتح الصفحة الرسمية): يذكر أن الحوثيين هاجموا السعودية، بما في ذلك مطارات مدنية، ما أوقع ضحايا مدنيين، ويوصي بتشديد الحذر، محذرًا من احتمال صدور إنذارات وإلغاء رحلات وإغلاق المجال الجوي واضطراب السفر. وتظل جميع المنافذ الحدودية البرية، بما فيها جسر الملك فهد إلى البحرين، عاملة (دون ذكر منفذ سلوى بالاسم)، وتعمل الطرق السريعة والطرق في الرياض وجدة والظهران وحولها، ويقترح السيارة الخاصة والقطار والحافلة بدائل للسفر جوًا. ويوصي بمتابعة عمليات المطارات وشركات الطيران ووضع خطط طوارئ"
+    "ko": "12/16 발령(공식 페이지 접속 오류로 재게재본에서 내용 확인): 킹파흐드 코즈웨이(바레인행)를 포함한 모든 육로 국경 운영 중(살와 국경은 따로 언급 없음), 리야드·제다·다란 일대 고속도로 통행 가능. 공항 공격·공역 폐쇄·결항 가능성을 경고하고, 출발 여부를 항공사·공항에 직접 확인하라고 권고",
+    "en": "Issued 16 Dec (content checked via a republished copy because the official page returned an error): all land border crossings, including the King Fahd Causeway to Bahrain, remain operational (the Salwa crossing is not named specifically); highways around Riyadh, Jeddah and Dhahran remain open. Warns of possible airport attacks, airspace closures and flight cancellations, and advises checking departure status directly with the airline and airport",
+    "ar": "صدر في 16 ديسمبر (جرى التحقق من المحتوى عبر نسخة منشورة في موقع آخر لتعذّر فتح الصفحة الرسمية): تظل جميع المنافذ الحدودية البرية، بما فيها جسر الملك فهد إلى البحرين، عاملة (دون ذكر منفذ سلوى بالاسم)، وتظل الطرق السريعة حول الرياض وجدة والظهران مفتوحة. ويحذّر من احتمال وقوع هجمات على المطارات وإغلاق المجال الجوي وإلغاء رحلات، ويوصي بالتحقق من حالة المغادرة مباشرة لدى شركة الطيران والمطار"
    },
-   "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-december-11-2026/"
+   "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/"
   },
   {
    "n": 37,
@@ -1400,12 +1400,12 @@
     "en": "Planefinder (QR1175)",
     "ar": "Planefinder (QR1175)"
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 12/10~12/19 매일 실제 출발·도착 시각 표시",
-    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–19 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 19 ديسمبر"
+    "ko": "QR1175 메디나→도하: 12/10~12/21 매일 실제 출발·도착 시각 표시",
+    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–21 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 21 ديسمبر"
    },
    "url": "https://planefinder.net/data/flight/QR1175"
   },
@@ -1416,12 +1416,12 @@
     "en": "Flightradar24 (QR1229)",
     "ar": "Flightradar24 (QR1229)"
    },
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1229 하일→도하: 12/7~12/17 매회 착륙 표시",
-    "en": "QR1229 Hail→Doha: shown as landed on every scheduled day 7–17 Dec",
-    "ar": "QR1229 حائل→الدوحة: تظهر هابطة في كل موعد مجدول من 7 إلى 17 ديسمبر"
+    "ko": "QR1229 하일→도하: 12/7~12/19 매회 착륙 표시",
+    "en": "QR1229 Hail→Doha: shown as landed on every scheduled day 7–19 Dec",
+    "ar": "QR1229 حائل→الدوحة: تظهر هابطة في كل موعد مجدول من 7 إلى 19 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
@@ -1675,11 +1675,11 @@
    "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1203 알울라→도하: 12/16, 12/20 착륙 표시 (기체 A7-AHB 기록)",
-    "en": "QR1203 AlUla→Doha: shown as landed on 16 and 20 Dec (aircraft A7-AHB history)",
-    "ar": "QR1203 العُلا→الدوحة: تظهر هابطة في 16 و20 ديسمبر (سجل الطائرة A7-AHB)"
+    "ko": "QR1203 알울라→도하: 12/16, 12/18, 12/20 착륙 표시, 12/23·12/25·12/27 편은 확인 당시 예정",
+    "en": "QR1203 AlUla→Doha: shown as landed on 16, 18 and 20 Dec; the 23, 25 and 27 Dec flights were scheduled when checked",
+    "ar": "QR1203 العُلا→الدوحة: تظهر هابطة في 16 و18 و20 ديسمبر، وكانت رحلات 23 و25 و27 ديسمبر مجدولة وقت التحقق"
    },
-   "url": "https://www.flightradar24.com/data/aircraft/a7-ahb"
+   "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
    "n": 55,

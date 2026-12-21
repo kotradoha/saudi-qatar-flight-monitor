@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T03:38:00+03:00",
+ "updated_at": "2026-12-21T04:40:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
@@ -53,9 +53,9 @@
   },
   {
    "html": {
-    "ko": "<span class='amb'>담맘은 일부 편만 운항합니다.</span> QR1151편은 12/20까지 운항 기록이 이어지고, QR1155편은 12/19까지 운항 기록이 있으나 12/17 편 기록이 없으며, QR1157편은 여러 날짜에 결항으로 표시되고 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(도하까지 약 333km, 약 3.4시간, 국경 대기 제외)도 검토하세요.",
-    "en": "<span class='amb'>Only some flights from Dammam are operating.</span> QR1151 has continued operating records up to 20 Dec; QR1155 has operating records up to 19 Dec, but none for 17 Dec; QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). Also consider travelling by road (about 333 km to Doha, about 3.4 hours, excluding border waiting).",
-    "ar": "<span class='amb'>لا يُسيَّر من الدمام سوى بعض الرحلات.</span> تتواصل سجلات تسيير الرحلة QR1151 حتى 20 ديسمبر، وللرحلة QR1155 سجلات تسيير حتى 19 ديسمبر لكن لا يوجد سجل لرحلة 17 ديسمبر، وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح أيضًا بالنظر في السفر برًّا (نحو 333 كم إلى الدوحة، نحو 3.4 ساعات، دون احتساب الانتظار عند الحدود)."
+    "ko": "<span class='amb'>담맘은 일부 편만 운항합니다.</span> QR1151편은 12/20까지, QR1155편은 12/19까지 매일 운항 기록이 있으나, QR1157편은 여러 날짜에 결항으로 표시되고 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(도하까지 약 333km, 약 3.4시간, 국경 대기 제외)도 검토하세요.",
+    "en": "<span class='amb'>Only some flights from Dammam are operating.</span> QR1151 has records of operating every day up to 20 Dec and QR1155 up to 19 Dec, but QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). Also consider travelling by road (about 333 km to Doha, about 3.4 hours, excluding border waiting).",
+    "ar": "<span class='amb'>لا يُسيَّر من الدمام سوى بعض الرحلات.</span> سُجّل تسيير الرحلة QR1151 يوميًا حتى 20 ديسمبر والرحلة QR1155 يوميًا حتى 19 ديسمبر، لكن تظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح أيضًا بالنظر في السفر برًّا (نحو 333 كم إلى الدوحة، نحو 3.4 ساعات، دون احتساب الانتظار عند الحدود)."
    },
    "refs": [
     5,
@@ -63,14 +63,15 @@
     29,
     30,
     31,
-    39
+    39,
+    52
    ]
   },
   {
    "html": {
-    "ko": "<span class='red'>리야드 직항은 아직 불안정합니다.</span> 카타르항공은 11/13 재개를 공지했으나 12/1 이후 확인된 운항 기록이 없고, 사우디아 SV540편은 불규칙하게 운항합니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(약 574km, 약 6.5시간, 국경 대기 제외)나 국내선으로 제다를 거치는 방법을 검토하세요.",
-    "en": "<span class='red'>Direct flights from Riyadh remain unstable.</span> Qatar Airways announced a resumption from 13 Nov, but no operating records have been confirmed since 1 Dec; Saudia flight SV540 operates irregularly (according to flight-tracking sites, partly based on one site; not an official announcement). Consider travelling by road (about 574 km, about 6.5 hours, excluding border waiting) or taking a domestic flight via Jeddah.",
-    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض غير مستقرة.</span> أعلنت الخطوط الجوية القطرية الاستئناف اعتبارًا من 13 نوفمبر، لكن لم تتأكّد أي سجلات تسيير منذ 1 ديسمبر، وتُسيَّر رحلة الخطوط السعودية SV540 على نحو غير منتظم (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح بالنظر في السفر برًّا (نحو 574 كم، نحو 6.5 ساعات، دون احتساب الانتظار عند الحدود) أو التوجّه إلى جدة على متن رحلة داخلية."
+    "ko": "<span class='red'>리야드 직항은 아직 불안정합니다.</span> 카타르항공은 11/13 재개를 공지했으나 12/1 이후 확인된 운항 기록이 없고, 사우디아 SV540편은 12/19까지 운항 기록이 있으나 불규칙합니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 육로(약 574km, 약 6.5시간, 국경 대기 제외)나 국내선으로 제다를 거치는 방법을 검토하세요.",
+    "en": "<span class='red'>Direct flights from Riyadh remain unstable.</span> Qatar Airways announced a resumption from 13 Nov, but no operating records have been confirmed since 1 Dec; Saudia flight SV540 has operating records up to 19 Dec but is irregular (according to flight-tracking sites, partly based on one site; not an official announcement). Consider travelling by road (about 574 km, about 6.5 hours, excluding border waiting) or taking a domestic flight via Jeddah.",
+    "ar": "<span class='red'>لا تزال الرحلات المباشرة من الرياض غير مستقرة.</span> أعلنت الخطوط الجوية القطرية الاستئناف اعتبارًا من 13 نوفمبر، لكن لم تتأكّد أي سجلات تسيير منذ 1 ديسمبر، ولرحلة الخطوط السعودية SV540 سجلات تسيير حتى 19 ديسمبر لكنها غير منتظمة (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ويُنصح بالنظر في السفر برًّا (نحو 574 كم، نحو 6.5 ساعات، دون احتساب الانتظار عند الحدود) أو التوجّه إلى جدة على متن رحلة داخلية."
    },
    "refs": [
     5,
@@ -78,7 +79,8 @@
     22,
     25,
     26,
-    27
+    27,
+    51
    ]
   },
   {
@@ -137,7 +139,8 @@
     26,
     27,
     42,
-    50
+    50,
+    51
    ]
   },
   {
@@ -164,9 +167,9 @@
     "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1151은 12/20까지 운항 기록, QR1155는 12/19까지 운항 기록이 있으나 12/17 편 기록 없음, QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
-    "en": "QR1151 has operating records up to 20 Dec; QR1155 has operating records up to 19 Dec but none for 17 Dec; QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
-    "ar": "للرحلة QR1151 سجلات تسيير حتى 20 ديسمبر، وللرحلة QR1155 سجلات حتى 19 ديسمبر لكن لا يوجد سجل لرحلة 17 ديسمبر، وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
+    "ko": "QR1151은 12/20까지, QR1155는 12/19까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
+    "en": "QR1151 has records of operating every day up to 20 Dec and QR1155 up to 19 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
+    "ar": "سُجّل تسيير الرحلة QR1151 يوميًا حتى 20 ديسمبر والرحلة QR1155 يوميًا حتى 19 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
    },
    "refs": [
     8,
@@ -178,7 +181,8 @@
     31,
     39,
     40,
-    41
+    41,
+    52
    ]
   },
   {
@@ -348,13 +352,14 @@
     "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/18까지 운항 기록(항공편 추적 사이트 기준, 최근 편은 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Operating records up to 18 Dec (according to flight-tracking sites, recent flights based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سجلات تسيير حتى 18 ديسمبر (وفق مواقع تتبّع الرحلات، والرحلات الأخيرة وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/20까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Operating records up to 20 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سجلات تسيير حتى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     20,
-    25
+    25,
+    54
    ]
   }
  ],
@@ -417,7 +422,8 @@
    ],
    "refs": [
     18,
-    22
+    22,
+    51
    ]
   },
   {
@@ -494,17 +500,17 @@
     "ar": "الخطوط السعودية"
    },
    "status": [
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정",
-    "예정"
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정",
+    "미정"
    ],
    "refs": [
     1,
@@ -618,19 +624,20 @@
    "status": [
     "–",
     "–",
+    "미정",
+    "–",
+    "예정",
+    "–",
+    "예정",
     "–",
     "–",
     "미정",
-    "–",
-    "미정",
-    "–",
-    "–",
-    "–",
     "–"
    ],
    "refs": [
     20,
-    25
+    25,
+    54
    ]
   },
   {
@@ -671,14 +678,15 @@
     "ar": "القصيم (بريدة)"
    },
    "note": {
-    "ko": "10/25 재개 예정(9/1 공식 발표)이었으나, 운항 기록이 공식 일정(일·금)과 엇갈려 실제 재개 여부는 확인되지 않음",
-    "en": "Resumption was planned for 25 Oct (official announcement, 1 Sep), but flight records conflict with the official schedule (Sun, Fri), so actual resumption is not confirmed",
-    "ar": "كان الاستئناف مقررًا في 25 أكتوبر (إعلان رسمي في 1 سبتمبر)، لكن سجلات الرحلات تتضارب مع الجدول الرسمي (الأحد والجمعة)، ولم يتأكّد الاستئناف الفعلي"
+    "ko": "10/25 재개 예정(9/1 공식 발표). 12/4~12/20 매일 운항 기록(추적 사이트 기준, 일부 1곳 기준)이 있으나 공식 일정(일·금)과 달라 공식 재개 여부는 확인되지 않음",
+    "en": "Resumption was planned for 25 Oct (official announcement, 1 Sep). There are records of operating every day 4–20 Dec (flight-tracking sites, partly based on one site), but these differ from the official schedule (Sun, Fri), so official resumption is not confirmed",
+    "ar": "كان الاستئناف مقررًا في 25 أكتوبر (إعلان رسمي في 1 سبتمبر). وسُجّل تسيير رحلات يوميًا من 4 إلى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد)، لكنها تختلف عن الجدول الرسمي (الأحد والجمعة)، ولم يتأكّد الاستئناف رسميًا"
    },
    "refs": [
     13,
     15,
-    16
+    16,
+    53
    ]
   },
   {
@@ -813,12 +821,12 @@
     "en": "Aviability (SV543)",
     "ar": "Aviability (SV543)"
    },
-   "date": "2026-12-11",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV543 도하→제다: 12/7, 12/9 도착 표시",
-    "en": "SV543 Doha→Jeddah: shown as arrived 7 and 9 Dec",
-    "ar": "SV543 الدوحة→جدة: تظهر واصلة في 7 و9 ديسمبر"
+    "ko": "SV543 도하→제다: 12/7, 12/9, 12/16, 12/20 도착 표시, 12/21 편은 확인 당시 예정. 주 4회 운항으로 안내(요일 미기재)",
+    "en": "SV543 Doha→Jeddah: shown as arrived on 7, 9, 16 and 20 Dec; the 21 Dec flight was scheduled when checked. Listed as four days a week (days not stated)",
+    "ar": "SV543 الدوحة→جدة: تظهر واصلة في 7 و9 و16 و20 ديسمبر، وكانت رحلة 21 ديسمبر مجدولة وقت التحقق. ومدرجة أربعة أيام أسبوعيًا (دون ذكر الأيام)"
    },
    "url": "https://aviability.com/en/flight/sv543-saudia"
   },
@@ -1069,12 +1077,12 @@
     "en": "Trip.com (SV542)",
     "ar": "Trip.com (SV542)"
    },
-   "date": "2026-11-02",
+   "date": "2026-11-30",
    "kind": "항공편 추적",
    "what": {
-    "ko": "사우디아 SV542 제다→도하: 11/1 09:50 출발·11:46 도착, 11/2 09:58 출발·11:51 도착 실제 운항 기록(Trip.com 11/1·11/2 ‘Arrived’, Aviability 11/2 ‘Arrived at gate’). 11/3·11/4는 예정 표시",
-    "en": "Saudia SV542 Jeddah→Doha: actual operation records on 1 Nov (departed 09:50, arrived 11:46) and 2 Nov (departed 09:58, arrived 11:51) (Trip.com ‘Arrived’ for 1 and 2 Nov; Aviability ‘Arrived at gate’ for 2 Nov). 3 and 4 Nov shown as scheduled",
-    "ar": "رحلة الخطوط السعودية SV542 من جدة إلى الدوحة: سجلات تسيير فعلي يوم 1 نوفمبر (إقلاع 09:50، وصول 11:46) ويوم 2 نوفمبر (إقلاع 09:58، وصول 11:51) (Trip.com «Arrived» ليومي 1 و2 نوفمبر، وAviability «Arrived at gate» ليوم 2 نوفمبر). وتظهر رحلتا 3 و4 نوفمبر بحالة «مجدولة»"
+    "ko": "SV542 제다→도하: 11/1, 11/2, 11/16, 11/22, 11/23, 11/25, 11/29 도착 표시, 12/2 결항 표시",
+    "en": "SV542 Jeddah→Doha: shown as arrived on 1, 2, 16, 22, 23, 25 and 29 Nov; 2 Dec shown as cancelled",
+    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 1 و2 و16 و22 و23 و25 و29 نوفمبر، وملغاة في 2 ديسمبر"
    },
    "url": "https://www.trip.com/flights/status-sv542/"
   },
@@ -1117,12 +1125,12 @@
     "en": "Aviability (QR1203)",
     "ar": "Aviability (QR1203)"
    },
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1203 알울라→도하: 12/18까지 금·일·수 도착 표시, 12/20 편은 확인 당시 예정",
-    "en": "QR1203 AlUla→Doha: Fri, Sun and Wed flights shown as arrived up to 18 Dec; the 20 Dec flight was scheduled when checked",
-    "ar": "QR1203 العُلا→الدوحة: تظهر رحلات الجمعة والأحد والأربعاء واصلة حتى 18 ديسمبر، وكانت رحلة 20 ديسمبر مجدولة وقت التحقق"
+    "ko": "QR1203 알울라→도하: 12/20까지 금·일·수 도착 표시, 12/23 편은 확인 당시 예정. 주 3회 운항으로 안내(요일 미기재)",
+    "en": "QR1203 AlUla→Doha: shown as arrived on Fri, Sun and Wed up to 20 Dec; the 23 Dec flight was scheduled when checked. Listed as three days a week (days not stated)",
+    "ar": "QR1203 العُلا→الدوحة: تظهر واصلة أيام الجمعة والأحد والأربعاء حتى 20 ديسمبر، وكانت رحلة 23 ديسمبر مجدولة وقت التحقق. ومدرجة ثلاثة أيام أسبوعيًا (دون ذكر الأيام)"
    },
    "url": "https://aviability.com/en/flight/qr1203-qatar-airways"
   },
@@ -1149,14 +1157,14 @@
     "en": "Trip.com (SV540)",
     "ar": "Trip.com (SV540)"
    },
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV540 리야드→도하: 12/3~12/5, 12/7 도착 표시, 12/6·12/8 결항 표시",
-    "en": "SV540 Riyadh→Doha: shown as arrived 3–5 and 7 Dec, cancelled 6 and 8 Dec",
-    "ar": "SV540 الرياض→الدوحة: تظهر واصلة من 3 إلى 5 ديسمبر وفي 7 ديسمبر، وملغاة في 6 و8 ديسمبر"
+    "ko": "SV540 리야드→도하: 12/5, 12/7, 12/9 도착 표시, 12/8·12/13 결항 표시",
+    "en": "SV540 Riyadh→Doha: shown as arrived on 5, 7 and 9 Dec; 8 and 13 Dec shown as cancelled",
+    "ar": "SV540 الرياض→الدوحة: تظهر واصلة في 5 و7 و9 ديسمبر، وملغاة في 8 و13 ديسمبر"
    },
-   "url": "https://us.trip.com/flights/status-sv540/"
+   "url": "https://www.trip.com/flights/status-sv540/"
   },
   {
    "n": 23,
@@ -1193,9 +1201,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 03:38경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 03:38 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:38 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 04:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 04:40 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:40 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1204,7 +1212,7 @@
     "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
     "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en-sg/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en/travel-alerts.html?CID=SMALL0678502232000000001105"
   },
   {
    "name": {
@@ -1605,6 +1613,70 @@
     "ar": "نُشر الاثنين 21 ديسمبر: أعلن الدفاع المدني السعودي على منصة X إصدار إنذار طارئ للرياض والمنطقة المحيطة بها عبر المنصة الوطنية للإنذار المبكر، ثم أعلن زوال الخطر. ولم يحدد طبيعة التهديد. دون ذكر المطارات."
    },
    "url": "https://www.aa.com.tr/en/middle-east/saudi-arabia-issues-emergency-alert-for-capital-riyadh-surrounding-region/4165458"
+  },
+  {
+   "n": 51,
+   "name": {
+    "ko": "Flightradar24 (SV540)",
+    "en": "Flightradar24 (SV540)",
+    "ar": "Flightradar24 (SV540)"
+   },
+   "date": "2026-12-19",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "SV540 리야드→도하: 12/12, 12/14, 12/16~12/18 착륙 표시",
+    "en": "SV540 Riyadh→Doha: shown as landed on 12, 14 and 16–18 Dec",
+    "ar": "SV540 الرياض→الدوحة: تظهر هابطة في 12 و14 و16–18 ديسمبر"
+   },
+   "url": "https://www.flightradar24.com/data/flights/sv540"
+  },
+  {
+   "n": 52,
+   "name": {
+    "ko": "Flightradar24 (QR1155)",
+    "en": "Flightradar24 (QR1155)",
+    "ar": "Flightradar24 (QR1155)"
+   },
+   "date": "2026-12-19",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "QR1155 담맘→도하: 12/12~12/18 매일 착륙 표시",
+    "en": "QR1155 Dammam→Doha: shown as landed every day 12–18 Dec",
+    "ar": "QR1155 الدمام→الدوحة: تظهر هابطة يوميًا من 12 إلى 18 ديسمبر"
+   },
+   "url": "https://www.flightradar24.com/data/flights/qr1155"
+  },
+  {
+   "n": 53,
+   "name": {
+    "ko": "Flightradar24 (QR1195)",
+    "en": "Flightradar24 (QR1195)",
+    "ar": "Flightradar24 (QR1195)"
+   },
+   "date": "2026-12-21",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "QR1195 카심→도하: 12/14~12/20 매일 착륙 표시 (공식 일정 일·금과 엇갈림)",
+    "en": "QR1195 Qassim→Doha: shown as landed every day 14–20 Dec (conflicts with the official Sun/Fri schedule)",
+    "ar": "QR1195 القصيم→الدوحة: تظهر هابطة يوميًا من 14 إلى 20 ديسمبر (يتعارض مع الجدول الرسمي: الأحد والجمعة)"
+   },
+   "url": "https://www.flightradar24.com/data/flights/qr1195"
+  },
+  {
+   "n": 54,
+   "name": {
+    "ko": "Flightradar24 (QR1203)",
+    "en": "Flightradar24 (QR1203)",
+    "ar": "Flightradar24 (QR1203)"
+   },
+   "date": "2026-12-21",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "QR1203 알울라→도하: 12/16, 12/20 착륙 표시 (기체 A7-AHB 기록)",
+    "en": "QR1203 AlUla→Doha: shown as landed on 16 and 20 Dec (aircraft A7-AHB history)",
+    "ar": "QR1203 العُلا→الدوحة: تظهر هابطة في 16 و20 ديسمبر (سجل الطائرة A7-AHB)"
+   },
+   "url": "https://www.flightradar24.com/data/aircraft/a7-ahb"
   }
  ]
 }

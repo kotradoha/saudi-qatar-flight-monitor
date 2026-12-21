@@ -99,6 +99,89 @@
  ],
  "cards": [
   {
+   "cls": "closed",
+   "city": {
+    "ko": "리야드",
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "iata": "RUH",
+   "verdict": {
+    "ko": "직항 불안정",
+    "en": "Direct flights unstable",
+    "ar": "الرحلات المباشرة غير مستقرة"
+   },
+   "carriers": {
+    "ko": "카타르항공 12/1 이후 확인된 운항 기록 없음 · 사우디아 불규칙 · 플라이나스 미확인",
+    "en": "Qatar Airways no confirmed operating records since 1 Dec · Saudia irregular · flynas not confirmed",
+    "ar": "الخطوط الجوية القطرية: لا سجلات تسيير مؤكدة منذ 1 ديسمبر · الخطوط السعودية: غير منتظمة · طيران ناس: غير مؤكد"
+   },
+   "times": {
+    "ko": "SV540 12:40 → 14:00 (예정)",
+    "en": "SV540 12:40 → 14:00 (scheduled)",
+    "ar": "SV540 المغادرة 12:40 والوصول 14:00 (حسب الجدول)"
+   },
+   "note": {
+    "ko": "편별 기록은 항공편 추적 사이트 기준(일부 1곳 기준, 공식 발표 아님). 공항은 10/25부터 국내선과 국적 항공사 일부 국제선에 한해 부분 재개한다고 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장). 리야드 지역 요격(12/19)과 비상경보(12/21, 이후 해제)가 이어짐. 대안은 육로 또는 국내선으로 제다 이동.",
+    "en": "Flight records are according to flight-tracking sites (partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct for domestic flights and some international flights by Saudi carriers (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim). Interceptions (19 Dec) and emergency alerts (21 Dec, later lifted) continue in the Riyadh region. Alternatives: travel by road, or take a domestic flight to Jeddah.",
+    "ar": "سجلات الرحلات وفق مواقع تتبّع الرحلات (وبعضها وفق موقع واحد، وليست إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر للرحلات الداخلية وبعض الرحلات الدولية لشركات الطيران السعودية (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي). وتتواصل في منطقة الرياض عمليات الاعتراض (19 ديسمبر) والإنذارات الطارئة (21 ديسمبر، رُفعت لاحقًا). البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
+   },
+   "refs": [
+    7,
+    10,
+    11,
+    12,
+    18,
+    22,
+    25,
+    26,
+    27,
+    42,
+    50
+   ]
+  },
+  {
+   "cls": "part",
+   "city": {
+    "ko": "담맘",
+    "en": "Dammam",
+    "ar": "الدمام"
+   },
+   "iata": "DMM",
+   "verdict": {
+    "ko": "일부 편만 운항",
+    "en": "Some flights only",
+    "ar": "بعض الرحلات فقط"
+   },
+   "carriers": {
+    "ko": "카타르항공 (11/14부터 재개 공지)",
+    "en": "Qatar Airways (resumption from 14 Nov announced)",
+    "ar": "الخطوط الجوية القطرية (أُعلن الاستئناف اعتبارًا من 14 نوفمبر)"
+   },
+   "times": {
+    "ko": "QR1151 11:30 → 12:35 · QR1155 19:00 → 20:05 (예정)",
+    "en": "QR1151 11:30 → 12:35 · QR1155 19:00 → 20:05 (scheduled)",
+    "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
+   },
+   "note": {
+    "ko": "QR1151은 12/20까지 운항 기록, QR1155는 12/19까지 운항 기록이 있으나 12/17 편 기록 없음, QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
+    "en": "QR1151 has operating records up to 20 Dec; QR1155 has operating records up to 19 Dec but none for 17 Dec; QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
+    "ar": "للرحلة QR1151 سجلات تسيير حتى 20 ديسمبر، وللرحلة QR1155 سجلات حتى 19 ديسمبر لكن لا يوجد سجل لرحلة 17 ديسمبر، وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
+   },
+   "refs": [
+    8,
+    9,
+    25,
+    28,
+    29,
+    30,
+    31,
+    39,
+    40,
+    41
+   ]
+  },
+  {
    "cls": "ok",
    "city": {
     "ko": "제다",
@@ -174,47 +257,6 @@
    ]
   },
   {
-   "cls": "part",
-   "city": {
-    "ko": "담맘",
-    "en": "Dammam",
-    "ar": "الدمام"
-   },
-   "iata": "DMM",
-   "verdict": {
-    "ko": "일부 편만 운항",
-    "en": "Some flights only",
-    "ar": "بعض الرحلات فقط"
-   },
-   "carriers": {
-    "ko": "카타르항공 (11/14부터 재개 공지)",
-    "en": "Qatar Airways (resumption from 14 Nov announced)",
-    "ar": "الخطوط الجوية القطرية (أُعلن الاستئناف اعتبارًا من 14 نوفمبر)"
-   },
-   "times": {
-    "ko": "QR1151 11:30 → 12:35 · QR1155 19:00 → 20:05 (예정)",
-    "en": "QR1151 11:30 → 12:35 · QR1155 19:00 → 20:05 (scheduled)",
-    "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
-   },
-   "note": {
-    "ko": "QR1151은 12/20까지 운항 기록, QR1155는 12/19까지 운항 기록이 있으나 12/17 편 기록 없음, QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
-    "en": "QR1151 has operating records up to 20 Dec; QR1155 has operating records up to 19 Dec but none for 17 Dec; QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
-    "ar": "للرحلة QR1151 سجلات تسيير حتى 20 ديسمبر، وللرحلة QR1155 سجلات حتى 19 ديسمبر لكن لا يوجد سجل لرحلة 17 ديسمبر، وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
-   },
-   "refs": [
-    8,
-    9,
-    25,
-    28,
-    29,
-    30,
-    31,
-    39,
-    40,
-    41
-   ]
-  },
-  {
    "cls": "ok",
    "city": {
     "ko": "하일",
@@ -249,81 +291,6 @@
    ]
   },
   {
-   "cls": "ok",
-   "city": {
-    "ko": "알울라",
-    "en": "AlUla",
-    "ar": "العُلا"
-   },
-   "iata": "ULH",
-   "verdict": {
-    "ko": "이용 가능 (주 2~3회)",
-    "en": "Flights available (2–3 a week)",
-    "ar": "الرحلات متاحة (2–3 رحلات أسبوعيًا)"
-   },
-   "carriers": {
-    "ko": "카타르항공 금·일 (수요일 추가편 운항 기록)",
-    "en": "Qatar Airways Fri · Sun (extra Wednesday flights recorded)",
-    "ar": "الخطوط الجوية القطرية الجمعة · الأحد (سُجّلت رحلات إضافية أيام الأربعاء)"
-   },
-   "times": {
-    "ko": "QR1203 11:30 → 13:40 (예정)",
-    "en": "QR1203 11:30 → 13:40 (scheduled)",
-    "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
-   },
-   "note": {
-    "ko": "12/18까지 운항 기록(항공편 추적 사이트 기준, 최근 편은 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Operating records up to 18 Dec (according to flight-tracking sites, recent flights based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سجلات تسيير حتى 18 ديسمبر (وفق مواقع تتبّع الرحلات، والرحلات الأخيرة وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
-   },
-   "refs": [
-    20,
-    25
-   ]
-  },
-  {
-   "cls": "closed",
-   "city": {
-    "ko": "리야드",
-    "en": "Riyadh",
-    "ar": "الرياض"
-   },
-   "iata": "RUH",
-   "verdict": {
-    "ko": "직항 불안정",
-    "en": "Direct flights unstable",
-    "ar": "الرحلات المباشرة غير مستقرة"
-   },
-   "carriers": {
-    "ko": "카타르항공 12/1 이후 확인된 운항 기록 없음 · 사우디아 불규칙 · 플라이나스 미확인",
-    "en": "Qatar Airways no confirmed operating records since 1 Dec · Saudia irregular · flynas not confirmed",
-    "ar": "الخطوط الجوية القطرية: لا سجلات تسيير مؤكدة منذ 1 ديسمبر · الخطوط السعودية: غير منتظمة · طيران ناس: غير مؤكد"
-   },
-   "times": {
-    "ko": "SV540 12:40 → 14:00 (예정)",
-    "en": "SV540 12:40 → 14:00 (scheduled)",
-    "ar": "SV540 المغادرة 12:40 والوصول 14:00 (حسب الجدول)"
-   },
-   "note": {
-    "ko": "편별 기록은 항공편 추적 사이트 기준(일부 1곳 기준, 공식 발표 아님). 공항은 10/25부터 국내선과 국적 항공사 일부 국제선에 한해 부분 재개한다고 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장). 리야드 지역 요격(12/19)과 비상경보(12/21, 이후 해제)가 이어짐. 대안은 육로 또는 국내선으로 제다 이동.",
-    "en": "Flight records are according to flight-tracking sites (partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct for domestic flights and some international flights by Saudi carriers (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim). Interceptions (19 Dec) and emergency alerts (21 Dec, later lifted) continue in the Riyadh region. Alternatives: travel by road, or take a domestic flight to Jeddah.",
-    "ar": "سجلات الرحلات وفق مواقع تتبّع الرحلات (وبعضها وفق موقع واحد، وليست إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر للرحلات الداخلية وبعض الرحلات الدولية لشركات الطيران السعودية (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي). وتتواصل في منطقة الرياض عمليات الاعتراض (19 ديسمبر) والإنذارات الطارئة (21 ديسمبر، رُفعت لاحقًا). البدائل: السفر برًّا، أو التوجّه إلى جدة على متن رحلة داخلية."
-   },
-   "refs": [
-    7,
-    10,
-    11,
-    12,
-    18,
-    22,
-    25,
-    26,
-    27,
-    42,
-    50
-   ]
-  },
-  {
    "cls": "cx",
    "city": {
     "ko": "아브하",
@@ -355,6 +322,39 @@
     25,
     48,
     49
+   ]
+  },
+  {
+   "cls": "ok",
+   "city": {
+    "ko": "알울라",
+    "en": "AlUla",
+    "ar": "العُلا"
+   },
+   "iata": "ULH",
+   "verdict": {
+    "ko": "이용 가능 (주 2~3회)",
+    "en": "Flights available (2–3 a week)",
+    "ar": "الرحلات متاحة (2–3 رحلات أسبوعيًا)"
+   },
+   "carriers": {
+    "ko": "카타르항공 금·일 (수요일 추가편 운항 기록)",
+    "en": "Qatar Airways Fri · Sun (extra Wednesday flights recorded)",
+    "ar": "الخطوط الجوية القطرية الجمعة · الأحد (سُجّلت رحلات إضافية أيام الأربعاء)"
+   },
+   "times": {
+    "ko": "QR1203 11:30 → 13:40 (예정)",
+    "en": "QR1203 11:30 → 13:40 (scheduled)",
+    "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
+   },
+   "note": {
+    "ko": "12/18까지 운항 기록(항공편 추적 사이트 기준, 최근 편은 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Operating records up to 18 Dec (according to flight-tracking sites, recent flights based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سجلات تسيير حتى 18 ديسمبر (وفق مواقع تتبّع الرحلات، والرحلات الأخيرة وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+   },
+   "refs": [
+    20,
+    25
    ]
   }
  ],

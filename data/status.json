@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:43:00+03:00",
+ "updated_at": "2026-12-21T21:38:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
@@ -1039,12 +1039,12 @@
     "en": "Aviability (QR1183)",
     "ar": "Aviability (QR1183)"
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1183 제다→도하: 11/24~12/20 매일 도착 표시 (12/10~12/14는 1곳 기준)",
-    "en": "QR1183 Jeddah→Doha: shown as arrived every day 24 Nov–20 Dec (10–14 Dec based on one site)",
-    "ar": "QR1183 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 20 ديسمبر (من 10 إلى 14 ديسمبر وفق موقع واحد)"
+    "ko": "QR1183 제다→도하: 11/24~12/21 매일 도착 표시 (12/10~12/14는 1곳 기준)",
+    "en": "QR1183 Jeddah→Doha: shown as arrived every day 24 Nov–21 Dec (10–14 Dec based on one site)",
+    "ar": "QR1183 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 21 ديسمبر (من 10 إلى 14 ديسمبر وفق موقع واحد)"
    },
    "url": "https://aviability.com/en/flight/qr1183-qatar-airways"
   },
@@ -1211,9 +1211,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 20:38경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 20:38 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 20:38 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 21:37경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 21:37 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 21:37 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1443,9 +1443,9 @@
     "ar": "Planefinder (QR1155)"
    },
    "what": {
-    "ko": "QR1155 담맘→도하: 12/1~12/16, 12/18~12/20 실제 출발·도착 시각 표시 (12/17 편은 목록에 없음)",
-    "en": "QR1155 Dammam→Doha: actual departure and arrival times shown for 1–16 and 18–20 Dec (17 Dec not listed)",
-    "ar": "QR1155 الدمام→الدوحة: تظهر أوقات المغادرة والوصول الفعلية لأيام 1–16 و18–20 ديسمبر (رحلة 17 ديسمبر غير مدرجة)"
+    "ko": "QR1155 담맘→도하: 12/1~12/16, 12/18~12/20 실제 출발·도착 시각 표시 (12/17 편은 목록에 없음), 12/21 편은 19:37 저장본에서 운항 중",
+    "en": "QR1155 Dammam→Doha: actual departure and arrival times shown for 1–16 and 18–20 Dec (17 Dec not listed); 21 Dec flight was in the air in a copy saved at 19:37",
+    "ar": "QR1155 الدمام→الدوحة: تظهر أوقات المغادرة والوصول الفعلية لأيام 1–16 و18–20 ديسمبر (رحلة 17 ديسمبر غير مدرجة)، ورحلة 21 ديسمبر كانت في الجو وفق نسخة محفوظة الساعة 19:37"
    }
   },
   {

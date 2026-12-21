@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-21T12:39:00+03:00",
+ "updated_at": "2026-12-21T13:44:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
    "text": {
-    "ko": "<b>12/21(월) 지잔 산업항 부두 피격</b>: 사상자 없음(아랍뉴스 보도), 피해 규모 미발표 (연합군 발표, 공항 영향 보도 없음)",
-    "en": "<b>21 Dec (Mon) Jazan industrial port pier attacked</b>: no casualties (Arab News report), extent of damage not announced (coalition statement; no reported airport impact)",
-    "ar": "<b>21 ديسمبر (الاثنين) هجوم على رصيف الميناء الصناعي في جازان</b>: لا قتلى ولا جرحى (وفق عرب نيوز)، ولم يُعلن حجم الأضرار (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
+    "ko": "<b>12/20(일) 지잔 산업항 부두 피격</b>: 1명 사망·2명 부상, 화재는 진압 (사우디 에너지부 발표, 공항 영향 보도 없음)",
+    "en": "<b>20 Dec (Sun) Jazan industrial port pier attacked</b>: one killed, two injured; fire brought under control (Saudi Energy Ministry; no reported airport impact)",
+    "ar": "<b>20 ديسمبر (الأحد) هجوم على رصيف الميناء الصناعي في جازان</b>: قتيل وجريحان، وتمت السيطرة على الحريق (وزارة الطاقة السعودية؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
     48,
@@ -89,17 +89,19 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/9 리야드 킹덤센터 타워가 피격돼 13명이 다쳤고(사우디 민방위청 발표), 12/19에도 리야드 지역을 향한 미사일·드론이 요격됐습니다(연합군 발표). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 9 Dec the Kingdom Centre tower in Riyadh was hit and 13 people were injured (per Saudi Civil Defense), and on 19 Dec a missile and a drone heading for the Riyadh region were intercepted (per the coalition). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 9 ديسمبر أُصيب برج مركز المملكة في الرياض وجُرح 13 شخصًا (وفق الدفاع المدني السعودي)، وفي 19 ديسمبر اعتُرض صاروخ وطائرة مسيّرة كانا متجهين إلى منطقة الرياض (وفق التحالف). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/9 리야드 킹덤센터 타워가 피격돼 13명이 다쳤고(사우디 민방위청 발표), 12/20에는 지잔 산업항이 피격돼 1명이 숨지고 2명이 다쳤습니다(사우디 에너지부 발표). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 9 Dec the Kingdom Centre tower in Riyadh was hit and 13 people were injured (per Saudi Civil Defense), and on 20 Dec Jazan industrial port was hit, killing one person and injuring two (per the Saudi Energy Ministry). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 9 ديسمبر أُصيب برج مركز المملكة في الرياض وجُرح 13 شخصًا (وفق الدفاع المدني السعودي)، وفي 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     33,
     34,
     35,
-    42,
     43,
-    44
+    44,
+    48,
+    49,
+    55
    ]
   }
  ],
@@ -324,14 +326,15 @@
     "ar": "لم يُعلن موعد للاستئناف"
    },
    "note": {
-    "ko": "인근 지잔에서 산업항 부두가 피격됨(연합군 12/21 발표). 공항 영향 보도 없음.",
-    "en": "In nearby Jazan, an industrial port pier was attacked (coalition statement, 21 Dec). No reported airport impact.",
-    "ar": "في جازان المجاورة تعرّض رصيف الميناء الصناعي لهجوم (بيان التحالف، 21 ديسمبر). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "인근 지잔의 산업항 부두가 12/20 피격됨(사우디 에너지부 발표). 공항 영향 보도 없음.",
+    "en": "In nearby Jazan, an industrial port pier was hit on 20 Dec (Saudi Energy Ministry). No reported airport impact.",
+    "ar": "في جازان المجاورة تعرّض رصيف الميناء الصناعي لهجوم في 20 ديسمبر (وزارة الطاقة السعودية). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     25,
     48,
-    49
+    49,
+    55
    ]
   },
   {
@@ -684,9 +687,9 @@
     "ar": "القصيم (بريدة)"
    },
    "note": {
-    "ko": "10/25 재개 예정(9/1 공식 발표). 12/4~12/20 매일 운항 기록(추적 사이트 기준, 일부 1곳 기준)이 있으나 공식 일정(일·금)과 달라 공식 재개 여부는 확인되지 않음",
-    "en": "Resumption was planned for 25 Oct (official announcement, 1 Sep). There are records of operating every day 4–20 Dec (flight-tracking sites, partly based on one site), but these differ from the official schedule (Sun, Fri), so official resumption is not confirmed",
-    "ar": "كان الاستئناف مقررًا في 25 أكتوبر (إعلان رسمي في 1 سبتمبر). وسُجّل تسيير رحلات يوميًا من 4 إلى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد)، لكنها تختلف عن الجدول الرسمي (الأحد والجمعة)، ولم يتأكّد الاستئناف رسميًا"
+    "ko": "10/25 재개 예정(9/1 공식 발표). 12/4~12/21 매일 운항 기록(추적 사이트 기준, 일부 1곳 기준)이 있으나 공식 일정(일·금)과 달라 공식 재개 여부는 확인되지 않음",
+    "en": "Resumption was planned for 25 Oct (official announcement, 1 Sep). There are records of operating every day 4–21 Dec (flight-tracking sites, partly based on one site), but these differ from the official schedule (Sun, Fri), so official resumption is not confirmed",
+    "ar": "كان الاستئناف مقررًا في 25 أكتوبر (إعلان رسمي في 1 سبتمبر). وسُجّل تسيير رحلات يوميًا من 4 إلى 21 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد)، لكنها تختلف عن الجدول الرسمي (الأحد والجمعة)، ولم يتأكّد الاستئناف رسميًا"
    },
    "refs": [
     13,
@@ -748,14 +751,15 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 산업항 부두 피격(연합군 12/21 발표)",
-    "en": "No route · airport closed until 15 Oct; whether it has operated since is unconfirmed · industrial port pier attacked (coalition statement, 21 Dec)",
-    "ar": "لا يوجد خط · المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · هجوم على رصيف الميناء الصناعي (بيان التحالف، 21 ديسمبر)"
+    "ko": "노선 없음 · 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 12/20 산업항 피격, 1명 사망(사우디 에너지부 발표)",
+    "en": "No route · airport closed until 15 Oct; whether it has operated since is unconfirmed · industrial port attacked on 20 Dec, one killed (Saudi Energy Ministry)",
+    "ar": "لا يوجد خط · المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · هجوم على الميناء الصناعي في 20 ديسمبر أسفر عن قتيل (وزارة الطاقة السعودية)"
    },
    "refs": [
     2,
     48,
-    49
+    49,
+    55
    ]
   },
   {
@@ -1067,12 +1071,12 @@
     "en": "Aviability (QR1195)",
     "ar": "Aviability (QR1195)"
    },
-   "date": "2026-12-13",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1195 카심→도하: 12/7~12/13 매일 도착 표시 (공식 일정 일·금과 엇갈림)",
-    "en": "QR1195 Qassim→Doha: shown as arrived every day 7–13 Dec (conflicts with the official Sun/Fri schedule)",
-    "ar": "QR1195 القصيم→الدوحة: تظهر واصلة يوميًا من 7 إلى 13 ديسمبر (يتعارض مع الجدول الرسمي: الأحد والجمعة)"
+    "ko": "QR1195 카심→도하: 12/7~12/13, 12/17~12/21 매일 도착 표시 (공식 일정 일·금과 엇갈림)",
+    "en": "QR1195 Qassim→Doha: shown as arrived every day 7–13 and 17–21 Dec (conflicts with the official Sun/Fri schedule)",
+    "ar": "QR1195 القصيم→الدوحة: تظهر واصلة يوميًا من 7 إلى 13 ومن 17 إلى 21 ديسمبر (يتعارض مع الجدول الرسمي: الأحد والجمعة)"
    },
    "url": "https://aviability.com/en/flight/qr1195-qatar-airways"
   },
@@ -1195,21 +1199,21 @@
     "en": "Aviability (QR1175)",
     "ar": "Aviability (QR1175)"
    },
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 11/24~12/20 매일 도착 표시",
-    "en": "QR1175 Madinah→Doha: shown as arrived every day 24 Nov–20 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 20 ديسمبر"
+    "ko": "QR1175 메디나→도하: 11/24~12/21 매일 도착 표시",
+    "en": "QR1175 Madinah→Doha: shown as arrived every day 24 Nov–21 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 21 ديسمبر"
    },
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 12:38경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 12:38 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 12:38 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 13:38경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 13:38 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 13:38 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1575,34 +1579,34 @@
   {
    "n": 48,
    "name": {
-    "ko": "로이터 (Reuters, Yahoo News 게재, 12/20 23:00 UTC) — 연합군, 후티가 지잔 산업항 부두 공격",
-    "en": "Reuters (via Yahoo News, 23:00 UTC, 20 Dec) — Coalition says Houthis attacked pier at Jazan City industrial port",
-    "ar": "رويترز (عبر Yahoo News، 23:00 بتوقيت UTC، 20 ديسمبر) — التحالف: الحوثيون هاجموا رصيفًا في ميناء جازان الصناعي"
+    "ko": "더 내셔널 (The National, 12/21) — 지잔 항 피격으로 필리핀인 근로자 1명 사망·2명 부상",
+    "en": "The National (21 Dec) — Filipino worker killed, two others injured in attack on Jazan port",
+    "ar": "ذا ناشيونال (21 ديسمبر) — مقتل عامل فلبيني وإصابة اثنين آخرين في هجوم على ميناء جازان"
    },
    "date": "2026-12-21",
    "kind": "언론 보도",
    "what": {
-    "ko": "12/20 23:00 UTC(도하 12/21 02:00) 게재: 사우디 주도 연합군이 월요일(12/21) 후티가 지잔 기초·가공산업도시 항만의 부두를 공격했다고 발표. 피해·사상자·공항 언급 없음.",
-    "en": "Published 23:00 UTC on 20 Dec (02:00 on 21 Dec in Doha): the Saudi-led coalition said on Monday (21 Dec) that the Houthis had attacked a pier at the port of Jazan City for Primary and Downstream Industries. No mention of damage, casualties or airports.",
-    "ar": "نُشر الساعة 23:00 بتوقيت UTC يوم 20 ديسمبر (02:00 يوم 21 ديسمبر بتوقيت الدوحة): أعلن التحالف بقيادة السعودية يوم الاثنين (21 ديسمبر) أن الحوثيين هاجموا رصيفًا في ميناء مدينة جازان للصناعات الأساسية والتحويلية. دون ذكر أضرار أو إصابات أو مطارات."
+    "ko": "12/21 09:36 UTC 갱신: 사우디 에너지부가 지잔 항의 부두에 발사체가 맞아 필리핀인 근로자 1명이 숨지고 2명이 다쳤다고 발표. 작은 화재는 진압됐고 운영에는 영향이 없었다고 밝힘. 공항 언급 없음.",
+    "en": "Updated 09:36 UTC on 21 Dec: the Saudi Energy Ministry said a projectile hit a berth at Jazan port, killing one Filipino worker and injuring two others. It said a limited fire was brought under control and operations were not affected. No mention of airports.",
+    "ar": "حُدّث الساعة 09:36 بتوقيت UTC يوم 21 ديسمبر: أعلنت وزارة الطاقة السعودية أن مقذوفًا أصاب رصيفًا في ميناء جازان، ما أدى إلى مقتل عامل فلبيني وإصابة اثنين آخرين. وذكرت أن حريقًا محدودًا تمت السيطرة عليه وأن العمليات لم تتأثر. دون ذكر المطارات."
    },
-   "url": "https://www.yahoo.com/news/world/articles/saudi-led-coalition-says-houthis-230052745.html"
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
   },
   {
    "n": 49,
    "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 12/21) — 연합군, 후티가 지잔 항만 시설 공격",
-    "en": "Anadolu Agency (21 Dec) — Coalition: Houthis attack port facility in Jazan province",
-    "ar": "وكالة الأناضول (21 ديسمبر) — التحالف: الحوثيون يهاجمون منشأة ميناء في منطقة جازان"
+    "ko": "아샤르크 알아우사트 아랍어판 (Asharq Al-Awsat, 12/21) — 지잔 항 피격, 1명 사망·2명 부상",
+    "en": "Asharq Al-Awsat Arabic (21 Dec) — Jazan port attack kills one worker, injures two",
+    "ar": "الشرق الأوسط (21 ديسمبر) — استهداف ميناء جازان يودي بحياة عامل ويصيب اثنين"
    },
    "date": "2026-12-21",
    "kind": "언론 보도",
    "what": {
-    "ko": "12/21(월) 게재: 연합군이 월요일 새벽 후티가 지잔 기초·가공산업도시 항만의 해상 부두를 공격했다고 발표하고 대응하겠다고 밝힘. 사상자·피해에 대한 즉각적인 세부 내용 없음. 공항 언급 없음.",
-    "en": "Published Mon 21 Dec: the coalition said early on Monday that the Houthis had attacked a marine pier at the port of Jazan City for Primary and Downstream Industries, and that it would respond. No immediate details of casualties or damage. No mention of airports.",
-    "ar": "نُشر الاثنين 21 ديسمبر: أعلن التحالف في وقت مبكر من يوم الاثنين أن الحوثيين هاجموا رصيفًا بحريًا في ميناء مدينة جازان للصناعات الأساسية والتحويلية، وقال إنه سيرد. لا تفاصيل فورية عن إصابات أو أضرار. دون ذكر المطارات."
+    "ko": "12/21 07:40 게재(08:57 갱신, 시간대 미기재): 일요일(12/20) 지잔 항이 공격받아 근로자 1명이 숨지고 2명이 다쳤으며, 화재는 진압됐고 운영에는 영향이 없었다는 에너지부의 12/21 발표를 보도. 공항 언급 없음.",
+    "en": "Published 07:40 on 21 Dec (updated 08:57, time zone not stated): reports the Energy Ministry’s 21 Dec statement that Jazan port was attacked on Sunday (20 Dec), with one worker killed and two injured, the fire controlled and operations unaffected. No mention of airports.",
+    "ar": "نُشر الساعة 07:40 يوم 21 ديسمبر (حُدّث 08:57، دون ذكر المنطقة الزمنية): ينقل بيان وزارة الطاقة الصادر في 21 ديسمبر عن استهداف ميناء جازان يوم الأحد (20 ديسمبر)، ما أدى إلى مقتل عامل وإصابة اثنين، مع السيطرة على الحريق وعدم تأثر العمليات. دون ذكر المطارات."
    },
-   "url": "https://www.aa.com.tr/en/asia-pacific/houthis-attack-port-facility-in-saudi-arabia-s-jazan-province-coalition/4165451"
+   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355101-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%8D-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D9%85%D9%84-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
   },
   {
    "n": 50,
@@ -1687,18 +1691,18 @@
   {
    "n": 55,
    "name": {
-    "ko": "아랍뉴스 (Arab News, 12/21) — 연합군, 후티가 지잔 항 부두 공격",
-    "en": "Arab News (21 Dec) — Coalition: Houthis attack pier at Jazan port",
-    "ar": "عرب نيوز (21 ديسمبر) — التحالف: الحوثيون يهاجمون رصيفًا في ميناء جازان"
+    "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
+    "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
+    "ar": "عرب نيوز (21 ديسمبر) — قتيل وجريحان في هجوم حوثي على ميناء جازان"
    },
    "date": "2026-12-21",
    "kind": "언론 보도",
    "what": {
-    "ko": "12/21 02:38(리야드 시각) 게재: 연합군이 후티가 지잔 기초·가공산업도시 항만의 부두를 공격했다고 발표. 이번 공격과 지난달 유사 공격 모두 사망·부상자가 없었다고 보도(발표 주체 미기재). 피해 규모와 공항 영향 언급 없음.",
-    "en": "Published 02:38 on 21 Dec (Riyadh time): the coalition said the Houthis had attacked a pier at the port of Jazan City for Primary and Downstream Industries. Reports no deaths or injuries in this attack or a similar one last month (source of this not stated). No mention of the extent of damage or airport impact.",
-    "ar": "نُشر الساعة 02:38 يوم 21 ديسمبر (بتوقيت الرياض): أعلن التحالف أن الحوثيين هاجموا رصيفًا في ميناء مدينة جازان للصناعات الأساسية والتحويلية. وذكر التقرير عدم وقوع قتلى أو جرحى في هذا الهجوم ولا في هجوم مماثل الشهر الماضي (دون ذكر مصدر ذلك). دون ذكر حجم الأضرار أو أي تأثير على المطارات."
+    "ko": "12/21 02:38 게재, 12:35 갱신(리야드 시각): 일요일(12/20) 지잔 기초·가공산업도시 항만의 부두에 발사체가 맞아 필리핀인 근로자 1명이 숨지고 2명이 다쳤다고 보도(사우디 에너지부 소식통). 연합군은 후티의 공격이라고 발표. 공항 영향 언급 없음.",
+    "en": "Published 02:38 and updated 12:35 on 21 Dec (Riyadh time): a projectile hit a pier at the port of Jazan City for Primary and Downstream Industries on Sunday (20 Dec), killing one Filipino worker and injuring two others (Saudi Energy Ministry source). The coalition said it was a Houthi attack. No mention of airport impact.",
+    "ar": "نُشر الساعة 02:38 وحُدّث الساعة 12:35 يوم 21 ديسمبر (بتوقيت الرياض): أصاب مقذوف رصيفًا في ميناء مدينة جازان للصناعات الأساسية والتحويلية يوم الأحد (20 ديسمبر)، ما أدى إلى مقتل عامل فلبيني وإصابة اثنين آخرين (مصدر في وزارة الطاقة السعودية). وأعلن التحالف أن الهجوم حوثي. دون ذكر أي تأثير على المطارات."
    },
-   "url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215"
+   "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
   },
   {
    "n": 56,

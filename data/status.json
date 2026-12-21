@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:38:00+03:00",
+ "updated_at": "2026-12-21T23:40:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
@@ -9,9 +9,9 @@
     "ar": "<b>20 ديسمبر (الأحد) هجوم على رصيف الميناء الصناعي في جازان</b>: قتيل وجريحان، وتمت السيطرة على الحريق (وزارة الطاقة السعودية؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
+    47,
     48,
-    49,
-    55
+    54
    ]
   },
   {
@@ -21,8 +21,8 @@
     "ar": "<b>20 ديسمبر (الأحد) هجوم بطائرة مسيّرة على شركة غاز في جدة</b>: لم يُعلن عن أضرار أو قتلى أو جرحى (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
-    45,
-    46
+    44,
+    45
    ]
   },
   {
@@ -49,9 +49,9 @@
     19,
     23,
     24,
-    32,
-    37,
-    57
+    31,
+    36,
+    55
    ]
   },
   {
@@ -63,13 +63,13 @@
    "refs": [
     22,
     28,
-    31,
-    39,
+    30,
+    38,
+    50,
     51,
-    52,
-    58,
-    59,
-    60
+    56,
+    57,
+    58
    ]
   },
   {
@@ -90,14 +90,14 @@
     "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 9 ديسمبر أُصيب برج مركز المملكة في الرياض وجُرح 13 شخصًا (وفق الدفاع المدني السعودي)، وفي 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
+    32,
     33,
     34,
-    35,
+    42,
     43,
-    44,
+    47,
     48,
-    49,
-    55
+    54
    ]
   }
  ],
@@ -138,12 +138,12 @@
     25,
     26,
     27,
-    42,
+    41,
+    49,
     50,
-    51,
-    58,
-    59,
-    60
+    56,
+    57,
+    58
    ]
   },
   {
@@ -181,12 +181,10 @@
     28,
     29,
     30,
-    31,
+    38,
     39,
     40,
-    41,
-    52,
-    56
+    51
    ]
   },
   {
@@ -213,22 +211,23 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/21 매일, 사우디아 SV542는 12/16·12/20 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 21 Dec, and Saudia SV542 on 16 and 20 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 21 ديسمبر، ورحلة الخطوط السعودية SV542 في 16 و20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~12/21 매일, 사우디아 SV542는 12/20·12/21 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 21 Dec, and Saudia SV542 on 20 and 21 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 21 ديسمبر، ورحلة الخطوط السعودية SV542 في 20 و21 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
+    1,
     6,
     14,
     17,
     19,
     23,
     25,
-    32,
+    31,
+    44,
     45,
     46,
-    47,
-    57
+    55
    ]
   },
   {
@@ -262,7 +261,7 @@
    "refs": [
     24,
     25,
-    37
+    36
    ]
   },
   {
@@ -296,7 +295,7 @@
    "refs": [
     21,
     25,
-    38
+    37
    ]
   },
   {
@@ -329,9 +328,9 @@
    },
    "refs": [
     25,
+    47,
     48,
-    49,
-    55
+    54
    ]
   },
   {
@@ -365,7 +364,7 @@
    "refs": [
     20,
     25,
-    54
+    53
    ]
   }
  ],
@@ -398,9 +397,9 @@
    "refs": [
     25,
     27,
-    58,
-    59,
-    60
+    56,
+    57,
+    58
    ]
   },
   {
@@ -431,7 +430,7 @@
    "refs": [
     18,
     22,
-    51
+    50
    ]
   },
   {
@@ -492,7 +491,7 @@
    "refs": [
     6,
     14,
-    32
+    31
    ]
   },
   {
@@ -508,7 +507,7 @@
     "ar": "الخطوط السعودية"
    },
    "status": [
-    "미정",
+    "운항",
     "미정",
     "미정",
     "미정",
@@ -553,7 +552,7 @@
    "refs": [
     24,
     25,
-    37
+    36
    ]
   },
   {
@@ -584,8 +583,8 @@
    "refs": [
     25,
     28,
-    30,
-    39
+    29,
+    38
    ]
   },
   {
@@ -646,7 +645,7 @@
    "refs": [
     20,
     25,
-    54
+    53
    ]
   },
   {
@@ -695,7 +694,7 @@
     13,
     15,
     16,
-    53
+    52
    ]
   },
   {
@@ -757,9 +756,9 @@
    },
    "refs": [
     2,
+    47,
     48,
-    49,
-    55
+    54
    ]
   },
   {
@@ -819,7 +818,7 @@
     "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 16 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
    },
    "refs": [
-    36
+    35
    ]
   }
  ],
@@ -827,18 +826,18 @@
   {
    "n": 1,
    "name": {
-    "ko": "Aviability (SV543)",
-    "en": "Aviability (SV543)",
-    "ar": "Aviability (SV543)"
+    "ko": "Flightradar24 (SV542)",
+    "en": "Flightradar24 (SV542)",
+    "ar": "Flightradar24 (SV542)"
    },
    "date": "2026-12-21",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV543 도하→제다: 12/7, 12/9, 12/16, 12/20 도착 표시, 12/21 편은 확인 당시 예정. 주 4회 운항으로 안내(요일 미기재)",
-    "en": "SV543 Doha→Jeddah: shown as arrived on 7, 9, 16 and 20 Dec; the 21 Dec flight was scheduled when checked. Listed as four days a week (days not stated)",
-    "ar": "SV543 الدوحة→جدة: تظهر واصلة في 7 و9 و16 و20 ديسمبر، وكانت رحلة 21 ديسمبر مجدولة وقت التحقق. ومدرجة أربعة أيام أسبوعيًا (دون ذكر الأيام)"
+    "ko": "SV542 제다→도하: 12/14, 12/16, 12/20, 12/21 착륙 표시, 12/22·12/23·12/27·12/28 편은 확인 당시 예정",
+    "en": "SV542 Jeddah→Doha: shown as landed on 14, 16, 20 and 21 Dec; the 22, 23, 27 and 28 Dec flights were scheduled when checked",
+    "ar": "SV542 جدة→الدوحة: تظهر هابطة في 14 و16 و20 و21 ديسمبر، وكانت رحلات 22 و23 و27 و28 ديسمبر مجدولة وقت التحقق"
    },
-   "url": "https://aviability.com/en/flight/sv543-saudia"
+   "url": "https://www.flightradar24.com/data/flights/sv542"
   },
   {
    "n": 2,
@@ -1211,9 +1210,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 22:37경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 22:37 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 22:37 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 23:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 23:36 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:36 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1275,22 +1274,6 @@
   {
    "n": 29,
    "name": {
-    "ko": "Trip.com (QR1155)",
-    "en": "Trip.com (QR1155)",
-    "ar": "Trip.com (QR1155)"
-   },
-   "date": "2026-12-14",
-   "kind": "항공편 추적",
-   "what": {
-    "ko": "QR1155 담맘→도하: 11/21~12/13 매일 도착 표시, 예정 19:00 → 20:05",
-    "en": "QR1155 Dammam→Doha: shown as arrived every day 21 Nov–13 Dec; scheduled 19:00 → 20:05",
-    "ar": "QR1155 الدمام→الدوحة: تظهر واصلة يوميًا من 21 نوفمبر إلى 13 ديسمبر؛ الموعد المقرر: المغادرة 19:00 والوصول 20:05"
-   },
-   "url": "https://www.trip.com/flights/status-qr1155/"
-  },
-  {
-   "n": 30,
-   "name": {
     "ko": "Trip.com (QR1157)",
     "en": "Trip.com (QR1157)",
     "ar": "Trip.com (QR1157)"
@@ -1305,7 +1288,7 @@
    "url": "https://www.trip.com/flights/status-qr1157/"
   },
   {
-   "n": 31,
+   "n": 30,
    "name": {
     "ko": "Aviability (QR1157)",
     "en": "Aviability (QR1157)",
@@ -1321,7 +1304,7 @@
    "url": "https://aviability.com/en/flight/qr1157-qatar-airways"
   },
   {
-   "n": 32,
+   "n": 31,
    "date": "2026-12-21",
    "kind": "항공편 추적",
    "url": "https://aviability.com/flight-number/flight-qr1185-qatar-airways",
@@ -1337,7 +1320,7 @@
    }
   },
   {
-   "n": 33,
+   "n": 32,
    "date": "2026-12-05",
    "kind": "언론 보도",
    "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
@@ -1353,7 +1336,7 @@
    }
   },
   {
-   "n": 34,
+   "n": 33,
    "date": "2026-12-09",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
@@ -1369,7 +1352,7 @@
    }
   },
   {
-   "n": 35,
+   "n": 34,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/9 게재)",
     "en": "Al Jazeera (published 9 Dec)",
@@ -1385,7 +1368,7 @@
    }
   },
   {
-   "n": 36,
+   "n": 35,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/16)",
     "en": "US Mission to Saudi Arabia security alert (16 Dec)",
@@ -1401,7 +1384,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/"
   },
   {
-   "n": 37,
+   "n": 36,
    "name": {
     "ko": "Planefinder (QR1175)",
     "en": "Planefinder (QR1175)",
@@ -1417,7 +1400,7 @@
    "url": "https://planefinder.net/data/flight/QR1175"
   },
   {
-   "n": 38,
+   "n": 37,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1433,7 +1416,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 39,
+   "n": 38,
    "date": "2026-12-21",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
@@ -1449,7 +1432,7 @@
    }
   },
   {
-   "n": 40,
+   "n": 39,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "name": {
@@ -1465,7 +1448,7 @@
    "url": "https://anewz.tv/region/middle-east/28227/saudi-arabia-intercepts-houthi-missiles-after-jazan-attack/news"
   },
   {
-   "n": 41,
+   "n": 40,
    "date": "2026-12-17",
    "kind": "언론 보도",
    "name": {
@@ -1481,7 +1464,7 @@
    "url": "https://www.defconlevel.com/alert/2026-12-17-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-two-ballistic-missiles-toward-eastern-saudi-arabia"
   },
   {
-   "n": 42,
+   "n": 41,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/19) — 연합군, 리야드 지역 향한 후티 순항미사일·드론 요격",
     "en": "Anadolu Agency (19 Dec) — Coalition intercepts Houthi cruise missile and drone targeting Riyadh region",
@@ -1497,7 +1480,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821"
   },
   {
-   "n": 43,
+   "n": 42,
    "name": {
     "ko": "로이터 (Reuters, Yahoo News 게재, 12/19 19:47 UTC) — 후티, 사우디 항구 위협",
     "en": "Reuters (via Yahoo News, 19 Dec 19:47 UTC) — Houthis threaten Saudi ports",
@@ -1513,7 +1496,7 @@
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
   },
   {
-   "n": 44,
+   "n": 43,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19) — 후티, 제다 등 홍해 연안 사우디 항구 공격 위협",
     "en": "Anadolu Agency (via A News, 19 Dec) — Houthis threaten to target Jeddah and all Saudi Red Sea ports",
@@ -1529,7 +1512,7 @@
    "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast"
   },
   {
-   "n": 45,
+   "n": 44,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Arab News (20 Dec) — Coalition: Houthi drone attacks Jeddah gas company",
@@ -1545,7 +1528,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
   },
   {
-   "n": 46,
+   "n": 45,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Asharq Al-Awsat (20 Dec) — Coalition: Houthi drone attack targets gas company in Jeddah",
@@ -1561,7 +1544,7 @@
    "url": "https://english.aawsat.com/gulf/5354774-coalition-houthi-drone-attack-targets-gas-company-jeddah"
   },
   {
-   "n": 47,
+   "n": 46,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/20) — 후티, 사우디 항구·에너지시설 3곳 공격 주장",
     "en": "Anadolu Agency (20 Dec) — Houthis claim 3 attacks on Saudi ports and energy facilities",
@@ -1577,7 +1560,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
   },
   {
-   "n": 48,
+   "n": 47,
    "name": {
     "ko": "더 내셔널 (The National, 12/21) — 지잔 항 피격으로 필리핀인 근로자 1명 사망·2명 부상",
     "en": "The National (21 Dec) — Filipino worker killed, two others injured in attack on Jazan port",
@@ -1593,7 +1576,7 @@
    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
   },
   {
-   "n": 49,
+   "n": 48,
    "name": {
     "ko": "아샤르크 알아우사트 아랍어판 (Asharq Al-Awsat, 12/21) — 지잔 항 피격, 1명 사망·2명 부상",
     "en": "Asharq Al-Awsat Arabic (21 Dec) — Jazan port attack kills one worker, injures two",
@@ -1609,7 +1592,7 @@
    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355101-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%8D-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D9%85%D9%84-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
   },
   {
-   "n": 50,
+   "n": 49,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/21) — 리야드 지역 비상경보 발령 후 해제",
     "en": "Anadolu Agency (21 Dec) — Emergency alert for Riyadh region, later lifted",
@@ -1625,7 +1608,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-arabia-issues-emergency-alert-for-capital-riyadh-surrounding-region/4165458"
   },
   {
-   "n": 51,
+   "n": 50,
    "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
@@ -1641,7 +1624,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 52,
+   "n": 51,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1657,7 +1640,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 53,
+   "n": 52,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1673,7 +1656,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 54,
+   "n": 53,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1689,7 +1672,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 55,
+   "n": 54,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
     "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
@@ -1705,23 +1688,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
   },
   {
-   "n": 56,
-   "name": {
-    "ko": "Aviability (QR1155)",
-    "en": "Aviability (QR1155)",
-    "ar": "Aviability (QR1155)"
-   },
-   "date": "2026-12-20",
-   "kind": "항공편 추적",
-   "what": {
-    "ko": "QR1155 담맘→도하: 12/20 도착 표시",
-    "en": "QR1155 Dammam→Doha: shown as arrived on 20 Dec",
-    "ar": "QR1155 الدمام→الدوحة: تظهر واصلة في 20 ديسمبر"
-   },
-   "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh"
-  },
-  {
-   "n": 57,
+   "n": 55,
    "name": {
     "ko": "Planefinder (QR1185)",
     "en": "Planefinder (QR1185)",
@@ -1737,7 +1704,7 @@
    "url": "https://planefinder.net/data/flight/QR1185"
   },
   {
-   "n": 58,
+   "n": 56,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1753,7 +1720,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 59,
+   "n": 57,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1769,7 +1736,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 60,
+   "n": 58,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",

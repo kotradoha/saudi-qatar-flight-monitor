@@ -182,7 +182,20 @@ def render(lang):
         upd_txt = f"{wd[upd.weekday()]} {upd.day} {MONTH_AR[upd.month - 1]} {upd.year}، الساعة {upd:%H:%M}"
         span = f"من {fmt_day(days[0], lang)} إلى {fmt_day(days[-1], lang)}"
 
-    pills = "".join(f'<span class="pill">{T(p["text"], lang)} {ref(p["refs"])}</span>' for p in D["pills"])
+    # Recent-incident boxes link to one article: the first referenced news/government source from the last 3 days.
+    by_n = {s["n"]: s for s in D["sources"]}
+
+    def article(ns):
+        for n in ns:
+            s = by_n[n]
+            age = (upd.date() - datetime.date.fromisoformat(s["date"])).days
+            if s["kind"] in ("언론 보도", "정부 발표") and age <= 3:
+                label = {"ko": "기사", "en": "Article", "ar": "الخبر"}[lang]
+                return (f'<a class="art" href="{E(s["url"])}" target="_blank" rel="noopener" '
+                        f'title="{E(T(s["name"], lang))}">{label} ↗</a>')
+        return ""
+
+    pills = "".join(f'<span class="pill">{T(p["text"], lang)} {article(p["refs"])}</span>' for p in D["pills"])
     kps = "".join(f'<li>{T(k["html"], lang)} {ref(k["refs"])}</li>' for k in D["key_points"])
     cards = "".join(
         f'<div class="qc {c["cls"]}"><div class="qh">'

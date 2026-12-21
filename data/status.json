@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:38:00+03:00",
+ "updated_at": "2026-12-21T18:43:00+03:00",
  "window_start": "2026-12-21",
  "pills": [
   {
@@ -1211,9 +1211,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/21 17:38경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 17:38 on 21 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:38 يوم 21 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/21 18:43경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 18:43 on 21 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:43 يوم 21 ديسمبر)"
    },
    "date": "2026-12-21",
    "kind": "항공사 공지",
@@ -1324,16 +1324,16 @@
    "n": 32,
    "date": "2026-12-21",
    "kind": "항공편 추적",
-   "url": "https://aviability.com/en/flight/qr1185-qatar-airways/jed-doh",
+   "url": "https://aviability.com/flight-number/flight-qr1185-qatar-airways",
    "name": {
     "ko": "Aviability (QR1185)",
     "en": "Aviability (QR1185)",
     "ar": "Aviability (QR1185)"
    },
    "what": {
-    "ko": "QR1185 제다→도하: 11/24~12/20 매일 도착 표시, 12/21 편은 확인 당시 운항 중",
-    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–20 Dec; the 21 Dec flight was airborne when checked",
-    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 20 ديسمبر، وكانت رحلة 21 ديسمبر في الجو وقت التحقق"
+    "ko": "QR1185 제다→도하: 11/24~12/21 매일 도착 표시",
+    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–21 Dec",
+    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 21 ديسمبر"
    }
   },
   {

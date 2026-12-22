@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T02:45:00+03:00",
+ "updated_at": "2026-12-22T03:55:00+03:00",
  "window_start": "2026-12-22",
  "pills": [
   {
@@ -9,9 +9,9 @@
     "ar": "<b>20 ديسمبر (الأحد) هجوم على رصيف الميناء الصناعي في جازان</b>: قتيل وجريحان، وتمت السيطرة على الحريق (وزارة الطاقة السعودية؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
-    47,
-    48,
-    54
+    44,
+    45,
+    51
    ]
   },
   {
@@ -21,8 +21,8 @@
     "ar": "<b>20 ديسمبر (الأحد) هجوم بطائرة مسيّرة على شركة غاز في جدة</b>: لم يُعلن عن أضرار أو قتلى أو جرحى (بيان التحالف؛ لا تقارير عن تأثير على المطارات)"
    },
    "refs": [
-    44,
-    45
+    41,
+    42
    ]
   },
   {
@@ -51,7 +51,7 @@
     24,
     31,
     36,
-    55
+    52
    ]
   },
   {
@@ -65,11 +65,11 @@
     28,
     30,
     38,
-    50,
-    51,
-    56,
-    57,
-    58
+    47,
+    48,
+    53,
+    54,
+    55
    ]
   },
   {
@@ -93,11 +93,11 @@
     32,
     33,
     34,
-    42,
-    43,
-    47,
-    48,
-    54
+    39,
+    40,
+    44,
+    45,
+    51
    ]
   }
  ],
@@ -126,9 +126,9 @@
     "ar": "QR1171 المغادرة 11:45 والوصول 13:15 · SV540 المغادرة 12:40 والوصول 14:00 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1171은 12/21까지 매일, SV540은 12/19까지 운항 기록. QR1239는 12/21~12/23 결항 표시, QR1173은 12/1 이후 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/25 부분 재개 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장). 리야드 지역 요격(12/19)과 비상경보(12/21, 이후 해제)가 이어짐.",
-    "en": "QR1171 has records of operating every day up to 21 Dec, and SV540 has records up to 19 Dec. QR1239 is shown as cancelled from 21 to 23 Dec, and QR1173 has no operating records since 1 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim). Interceptions (19 Dec) and emergency alerts (21 Dec, later lifted) continue in the Riyadh region.",
-    "ar": "سُجّل تسيير الرحلة QR1171 يوميًا حتى 21 ديسمبر والرحلة SV540 حتى 19 ديسمبر. وتظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر، ولا توجد سجلات لتسيير الرحلة QR1173 منذ 1 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي). وتتواصل في منطقة الرياض عمليات الاعتراض (19 ديسمبر) والإنذارات الطارئة (21 ديسمبر، رُفعت لاحقًا)."
+    "ko": "QR1171은 12/21까지 매일, SV540은 12/19까지 운항 기록. QR1239는 12/21~12/23 결항 표시, QR1173은 12/1 이후 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/25 부분 재개 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장). 리야드 지역 드론 요격(12/22)과 비상경보(12/21, 이후 해제)가 이어짐.",
+    "en": "QR1171 has records of operating every day up to 21 Dec, and SV540 has records up to 19 Dec. QR1239 is shown as cancelled from 21 to 23 Dec, and QR1173 has no operating records since 1 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim). Drone interceptions (22 Dec) and emergency alerts (21 Dec, later lifted) continue in the Riyadh region.",
+    "ar": "سُجّل تسيير الرحلة QR1171 يوميًا حتى 21 ديسمبر والرحلة SV540 حتى 19 ديسمبر. وتظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر، ولا توجد سجلات لتسيير الرحلة QR1173 منذ 1 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي). وتتواصل في منطقة الرياض عمليات اعتراض المسيّرات (22 ديسمبر) والإنذارات الطارئة (21 ديسمبر، رُفعت لاحقًا)."
    },
    "refs": [
     10,
@@ -138,10 +138,11 @@
     25,
     26,
     27,
-    41,
-    49,
-    50,
-    56,
+    46,
+    47,
+    53,
+    54,
+    55,
     57,
     58
    ]
@@ -170,9 +171,9 @@
     "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1151은 12/21까지, QR1155는 12/20까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/17 미사일 요격, 연합군 발표).",
-    "en": "QR1151 has records of operating every day up to 21 Dec and QR1155 up to 20 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, missiles intercepted on 17 Dec, per the coalition).",
-    "ar": "سُجّل تسيير الرحلة QR1151 يوميًا حتى 21 ديسمبر والرحلة QR1155 يوميًا حتى 20 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صواريخ في 17 ديسمبر، وفق التحالف)."
+    "ko": "QR1151은 12/21까지, QR1155는 12/20까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(최근 12/22 미사일 요격, 연합군 발표).",
+    "en": "QR1151 has records of operating every day up to 21 Dec and QR1155 up to 20 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (most recently, a missile intercepted on 22 Dec, per the coalition).",
+    "ar": "سُجّل تسيير الرحلة QR1151 يوميًا حتى 21 ديسمبر والرحلة QR1155 يوميًا حتى 20 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (آخرها اعتراض صاروخ في 22 ديسمبر، وفق التحالف)."
    },
    "refs": [
     8,
@@ -182,9 +183,9 @@
     29,
     30,
     38,
-    39,
-    40,
-    51
+    48,
+    56,
+    57
    ]
   },
   {
@@ -224,10 +225,10 @@
     23,
     25,
     31,
-    44,
-    45,
-    46,
-    55
+    41,
+    42,
+    43,
+    52
    ]
   },
   {
@@ -328,9 +329,9 @@
    },
    "refs": [
     25,
-    47,
-    48,
-    54
+    44,
+    45,
+    51
    ]
   },
   {
@@ -364,7 +365,7 @@
    "refs": [
     20,
     25,
-    53
+    50
    ]
   }
  ],
@@ -397,9 +398,9 @@
    "refs": [
     25,
     27,
-    56,
-    57,
-    58
+    53,
+    54,
+    55
    ]
   },
   {
@@ -430,7 +431,7 @@
    "refs": [
     18,
     22,
-    50
+    47
    ]
   },
   {
@@ -645,7 +646,7 @@
    "refs": [
     20,
     25,
-    53
+    50
    ]
   },
   {
@@ -694,7 +695,7 @@
     13,
     15,
     16,
-    52
+    49
    ]
   },
   {
@@ -756,9 +757,9 @@
    },
    "refs": [
     2,
-    47,
-    48,
-    54
+    44,
+    45,
+    51
    ]
   },
   {
@@ -1210,9 +1211,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/22 02:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 02:40 on 22 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 02:40 يوم 22 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/22 03:45경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 03:45, 22 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:45، 22 ديسمبر)"
    },
    "date": "2026-12-22",
    "kind": "항공사 공지",
@@ -1433,54 +1434,6 @@
   },
   {
    "n": 39,
-   "date": "2026-12-17",
-   "kind": "언론 보도",
-   "name": {
-    "ko": "로이터 (Reuters, AnewZ 게재, 12/17) — 연합군, 동부 지역 향한 후티 탄도미사일 2기 요격",
-    "en": "Reuters (published by AnewZ, 17 Dec) — Coalition intercepts two Houthi ballistic missiles fired towards the Eastern Region",
-    "ar": "رويترز (نشره موقع AnewZ، 17 ديسمبر) — التحالف يعترض صاروخين باليستيين حوثيين أُطلقا نحو المنطقة الشرقية"
-   },
-   "what": {
-    "ko": "12/17(목) 게재(로이터 인용): 연합군 대변인이 목요일 새벽 X 성명에서 후티가 사우디 동부 지역을 향해 발사한 탄도미사일 2기를 방공망이 요격·파괴했다고 발표. 전날 지잔 발전소 공격(에너지부: 사상자 없음, 일부 정전) 후속 보도. 이번 요격 관련 피해·사상자·공항 영향 언급 없음.",
-    "en": "Published Thu 17 Dec (citing Reuters): the coalition spokesman said in an X statement early on Thursday that air defences intercepted and destroyed two ballistic missiles launched by the Houthis towards Saudi Arabia’s Eastern Region. Follows the previous day’s attack on a Jazan power station (Energy Ministry: no casualties, limited outage). No mention of damage, casualties or airport impact from this interception.",
-    "ar": "نُشر الخميس 17 ديسمبر (نقلًا عن رويترز): أعلن المتحدث باسم التحالف في بيان على منصة إكس فجر الخميس أن الدفاعات الجوية اعترضت ودمّرت صاروخين باليستيين أطلقهما الحوثيون نحو المنطقة الشرقية في السعودية. ويأتي ذلك بعد الهجوم على محطة كهرباء في جازان في اليوم السابق (وزارة الطاقة: لا إصابات، وانقطاع محدود). ولم تُذكر أضرار أو إصابات أو أي تأثير على المطار جراء هذا الاعتراض."
-   },
-   "url": "https://anewz.tv/region/middle-east/28227/saudi-arabia-intercepts-houthi-missiles-after-jazan-attack/news"
-  },
-  {
-   "n": 40,
-   "date": "2026-12-17",
-   "kind": "언론 보도",
-   "name": {
-    "ko": "사우디 국영통신(SPA) 보도 요약 (DEFCONLevel 게재, 12/17 05:47 리야드 시각) — 연합군, 동부 지역 향한 탄도미사일 2기 요격",
-    "en": "Saudi Press Agency (SPA) report summary (published by DEFCONLevel, 17 Dec 05:47 Riyadh time) — Coalition intercepts two ballistic missiles towards the Eastern Region",
-    "ar": "ملخص تقرير وكالة الأنباء السعودية (واس) (نشره موقع DEFCONLevel، 17 ديسمبر 05:47 بتوقيت الرياض) — التحالف يعترض صاروخين باليستيين نحو المنطقة الشرقية"
-   },
-   "what": {
-    "ko": "12/17 05:47(리야드 시각) 게재: SPA 보도에 따르면 연합군 대변인 투르키 알말리키 소장이 방공망이 후티가 사우디 동부 지역을 향해 발사한 탄도미사일 2기를 요격·파괴했다고 발표. 피해·사상자·공항 언급 없음.",
-    "en": "Published 17 Dec 05:47 (Riyadh time): per SPA, coalition spokesman Maj. Gen. Turki Al-Malki said air defences intercepted and destroyed two ballistic missiles launched by the Houthis towards eastern Saudi Arabia. No mention of damage, casualties or airports.",
-    "ar": "نُشر في 17 ديسمبر الساعة 05:47 (بتوقيت الرياض): وفق وكالة الأنباء السعودية، أعلن المتحدث باسم التحالف اللواء الركن تركي المالكي أن الدفاعات الجوية اعترضت ودمّرت صاروخين باليستيين أطلقهما الحوثيون نحو شرق السعودية. ولم تُذكر أضرار أو إصابات أو أي مطار."
-   },
-   "url": "https://www.defconlevel.com/alert/2026-12-17-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-two-ballistic-missiles-toward-eastern-saudi-arabia"
-  },
-  {
-   "n": 41,
-   "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 12/19) — 연합군, 리야드 지역 향한 후티 순항미사일·드론 요격",
-    "en": "Anadolu Agency (19 Dec) — Coalition intercepts Houthi cruise missile and drone targeting Riyadh region",
-    "ar": "وكالة الأناضول (19 ديسمبر) — التحالف يعترض صاروخ كروز وطائرة مسيّرة حوثيين استهدفا منطقة الرياض"
-   },
-   "date": "2026-12-19",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/19(토) 게재: 연합군 대변인 투르키 알말리키가 X 성명에서 후티가 리야드 수도권 지역을 향해 발사한 순항미사일 1기와 드론 1기를 방공망이 요격·파괴했다고 발표. 피해·사상자 세부 내용 없음, 공항 언급 없음.",
-    "en": "Published Sat 19 Dec: coalition spokesman Turki al-Maliki said in statements on X that air defences intercepted and destroyed a cruise missile and a drone launched by the Houthis toward the Riyadh capital region. No details of damage or casualties; no airport mentioned.",
-    "ar": "نُشر السبت 19 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيانات على منصة X أن الدفاعات الجوية اعترضت ودمّرت صاروخ كروز وطائرة مسيّرة أطلقهما الحوثيون باتجاه منطقة العاصمة الرياض. لم تُذكر تفاصيل عن أضرار أو إصابات، ولم يُذكر أي مطار."
-   },
-   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821"
-  },
-  {
-   "n": 42,
    "name": {
     "ko": "로이터 (Reuters, Yahoo News 게재, 12/19 19:47 UTC) — 후티, 사우디 항구 위협",
     "en": "Reuters (via Yahoo News, 19 Dec 19:47 UTC) — Houthis threaten Saudi ports",
@@ -1496,7 +1449,7 @@
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
   },
   {
-   "n": 43,
+   "n": 40,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19) — 후티, 제다 등 홍해 연안 사우디 항구 공격 위협",
     "en": "Anadolu Agency (via A News, 19 Dec) — Houthis threaten to target Jeddah and all Saudi Red Sea ports",
@@ -1512,7 +1465,7 @@
    "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast"
   },
   {
-   "n": 44,
+   "n": 41,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Arab News (20 Dec) — Coalition: Houthi drone attacks Jeddah gas company",
@@ -1528,7 +1481,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
   },
   {
-   "n": 45,
+   "n": 42,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Asharq Al-Awsat (20 Dec) — Coalition: Houthi drone attack targets gas company in Jeddah",
@@ -1544,7 +1497,7 @@
    "url": "https://english.aawsat.com/gulf/5354774-coalition-houthi-drone-attack-targets-gas-company-jeddah"
   },
   {
-   "n": 46,
+   "n": 43,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/20) — 후티, 사우디 항구·에너지시설 3곳 공격 주장",
     "en": "Anadolu Agency (20 Dec) — Houthis claim 3 attacks on Saudi ports and energy facilities",
@@ -1560,7 +1513,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
   },
   {
-   "n": 47,
+   "n": 44,
    "name": {
     "ko": "더 내셔널 (The National, 12/21) — 지잔 항 피격으로 필리핀인 근로자 1명 사망·2명 부상",
     "en": "The National (21 Dec) — Filipino worker killed, two others injured in attack on Jazan port",
@@ -1576,7 +1529,7 @@
    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
   },
   {
-   "n": 48,
+   "n": 45,
    "name": {
     "ko": "아샤르크 알아우사트 아랍어판 (Asharq Al-Awsat, 12/21) — 지잔 항 피격, 1명 사망·2명 부상",
     "en": "Asharq Al-Awsat Arabic (21 Dec) — Jazan port attack kills one worker, injures two",
@@ -1592,7 +1545,7 @@
    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355101-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%8D-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D9%85%D9%84-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
   },
   {
-   "n": 49,
+   "n": 46,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/21) — 리야드 지역 비상경보 발령 후 해제",
     "en": "Anadolu Agency (21 Dec) — Emergency alert for Riyadh region, later lifted",
@@ -1608,7 +1561,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-arabia-issues-emergency-alert-for-capital-riyadh-surrounding-region/4165458"
   },
   {
-   "n": 50,
+   "n": 47,
    "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
@@ -1624,7 +1577,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 51,
+   "n": 48,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1640,7 +1593,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 52,
+   "n": 49,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1656,7 +1609,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 53,
+   "n": 50,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1672,7 +1625,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 54,
+   "n": 51,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
     "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
@@ -1688,7 +1641,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
   },
   {
-   "n": 55,
+   "n": 52,
    "name": {
     "ko": "Planefinder (QR1185)",
     "en": "Planefinder (QR1185)",
@@ -1704,7 +1657,7 @@
    "url": "https://planefinder.net/data/flight/QR1185"
   },
   {
-   "n": 56,
+   "n": 53,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1720,7 +1673,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 57,
+   "n": 54,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1736,7 +1689,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 58,
+   "n": 55,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1750,6 +1703,54 @@
     "ar": "QR1239 الرياض→الدوحة: تظهر واصلة يوميًا من 17 إلى 20 ديسمبر، وملغاة من 21 إلى 23 ديسمبر"
    },
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
+  },
+  {
+   "n": 56,
+   "date": "2026-12-22",
+   "kind": "언론 보도",
+   "name": {
+    "ko": "아나돌루통신 (Anadolu Agency, 12/22) — 연합군, 동부 지역 향한 후티 탄도미사일 요격",
+    "en": "Anadolu Agency (22 Dec) — Coalition intercepts Houthi ballistic missile targeting Eastern Region",
+    "ar": "وكالة الأناضول (22 ديسمبر) — التحالف يعترض صاروخًا باليستيًا حوثيًا استهدف المنطقة الشرقية"
+   },
+   "what": {
+    "ko": "12/22 게재: 연합군 대변인 투르키 알말리키가 X에서 후티가 사우디 동부 지역을 향해 발사한 탄도미사일 1기를 요격·파괴했다고 발표(목표 미확인). 민방위청이 동부주에 비상경보를 낸 뒤 위험 해소를 발표. 피해·사상자 세부 내용 없음, 공항 언급 없음.",
+    "en": "Published 22 Dec: coalition spokesman Turki al-Maliki said on X that a ballistic missile launched by the Houthis toward eastern Saudi Arabia was intercepted and destroyed (target not identified). Civil Defense issued an emergency alert in the Eastern Province, then said the danger had passed. No details of damage or casualties; no airport mentioned.",
+    "ar": "نُشر 22 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي على منصة إكس اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه شرق السعودية (دون تحديد الهدف). وأصدر الدفاع المدني إنذارًا طارئًا في المنطقة الشرقية ثم أعلن زوال الخطر. لم تُذكر تفاصيل عن أضرار أو إصابات، ولم يُذكر أي مطار."
+   },
+   "url": "https://www.aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645"
+  },
+  {
+   "n": 57,
+   "date": "2026-12-22",
+   "kind": "언론 보도",
+   "name": {
+    "ko": "신화통신 (Xinhua, 12/22) — 연합군, 후티 탄도미사일 1기·드론 2기 요격",
+    "en": "Xinhua (22 Dec) — Coalition intercepts Houthi ballistic missile and two drones",
+    "ar": "وكالة شينخوا (22 ديسمبر) — التحالف يعترض صاروخًا باليستيًا وطائرتين مسيّرتين أطلقها الحوثيون"
+   },
+   "what": {
+    "ko": "12/22 리야드발: 연합군이 X 성명에서 후티가 동부 지역을 향해 발사한 탄도미사일 1기와, 별도 성명에서 리야드 지역을 향한 드론 2기를 방공망이 요격·파괴했다고 발표. 피해·사상자 언급 없음, 공항 언급 없음.",
+    "en": "Riyadh, 22 Dec: the coalition said in statements on X that air defences intercepted and destroyed a Houthi ballistic missile fired toward the Eastern Region and, in a separate statement, two drones launched toward the Riyadh region. No mention of damage or casualties; no airport mentioned.",
+    "ar": "الرياض، 22 ديسمبر: أعلن التحالف في بيانات على منصة إكس أن الدفاعات الجوية اعترضت ودمّرت صاروخًا باليستيًا أطلقه الحوثيون نحو المنطقة الشرقية، وفي بيان منفصل طائرتين مسيّرتين أُطلقتا نحو منطقة الرياض. لم تُذكر أضرار أو إصابات، ولم يُذكر أي مطار."
+   },
+   "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html"
+  },
+  {
+   "n": 58,
+   "date": "2026-12-21",
+   "kind": "언론 보도",
+   "name": {
+    "ko": "미들이스트아이 (Middle East Eye, 12/21 22:49 GMT) — 연합군, 리야드 향한 드론 요격",
+    "en": "Middle East Eye (21 Dec, 22:49 GMT) — Coalition says it intercepted drones targeting Riyadh",
+    "ar": "ميدل إيست آي (21 ديسمبر، 22:49 بتوقيت غرينتش) — التحالف يعلن اعتراض مسيّرات استهدفت الرياض"
+   },
+   "what": {
+    "ko": "12/21 22:49 GMT 게재: 연합군이 화요일(12/22) 새벽 리야드 지역을 겨냥한 후티 드론 2기를 요격·파괴했다고 발표. 피해·사상자·공항 언급 없음.",
+    "en": "Published 21 Dec, 22:49 GMT: the coalition said early on Tuesday (22 Dec) that it intercepted and destroyed two Houthi drones aimed at the Riyadh region. No mention of damage, casualties or airports.",
+    "ar": "نُشر 21 ديسمبر، 22:49 بتوقيت غرينتش: أعلن التحالف فجر الثلاثاء (22 ديسمبر) اعتراض وتدمير طائرتين مسيّرتين حوثيتين استهدفتا منطقة الرياض. لم تُذكر أضرار أو إصابات أو مطارات."
+   },
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
   }
  ]
 }

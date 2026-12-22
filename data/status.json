@@ -1,19 +1,7 @@
 {
- "updated_at": "2026-12-22T18:36:00+03:00",
+ "updated_at": "2026-12-22T19:36:00+03:00",
  "window_start": "2026-12-22",
  "pills": [
-  {
-   "text": {
-    "ko": "<b>12/20(일) 지잔 산업항 부두 피격</b>: 1명 사망·2명 부상, 화재는 진압 (사우디 에너지부 발표, 공항 영향 보도 없음)",
-    "en": "<b>20 Dec (Sun) Jazan industrial port pier attacked</b>: one killed, two injured; fire brought under control (Saudi Energy Ministry; no reported airport impact)",
-    "ar": "<b>20 ديسمبر (الأحد) هجوم على رصيف الميناء الصناعي في جازان</b>: قتيل وجريحان، وتمت السيطرة على الحريق (وزارة الطاقة السعودية؛ لا تقارير عن تأثير على المطارات)"
-   },
-   "refs": [
-    44,
-    45,
-    50
-   ]
-  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -28,9 +16,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편과 메디나 QR1175편은 11/24~12/21 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah and QR1175 from Madinah have records of operating every day from 24 Nov to 21 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
-    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 21 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편과 메디나 QR1175편은 11/24~12/22 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah and QR1175 from Madinah have records of operating every day from 24 Nov to 22 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
+    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 22 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
    },
    "refs": [
     6,
@@ -198,9 +186,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/21 매일, 사우디아 SV542는 12/20~12/22 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 21 Dec, and Saudia SV542 from 20 to 22 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 21 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 22 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~12/22 매일, 사우디아 SV542는 12/20~12/22 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 22 Dec, and Saudia SV542 from 20 to 22 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 22 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 22 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     1,
@@ -1197,9 +1185,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/22 18:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 18:36, 22 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:36، 22 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/22 19:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 19:36, 22 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 19:36، 22 ديسمبر)"
    },
    "date": "2026-12-22",
    "kind": "항공사 공지",
@@ -1292,7 +1280,7 @@
   },
   {
    "n": 31,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "kind": "항공편 추적",
    "url": "https://aviability.com/flight-number/flight-qr1185-qatar-airways",
    "name": {
@@ -1301,9 +1289,9 @@
     "ar": "Aviability (QR1185)"
    },
    "what": {
-    "ko": "QR1185 제다→도하: 11/24~12/21 매일 도착 표시",
-    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–21 Dec",
-    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 21 ديسمبر"
+    "ko": "QR1185 제다→도하: 11/24~12/22 매일 도착 표시",
+    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–22 Dec",
+    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 22 ديسمبر"
    }
   },
   {

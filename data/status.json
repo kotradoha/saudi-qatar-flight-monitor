@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T17:36:00+03:00",
+ "updated_at": "2026-12-22T18:36:00+03:00",
  "window_start": "2026-12-22",
  "pills": [
   {
@@ -198,9 +198,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/21 매일, 사우디아 SV542는 12/20·12/21 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 21 Dec, and Saudia SV542 on 20 and 21 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 21 ديسمبر، ورحلة الخطوط السعودية SV542 في 20 و21 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~12/21 매일, 사우디아 SV542는 12/20~12/22 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 21 Dec, and Saudia SV542 from 20 to 22 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 21 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 22 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     1,
@@ -1073,14 +1073,14 @@
     "en": "Aviability (SV542)",
     "ar": "Aviability (SV542)"
    },
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV542 제다→도하: 12/16, 12/20 도착 표시, 12/21·12/22 편은 확인 당시 예정. 주 4회 운항으로 안내(요일 미기재)",
-    "en": "SV542 Jeddah→Doha: shown as arrived on 16 and 20 Dec; the 21 and 22 Dec flights were scheduled when checked. Listed as four days a week (days not stated)",
-    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 16 و20 ديسمبر، وكانت رحلتا 21 و22 ديسمبر مجدولتين وقت التحقق. ومدرجة أربعة أيام أسبوعيًا (دون ذكر الأيام)"
+    "ko": "SV542 제다→도하: 12/16, 12/20, 12/22 도착 표시(12/21은 이 사이트에서 미확인). 주 4회 운항으로 안내(요일 미기재)",
+    "en": "SV542 Jeddah→Doha: shown as arrived on 16, 20 and 22 Dec (21 Dec not confirmed on this site). Listed as four days a week (days not stated)",
+    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 16 و20 و22 ديسمبر (لم يُتحقَّق من 21 ديسمبر على هذا الموقع). ومدرجة أربعة أيام أسبوعيًا (دون ذكر الأيام)"
    },
-   "url": "https://aviability.com/en/flight/sv542-saudia"
+   "url": "https://aviability.com/en/flight/sv542-saudia/jed-doh"
   },
   {
    "n": 18,
@@ -1197,9 +1197,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/22 17:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 17:36, 22 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:36، 22 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/22 18:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 18:36, 22 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:36، 22 ديسمبر)"
    },
    "date": "2026-12-22",
    "kind": "항공사 공지",

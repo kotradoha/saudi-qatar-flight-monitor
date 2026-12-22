@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:37:00+03:00",
+ "updated_at": "2026-12-22T06:36:00+03:00",
  "window_start": "2026-12-22",
  "pills": [
   {
@@ -11,7 +11,7 @@
    "refs": [
     44,
     45,
-    51
+    50
    ]
   },
   {
@@ -51,7 +51,7 @@
     24,
     31,
     36,
-    52
+    51
    ]
   },
   {
@@ -65,11 +65,11 @@
     28,
     30,
     38,
+    46,
     47,
-    48,
+    52,
     53,
-    54,
-    55
+    54
    ]
   },
   {
@@ -97,7 +97,7 @@
     40,
     44,
     45,
-    51
+    50
    ]
   }
  ],
@@ -126,9 +126,9 @@
     "ar": "QR1171 المغادرة 11:45 والوصول 13:15 · SV540 المغادرة 12:40 والوصول 14:00 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1171은 12/21까지 매일, SV540은 12/19까지 운항 기록. QR1239는 12/21~12/23 결항 표시, QR1173은 12/1 이후 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/25 부분 재개 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장). 리야드 지역 드론 요격(12/22)과 비상경보(12/21, 이후 해제)가 이어짐.",
-    "en": "QR1171 has records of operating every day up to 21 Dec, and SV540 has records up to 19 Dec. QR1239 is shown as cancelled from 21 to 23 Dec, and QR1173 has no operating records since 1 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim). Drone interceptions (22 Dec) and emergency alerts (21 Dec, later lifted) continue in the Riyadh region.",
-    "ar": "سُجّل تسيير الرحلة QR1171 يوميًا حتى 21 ديسمبر والرحلة SV540 حتى 19 ديسمبر. وتظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر، ولا توجد سجلات لتسيير الرحلة QR1173 منذ 1 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي). وتتواصل في منطقة الرياض عمليات اعتراض المسيّرات (22 ديسمبر) والإنذارات الطارئة (21 ديسمبر، رُفعت لاحقًا)."
+    "ko": "QR1171은 12/21까지 매일, SV540은 12/19까지 운항 기록. QR1239는 12/21~12/23 결항 표시, QR1173은 12/1 이후 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/25 부분 재개 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장).",
+    "en": "QR1171 has records of operating every day up to 21 Dec, and SV540 has records up to 19 Dec. QR1239 is shown as cancelled from 21 to 23 Dec, and QR1173 has no operating records since 1 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim).",
+    "ar": "سُجّل تسيير الرحلة QR1171 يوميًا حتى 21 ديسمبر والرحلة SV540 حتى 19 ديسمبر. وتظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر، ولا توجد سجلات لتسيير الرحلة QR1173 منذ 1 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي)."
    },
    "refs": [
     10,
@@ -139,12 +139,9 @@
     26,
     27,
     46,
-    47,
+    52,
     53,
-    54,
-    55,
-    57,
-    58
+    54
    ]
   },
   {
@@ -183,9 +180,9 @@
     29,
     30,
     38,
-    48,
-    56,
-    57
+    47,
+    55,
+    56
    ]
   },
   {
@@ -228,7 +225,7 @@
     41,
     42,
     43,
-    52
+    51
    ]
   },
   {
@@ -331,7 +328,7 @@
     25,
     44,
     45,
-    51
+    50
    ]
   },
   {
@@ -365,7 +362,7 @@
    "refs": [
     20,
     25,
-    50
+    49
    ]
   }
  ],
@@ -398,9 +395,9 @@
    "refs": [
     25,
     27,
+    52,
     53,
-    54,
-    55
+    54
    ]
   },
   {
@@ -431,7 +428,7 @@
    "refs": [
     18,
     22,
-    47
+    46
    ]
   },
   {
@@ -646,7 +643,7 @@
    "refs": [
     20,
     25,
-    50
+    49
    ]
   },
   {
@@ -695,7 +692,7 @@
     13,
     15,
     16,
-    49
+    48
    ]
   },
   {
@@ -759,7 +756,7 @@
     2,
     44,
     45,
-    51
+    50
    ]
   },
   {
@@ -1211,9 +1208,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/22 05:37경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 05:37, 22 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:37، 22 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/22 06:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:36, 22 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:36، 22 ديسمبر)"
    },
    "date": "2026-12-22",
    "kind": "항공사 공지",
@@ -1547,22 +1544,6 @@
   {
    "n": 46,
    "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 12/21) — 리야드 지역 비상경보 발령 후 해제",
-    "en": "Anadolu Agency (21 Dec) — Emergency alert for Riyadh region, later lifted",
-    "ar": "وكالة الأناضول (21 ديسمبر) — إنذار طارئ في منطقة الرياض ثم رفعه"
-   },
-   "date": "2026-12-21",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/21(월) 게재: 사우디 민방위청이 X에서 국가 조기경보 플랫폼을 통해 리야드와 주변 지역에 비상경보를 냈고 이후 위험이 해소됐다고 발표. 위협의 성격은 밝히지 않음. 공항 언급 없음.",
-    "en": "Published Mon 21 Dec: Saudi Civil Defense said on X that an emergency alert had been issued for Riyadh and the surrounding region via the National Early Warning Platform, and later that the danger had passed. The nature of the threat was not specified. No mention of airports.",
-    "ar": "نُشر الاثنين 21 ديسمبر: أعلن الدفاع المدني السعودي على منصة X إصدار إنذار طارئ للرياض والمنطقة المحيطة بها عبر المنصة الوطنية للإنذار المبكر، ثم أعلن زوال الخطر. ولم يحدد طبيعة التهديد. دون ذكر المطارات."
-   },
-   "url": "https://www.aa.com.tr/en/middle-east/saudi-arabia-issues-emergency-alert-for-capital-riyadh-surrounding-region/4165458"
-  },
-  {
-   "n": 47,
-   "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
     "ar": "Flightradar24 (SV540)"
@@ -1577,7 +1558,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 48,
+   "n": 47,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1593,7 +1574,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 49,
+   "n": 48,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1609,7 +1590,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 50,
+   "n": 49,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1625,7 +1606,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 51,
+   "n": 50,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
     "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
@@ -1641,7 +1622,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
   },
   {
-   "n": 52,
+   "n": 51,
    "name": {
     "ko": "Planefinder (QR1185)",
     "en": "Planefinder (QR1185)",
@@ -1657,7 +1638,7 @@
    "url": "https://planefinder.net/data/flight/QR1185"
   },
   {
-   "n": 53,
+   "n": 52,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1673,7 +1654,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 54,
+   "n": 53,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1689,7 +1670,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 55,
+   "n": 54,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1705,7 +1686,7 @@
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
   },
   {
-   "n": 56,
+   "n": 55,
    "date": "2026-12-22",
    "kind": "언론 보도",
    "name": {
@@ -1721,7 +1702,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645"
   },
   {
-   "n": 57,
+   "n": 56,
    "date": "2026-12-22",
    "kind": "언론 보도",
    "name": {
@@ -1735,22 +1716,6 @@
     "ar": "الرياض، 22 ديسمبر: أعلن التحالف في بيانات على منصة إكس أن الدفاعات الجوية اعترضت ودمّرت صاروخًا باليستيًا أطلقه الحوثيون نحو المنطقة الشرقية، وفي بيان منفصل طائرتين مسيّرتين أُطلقتا نحو منطقة الرياض. لم تُذكر أضرار أو إصابات، ولم يُذكر أي مطار."
    },
    "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html"
-  },
-  {
-   "n": 58,
-   "date": "2026-12-21",
-   "kind": "언론 보도",
-   "name": {
-    "ko": "미들이스트아이 (Middle East Eye, 12/21 22:49 GMT) — 연합군, 리야드 향한 드론 요격",
-    "en": "Middle East Eye (21 Dec, 22:49 GMT) — Coalition says it intercepted drones targeting Riyadh",
-    "ar": "ميدل إيست آي (21 ديسمبر، 22:49 بتوقيت غرينتش) — التحالف يعلن اعتراض مسيّرات استهدفت الرياض"
-   },
-   "what": {
-    "ko": "12/21 22:49 GMT 게재: 연합군이 화요일(12/22) 새벽 리야드 지역을 겨냥한 후티 드론 2기를 요격·파괴했다고 발표. 피해·사상자·공항 언급 없음.",
-    "en": "Published 21 Dec, 22:49 GMT: the coalition said early on Tuesday (22 Dec) that it intercepted and destroyed two Houthi drones aimed at the Riyadh region. No mention of damage, casualties or airports.",
-    "ar": "نُشر 21 ديسمبر، 22:49 بتوقيت غرينتش: أعلن التحالف فجر الثلاثاء (22 ديسمبر) اعتراض وتدمير طائرتين مسيّرتين حوثيتين استهدفتا منطقة الرياض. لم تُذكر أضرار أو إصابات أو مطارات."
-   },
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh"
   }
  ]
 }

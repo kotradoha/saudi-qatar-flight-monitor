@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:36:00+03:00",
+ "updated_at": "2026-12-23T14:36:00+03:00",
  "window_start": "2026-12-23",
  "pills": [
   {
@@ -27,8 +27,8 @@
     23,
     24,
     31,
-    36,
-    51
+    34,
+    49
    ]
   },
   {
@@ -41,13 +41,13 @@
     22,
     28,
     30,
-    38,
-    46,
-    47,
+    36,
+    44,
+    45,
+    50,
+    51,
     52,
-    53,
-    54,
-    57
+    55
    ]
   },
   {
@@ -63,19 +63,19 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/9 리야드 킹덤센터 타워가 피격돼 13명이 다쳤고(사우디 민방위청 발표), 12/20에는 지잔 산업항이 피격돼 1명이 숨지고 2명이 다쳤습니다(사우디 에너지부 발표). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 9 Dec the Kingdom Centre tower in Riyadh was hit and 13 people were injured (per Saudi Civil Defense), and on 20 Dec Jazan industrial port was hit, killing one person and injuring two (per the Saudi Energy Ministry). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 9 ديسمبر أُصيب برج مركز المملكة في الرياض وجُرح 13 شخصًا (وفق الدفاع المدني السعودي)، وفي 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/20 지잔 산업항이 피격돼 1명이 숨지고 2명이 다쳤고(사우디 에너지부 발표), 12/23에도 서부 지역을 향한 드론·순항미사일이 요격됐습니다(연합군 발표, 피해 보고 없음). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 20 Dec Jazan industrial port was hit, killing one person and injuring two (per the Saudi Energy Ministry), and on 23 Dec drone and cruise missile attacks toward western Saudi Arabia were intercepted (per the coalition; no damage reported). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية)، وفي 23 ديسمبر جرى اعتراض هجمات بالمسيّرات والصواريخ الجوّالة باتجاه المنطقة الغربية (وفق التحالف، دون الإبلاغ عن أضرار). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     32,
-    33,
-    34,
-    39,
-    40,
-    44,
-    45,
-    50
+    37,
+    38,
+    42,
+    43,
+    48,
+    56,
+    57
    ]
   }
  ],
@@ -116,10 +116,10 @@
     25,
     26,
     27,
-    46,
-    52,
-    53,
-    54
+    44,
+    50,
+    51,
+    52
    ]
   },
   {
@@ -157,11 +157,11 @@
     28,
     29,
     30,
-    38,
-    47,
-    55,
-    56,
-    57
+    36,
+    45,
+    53,
+    54,
+    55
    ]
   },
   {
@@ -201,10 +201,10 @@
     23,
     25,
     31,
+    39,
+    40,
     41,
-    42,
-    43,
-    51
+    49
    ]
   },
   {
@@ -238,7 +238,7 @@
    "refs": [
     24,
     25,
-    36
+    34
    ]
   },
   {
@@ -272,7 +272,7 @@
    "refs": [
     21,
     25,
-    37
+    35
    ]
   },
   {
@@ -305,9 +305,9 @@
    },
    "refs": [
     25,
-    44,
-    45,
-    50
+    42,
+    43,
+    48
    ]
   },
   {
@@ -334,14 +334,14 @@
     "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/20까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Operating records up to 20 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سجلات تسيير حتى 20 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/23까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Operating records up to 23 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سجلات تسيير حتى 23 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     20,
     25,
-    49
+    47
    ]
   }
  ],
@@ -374,9 +374,9 @@
    "refs": [
     25,
     27,
-    52,
-    53,
-    54
+    50,
+    51,
+    52
    ]
   },
   {
@@ -407,7 +407,7 @@
    "refs": [
     18,
     22,
-    46
+    44
    ]
   },
   {
@@ -529,7 +529,7 @@
    "refs": [
     24,
     25,
-    36
+    34
    ]
   },
   {
@@ -561,8 +561,8 @@
     25,
     28,
     29,
-    38,
-    57
+    36,
+    55
    ]
   },
   {
@@ -623,7 +623,7 @@
    "refs": [
     20,
     25,
-    49
+    47
    ]
   },
   {
@@ -672,7 +672,7 @@
     13,
     15,
     16,
-    48
+    46
    ]
   },
   {
@@ -734,9 +734,9 @@
    },
    "refs": [
     2,
-    44,
-    45,
-    50
+    42,
+    43,
+    48
    ]
   },
   {
@@ -796,7 +796,7 @@
     "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 16 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
    },
    "refs": [
-    35
+    33
    ]
   }
  ],
@@ -1112,12 +1112,12 @@
     "en": "Aviability (QR1203)",
     "ar": "Aviability (QR1203)"
    },
-   "date": "2026-12-21",
+   "date": "2026-12-23",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1203 알울라→도하: 12/20까지 금·일·수 도착 표시, 12/23 편은 확인 당시 예정. 주 3회 운항으로 안내(요일 미기재)",
-    "en": "QR1203 AlUla→Doha: shown as arrived on Fri, Sun and Wed up to 20 Dec; the 23 Dec flight was scheduled when checked. Listed as three days a week (days not stated)",
-    "ar": "QR1203 العُلا→الدوحة: تظهر واصلة أيام الجمعة والأحد والأربعاء حتى 20 ديسمبر، وكانت رحلة 23 ديسمبر مجدولة وقت التحقق. ومدرجة ثلاثة أيام أسبوعيًا (دون ذكر الأيام)"
+    "ko": "QR1203 알울라→도하: 12/23까지 금·일·수 도착 표시. 주 3회 운항으로 안내(요일 미기재)",
+    "en": "QR1203 AlUla→Doha: shown as arrived on Fri, Sun and Wed up to 23 Dec. Listed as three days a week (days not stated)",
+    "ar": "QR1203 العُلا→الدوحة: تظهر واصلة أيام الجمعة والأحد والأربعاء حتى 23 ديسمبر. ومدرجة ثلاثة أيام أسبوعيًا (دون ذكر الأيام)"
    },
    "url": "https://aviability.com/en/flight/qr1203-qatar-airways"
   },
@@ -1188,9 +1188,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/23 13:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 13:36, 23 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 13:36، 23 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/23 14:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 14:36, 23 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 14:36، 23 ديسمبر)"
    },
    "date": "2026-12-23",
    "kind": "항공사 공지",
@@ -1315,38 +1315,6 @@
   },
   {
    "n": 33,
-   "date": "2026-12-09",
-   "kind": "언론 보도",
-   "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 12/9 02:58 게재·05:21 갱신, 리야드 시각)",
-    "en": "Arab News (published 02:58, updated 05:21 Riyadh time, 9 Dec)",
-    "ar": "عرب نيوز (Arab News، نُشر 02:58 وحُدِّث 05:21 بتوقيت الرياض، 9 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/9(수) 게재·갱신: 사우디 민방위청은 수요일 새벽 리야드의 타워에 발사체가 맞아 13명(사우디인 7명, 시리아·이집트·인도·예멘·튀니지·팔레스타인 국적 거주자 6명)이 다쳤다고 발표. 연합군 대변인 투르키 알말리키는 후티가 발사한 탄도미사일 2발을 요격했고 타워 1곳에 물적 피해가 났다고 밝힘. 연합군은 12/8(화) 저녁 리야드를 겨냥한 순항미사일 2발을 격추했다고도 발표. 부상 정도 미기재. 공항·항공편 언급 없음.",
-    "en": "Published and updated 9 Dec (Wed): Saudi Civil Defense said 13 people were injured when a projectile hit a tower in Riyadh early on Wednesday (7 Saudi citizens and 6 residents of Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian nationality). Coalition spokesman Turki Al-Maliki said two ballistic missiles launched by the Houthis were intercepted and that a tower sustained material damage. The coalition also said two cruise missiles targeting Riyadh had been shot down on Tuesday evening, 8 Dec. Severity of injuries not stated. No mention of the airport or flights.",
-    "ar": "نُشر وحُدِّث في 9 ديسمبر (الأربعاء): أعلن الدفاع المدني السعودي إصابة 13 شخصًا عندما أصاب مقذوفٌ برجًا في الرياض فجر الأربعاء (7 مواطنين سعوديين و6 مقيمين من الجنسيات السورية والمصرية والهندية واليمنية والتونسية والفلسطينية). وقال المتحدث باسم التحالف تركي المالكي إنه جرى اعتراض صاروخين باليستيين أطلقهما الحوثيون وإن أحد الأبراج لحقت به أضرار مادية. وأعلن التحالف أيضًا إسقاط صاروخين جوّالين استهدفا الرياض مساء الثلاثاء 8 ديسمبر. دون ذكر درجة الإصابات. لا ذكر للمطار أو الرحلات."
-   }
-  },
-  {
-   "n": 34,
-   "name": {
-    "ko": "알자지라 (Al Jazeera, 12/9 게재)",
-    "en": "Al Jazeera (published 9 Dec)",
-    "ar": "الجزيرة (Al Jazeera، نُشر في 9 ديسمبر)"
-   },
-   "date": "2026-12-09",
-   "kind": "언론 보도",
-   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-   "what": {
-    "ko": "12/9 게재: 사우디 민방위청은 후티의 리야드 킹덤타워 공격으로 사우디인 7명·외국인 거주자 6명이 다쳤다고 발표. 연합군 대변인은 리야드를 향한 탄도미사일 2발을 요격했고 타워 1곳에 물적 피해가 나 평가 중이라고 밝힘. 건물 소유주 알왈리드 빈 탈랄 왕자는 킹덤센터 타워 피해 수리를 지시. 후티는 전날 이 타워를 ‘정당한 표적’이라며 대피를 경고. 공항·항공편 언급 없음.",
-    "en": "Published 9 Dec: Saudi Civil Defence said the Houthi attack on Riyadh's Kingdom Tower injured 7 Saudi citizens and 6 foreign residents. The coalition spokesman said two ballistic missiles heading for Riyadh were intercepted and that a tower sustained material damage under assessment. The building's owner, Prince Alwaleed bin Talal, ordered repairs to the Kingdom Centre tower. The day before, the Houthis had warned people to evacuate the tower, calling it a ‘legitimate target’. No mention of the airport or flights.",
-    "ar": "نُشر في 9 ديسمبر: أعلن الدفاع المدني السعودي أن الهجوم الحوثي على برج المملكة في الرياض أسفر عن إصابة 7 مواطنين سعوديين و6 مقيمين أجانب. وقال المتحدث باسم التحالف إنه جرى اعتراض صاروخين باليستيين متجهين إلى الرياض وإن أحد الأبراج لحقت به أضرار مادية يجري تقييمها. وأمر مالك المبنى الأمير الوليد بن طلال بإصلاح أضرار برج مركز المملكة. وكان الحوثيون قد حذّروا في اليوم السابق من البقاء في البرج واصفين إياه بأنه ‘هدف مشروع’. لا ذكر للمطار أو الرحلات."
-   }
-  },
-  {
-   "n": 35,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/16)",
     "en": "US Mission to Saudi Arabia security alert (16 Dec)",
@@ -1362,7 +1330,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/"
   },
   {
-   "n": 36,
+   "n": 34,
    "name": {
     "ko": "Planefinder (QR1175)",
     "en": "Planefinder (QR1175)",
@@ -1378,7 +1346,7 @@
    "url": "https://planefinder.net/data/flight/QR1175"
   },
   {
-   "n": 37,
+   "n": 35,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1394,7 +1362,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 38,
+   "n": 36,
    "date": "2026-12-22",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
@@ -1410,7 +1378,7 @@
    }
   },
   {
-   "n": 39,
+   "n": 37,
    "name": {
     "ko": "로이터 (Reuters, Yahoo News 게재, 12/19 19:47 UTC) — 후티, 사우디 항구 위협",
     "en": "Reuters (via Yahoo News, 19 Dec 19:47 UTC) — Houthis threaten Saudi ports",
@@ -1426,7 +1394,7 @@
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
   },
   {
-   "n": 40,
+   "n": 38,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19) — 후티, 제다 등 홍해 연안 사우디 항구 공격 위협",
     "en": "Anadolu Agency (via A News, 19 Dec) — Houthis threaten to target Jeddah and all Saudi Red Sea ports",
@@ -1442,7 +1410,7 @@
    "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast"
   },
   {
-   "n": 41,
+   "n": 39,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Arab News (20 Dec) — Coalition: Houthi drone attacks Jeddah gas company",
@@ -1458,7 +1426,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
   },
   {
-   "n": 42,
+   "n": 40,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/20) — 연합군, 후티 드론의 제다 가스회사 공격",
     "en": "Asharq Al-Awsat (20 Dec) — Coalition: Houthi drone attack targets gas company in Jeddah",
@@ -1474,7 +1442,7 @@
    "url": "https://english.aawsat.com/gulf/5354774-coalition-houthi-drone-attack-targets-gas-company-jeddah"
   },
   {
-   "n": 43,
+   "n": 41,
    "name": {
     "ko": "아나돌루통신 (Anadolu Agency, 12/20) — 후티, 사우디 항구·에너지시설 3곳 공격 주장",
     "en": "Anadolu Agency (20 Dec) — Houthis claim 3 attacks on Saudi ports and energy facilities",
@@ -1490,7 +1458,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413"
   },
   {
-   "n": 44,
+   "n": 42,
    "name": {
     "ko": "더 내셔널 (The National, 12/21) — 지잔 항 피격으로 필리핀인 근로자 1명 사망·2명 부상",
     "en": "The National (21 Dec) — Filipino worker killed, two others injured in attack on Jazan port",
@@ -1506,7 +1474,7 @@
    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
   },
   {
-   "n": 45,
+   "n": 43,
    "name": {
     "ko": "아샤르크 알아우사트 아랍어판 (Asharq Al-Awsat, 12/21) — 지잔 항 피격, 1명 사망·2명 부상",
     "en": "Asharq Al-Awsat Arabic (21 Dec) — Jazan port attack kills one worker, injures two",
@@ -1522,7 +1490,7 @@
    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355101-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%8D-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D9%85%D9%84-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
   },
   {
-   "n": 46,
+   "n": 44,
    "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
@@ -1538,7 +1506,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 47,
+   "n": 45,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1554,7 +1522,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 48,
+   "n": 46,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1570,7 +1538,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 49,
+   "n": 47,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1586,7 +1554,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 50,
+   "n": 48,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
     "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
@@ -1602,7 +1570,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
   },
   {
-   "n": 51,
+   "n": 49,
    "name": {
     "ko": "Planefinder (QR1185)",
     "en": "Planefinder (QR1185)",
@@ -1618,7 +1586,7 @@
    "url": "https://planefinder.net/data/flight/QR1185"
   },
   {
-   "n": 52,
+   "n": 50,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1634,7 +1602,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 53,
+   "n": 51,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1650,7 +1618,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 54,
+   "n": 52,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1666,7 +1634,7 @@
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
   },
   {
-   "n": 55,
+   "n": 53,
    "date": "2026-12-22",
    "kind": "언론 보도",
    "name": {
@@ -1682,7 +1650,7 @@
    "url": "https://www.aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645"
   },
   {
-   "n": 56,
+   "n": 54,
    "date": "2026-12-22",
    "kind": "언론 보도",
    "name": {
@@ -1698,7 +1666,7 @@
    "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html"
   },
   {
-   "n": 57,
+   "n": 55,
    "kind": "항공편 추적",
    "date": "2026-12-23",
    "name": {
@@ -1712,6 +1680,38 @@
     "ar": "QR1151 الدمام→الدوحة: تظهر هابطة يوميًا من 16 إلى 23 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1151"
+  },
+  {
+   "n": 56,
+   "date": "2026-12-23",
+   "kind": "언론 보도",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/23/live-saudi-arabia-houthis/",
+   "name": {
+    "ko": "더 내셔널 (The National, 12/23 04:14 UTC 갱신) — 사우디, 서부 지역 향한 후티 미사일·드론 요격",
+    "en": "The National (updated 04:14 UTC, 23 Dec) — Saudi Arabia intercepts Houthi missile and drone in western region",
+    "ar": "ذا ناشونال (The National، حُدِّث 04:14 بتوقيت UTC، 23 ديسمبر) — السعودية تعترض صاروخًا وطائرة مسيّرة حوثيين في المنطقة الغربية"
+   },
+   "what": {
+    "ko": "12/23 갱신: 방공망이 후티가 발사한 순항미사일 1기와 드론 1기를 요격했고, 드론은 서부 사우디 상공에서 요격·파괴됐다고 연합군이 발표. 목표 도시 미기재, 피해·사상자·공항 영향 언급 없음.",
+    "en": "Updated 23 Dec: air defences intercepted a cruise missile and a drone launched by the Houthis; the coalition said the drone was intercepted and destroyed over western Saudi Arabia. No target city named; no damage, casualties or airport impact mentioned.",
+    "ar": "حُدِّث في 23 ديسمبر: اعترضت الدفاعات الجوية صاروخًا جوّالًا وطائرة مسيّرة أطلقهما الحوثيون، وأعلن التحالف أن المسيّرة اعتُرضت ودُمّرت فوق غرب السعودية. لم تُذكر المدينة المستهدفة، ولا أضرار أو إصابات أو تأثير على المطارات."
+   }
+  },
+  {
+   "n": 57,
+   "date": "2026-12-23",
+   "kind": "언론 보도",
+   "url": "https://tribune.com.pk/story/2647031/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia",
+   "name": {
+    "ko": "익스프레스 트리뷴 (Express Tribune, 12/23 06:48 UTC) — 연합군, 서부 향한 후티 순항미사일·드론 요격",
+    "en": "Express Tribune (06:48 UTC, 23 Dec) — Coalition intercepts Houthi cruise missile and drone targeting western Saudi Arabia",
+    "ar": "إكسبريس تريبيون (Express Tribune، 06:48 بتوقيت UTC، 23 ديسمبر) — التحالف يعترض صاروخًا جوّالًا وطائرة مسيّرة حوثيين باتجاه غرب السعودية"
+   },
+   "what": {
+    "ko": "12/23 게재: 연합군 대변인 투르키 알말리키가 X의 별도 성명에서 수요일 새벽 서부 사우디를 향한 후티 순항미사일 1기와 드론 1기를 요격·파괴했다고 발표. 목표·사상자·피해는 즉시 공개하지 않음. 공항 언급 없음.",
+    "en": "Published 23 Dec: coalition spokesman Turki al-Maliki said in separate statements on X that a Houthi cruise missile and a drone heading toward western Saudi Arabia were intercepted and destroyed early on Wednesday. Targets, casualties and damage were not immediately disclosed. No airport mentioned.",
+    "ar": "نُشر 23 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيانين منفصلين على منصة إكس اعتراض وتدمير صاروخ جوّال وطائرة مسيّرة حوثيين باتجاه غرب السعودية فجر الأربعاء. ولم يُكشف فورًا عن الأهداف أو الإصابات أو الأضرار. لم يُذكر أي مطار."
+   }
   }
  ]
 }

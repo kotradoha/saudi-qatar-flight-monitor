@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:38:00+03:00",
+ "updated_at": "2026-12-24T20:50:00+03:00",
  "window_start": "2026-12-24",
  "pills": [
   {
@@ -266,13 +266,14 @@
     "ar": "QR1229 المغادرة 17:35 والوصول 19:25 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/21까지 매회 운항 기록(항공편 추적 사이트 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating on every scheduled day up to 21 Dec (according to one flight-tracking site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 21 ديسمبر (وفق موقع تتبّع رحلات واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/24까지 매회 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating on every scheduled day up to 24 Dec (according to flight-tracking sites, some dates from only one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 24 ديسمبر (وفق مواقع تتبّع الرحلات، وبعض التواريخ وفق موقع واحد فقط، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     20,
-    23
+    23,
+    56
    ]
   },
   {
@@ -593,7 +594,8 @@
    ],
    "refs": [
     20,
-    23
+    23,
+    56
    ]
   },
   {
@@ -1108,18 +1110,18 @@
   {
    "n": 20,
    "name": {
-    "ko": "Trip.com (QR1229)",
-    "en": "Trip.com (QR1229)",
-    "ar": "Trip.com (QR1229)"
+    "ko": "Planefinder (QR1229)",
+    "en": "Planefinder (QR1229)",
+    "ar": "Planefinder (QR1229)"
    },
-   "date": "2026-12-21",
+   "date": "2026-12-24",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1229 하일→도하: 12/21까지 월·목·토 매회 도착 표시",
-    "en": "QR1229 Hail→Doha: shown as arrived every Mon, Thu and Sat up to 21 Dec",
-    "ar": "QR1229 حائل→الدوحة: تظهر واصلة كل اثنين وخميس وسبت حتى 21 ديسمبر"
+    "ko": "QR1229 하일→도하: 12/3~12/24 월·목·토 매회 실제 출발·도착 시각 표시",
+    "en": "QR1229 Hail→Doha: actual departure and arrival times shown for every Mon, Thu and Sat flight 3–24 Dec",
+    "ar": "QR1229 حائل→الدوحة: تظهر أوقات الإقلاع والوصول الفعلية لكل رحلة اثنين وخميس وسبت من 3 إلى 24 ديسمبر"
    },
-   "url": "https://www.trip.com/flights/status-qr1229/"
+   "url": "https://planefinder.net/data/flight/QR1229/history/5-61397245"
   },
   {
    "n": 21,
@@ -1156,9 +1158,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/24 19:37경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 19:37, 24 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 19:37، 24 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/24 20:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 20:40, 24 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 20:40، 24 ديسمبر)"
    },
    "date": "2026-12-24",
    "kind": "항공사 공지",
@@ -1680,6 +1682,22 @@
     "ar": "QR1171 الرياض→الدوحة: تظهر واصلة يوميًا من 20 إلى 24 ديسمبر"
    },
    "url": "https://aviability.com/flight-status/status-qr1171-qatar-airways"
+  },
+  {
+   "n": 56,
+   "name": {
+    "ko": "Flightradar24 (QR1229)",
+    "en": "Flightradar24 (QR1229)",
+    "ar": "Flightradar24 (QR1229)"
+   },
+   "date": "2026-12-24",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "QR1229 하일→도하: 12/17, 12/19, 12/21, 12/24 착륙 표시",
+    "en": "QR1229 Hail→Doha: shown as landed on 17, 19, 21 and 24 Dec",
+    "ar": "QR1229 حائل→الدوحة: تظهر هابطة في 17 و19 و21 و24 ديسمبر"
+   },
+   "url": "https://www.flightradar24.com/data/flights/qr1229"
   }
  ]
 }

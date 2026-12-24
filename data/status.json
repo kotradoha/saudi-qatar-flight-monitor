@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:50:00+03:00",
+ "updated_at": "2026-12-24T15:50:00+03:00",
  "window_start": "2026-12-24",
  "pills": [
   {
@@ -1623,16 +1623,16 @@
   {
    "n": 52,
    "kind": "항공편 추적",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "name": {
     "ko": "Flightradar24 (QR1151)",
     "en": "Flightradar24 (QR1151)",
     "ar": "Flightradar24 (QR1151)"
    },
    "what": {
-    "ko": "QR1151 담맘→도하: 12/16~12/23 매일 착륙 표시",
-    "en": "QR1151 Dammam→Doha: shown as landed every day 16–23 Dec",
-    "ar": "QR1151 الدمام→الدوحة: تظهر هابطة يوميًا من 16 إلى 23 ديسمبر"
+    "ko": "QR1151 담맘→도하: 12/16~12/24 매일 착륙 표시",
+    "en": "QR1151 Dammam→Doha: shown as landed every day 16–24 Dec",
+    "ar": "QR1151 الدمام→الدوحة: تظهر هابطة يوميًا من 16 إلى 24 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1151"
   },

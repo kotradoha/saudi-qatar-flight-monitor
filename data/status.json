@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T07:45:00+03:00",
+ "updated_at": "2026-12-24T08:45:00+03:00",
  "window_start": "2026-12-24",
  "pills": [
   {
@@ -16,9 +16,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편은 11/24~12/23, 메디나 QR1175편은 11/24~12/23 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah have records of operating every day from 24 Nov to 23 Dec, and QR1175 from Madinah from 24 Nov to 23 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
-    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة يوميًا من 24 نوفمبر إلى 23 ديسمبر، والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 23 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편은 11/24~12/23, 메디나 QR1175편은 11/24~12/24 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah have records of operating every day from 24 Nov to 23 Dec, and QR1175 from Madinah from 24 Nov to 24 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
+    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة يوميًا من 24 نوفمبر إلى 23 ديسمبر، والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 24 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
    },
    "refs": [
     6,
@@ -28,7 +28,8 @@
     24,
     31,
     34,
-    49
+    49,
+    58
    ]
   },
   {
@@ -232,14 +233,15 @@
     "ar": "QR1175 المغادرة 04:50 والوصول 06:55 (حسب الجدول)"
    },
    "note": {
-    "ko": "11/24~12/23 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating every day from 24 Nov to 23 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 23 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "11/24~12/24 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating every day from 24 Nov to 24 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 24 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     24,
     25,
-    34
+    34,
+    58
    ]
   },
   {
@@ -530,7 +532,8 @@
    "refs": [
     24,
     25,
-    34
+    34,
+    58
    ]
   },
   {
@@ -1189,9 +1192,9 @@
   {
    "n": 25,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/24 07:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 07:40, 24 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 07:40، 24 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/24 08:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 08:40, 24 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 08:40، 24 ديسمبر)"
    },
    "date": "2026-12-24",
    "kind": "항공사 공지",
@@ -1200,7 +1203,7 @@
     "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
     "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en-sg/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
   {
    "name": {
@@ -1713,6 +1716,22 @@
     "en": "Coalition spokesman Turki Al-Malki announced on Wednesday evening (23 Dec) the interception of a Houthi ballistic missile aimed at the Eastern Province and four drones aimed at the Riyadh region. Reports that falling debris caused no injuries. No airport mentioned.",
     "ar": "أعلن المتحدث باسم التحالف تركي المالكي مساء الأربعاء (23 ديسمبر) اعتراض صاروخ باليستي حوثي أُطلق باتجاه المنطقة الشرقية وأربع مسيّرات باتجاه منطقة الرياض. وأفادت بأن الشظايا المتساقطة لم تُسفر عن إصابات. لم يُذكر أي مطار."
    }
+  },
+  {
+   "n": 58,
+   "name": {
+    "ko": "Flightradar24 (QR1175)",
+    "en": "Flightradar24 (QR1175)",
+    "ar": "Flightradar24 (QR1175)"
+   },
+   "date": "2026-12-24",
+   "kind": "항공편 추적",
+   "what": {
+    "ko": "QR1175 메디나→도하: 12/17~12/24 매일 착륙 표시",
+    "en": "QR1175 Madinah→Doha: shown as landed every day 17–24 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر كهابطة يوميًا من 17 إلى 24 ديسمبر"
+   },
+   "url": "https://www.flightradar24.com/data/flights/qr1175"
   }
  ]
 }

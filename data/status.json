@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:36:00+03:00",
+ "updated_at": "2026-12-25T21:36:00+03:00",
  "window_start": "2026-12-25",
  "pills": [
   {
@@ -33,13 +33,12 @@
   },
   {
    "html": {
-    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 리야드는 카타르항공 QR1171편이 11/28~12/25 매일, 사우디아 SV540편이 12/2~12/24 월·수·목·금·토 운항 기록이 있으나, QR1239편은 12/21~12/23 결항으로 표시됩니다. 담맘은 QR1151편이 12/25, QR1155편이 12/24까지 매일 운항 기록이 있으나, QR1157편은 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
-    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 25 Dec, and Saudia SV540 on Mon, Wed, Thu, Fri and Sat from 2 to 24 Dec, but QR1239 is shown as cancelled from 21 to 23 Dec. From Dammam, QR1151 has records of operating every day up to 25 Dec and QR1155 up to 24 Dec, but QR1157 has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement).",
-    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 25 ديسمبر، ورحلة الخطوط السعودية SV540 أيام الاثنين والأربعاء والخميس والجمعة والسبت من 2 إلى 24 ديسمبر، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر. ومن الدمام، سُجّل تسيير الرحلة QR1151 يوميًا حتى 25 ديسمبر والرحلة QR1155 حتى 24 ديسمبر، لكن لا توجد سجلات لتسيير الرحلة QR1157 (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
+    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 리야드는 카타르항공 QR1171편이 11/28~12/25 매일, 사우디아 SV540편이 12/2~12/24 월·수·목·금·토 운항 기록이 있으나, QR1239편은 12/21~12/23 결항으로 표시됩니다. 담맘은 QR1151·QR1155편이 12/25까지 매일 운항 기록이 있으나, QR1157편은 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
+    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 25 Dec, and Saudia SV540 on Mon, Wed, Thu, Fri and Sat from 2 to 24 Dec, but QR1239 is shown as cancelled from 21 to 23 Dec. From Dammam, QR1151 and QR1155 have records of operating every day up to 25 Dec, but QR1157 has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement).",
+    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 25 ديسمبر، ورحلة الخطوط السعودية SV540 أيام الاثنين والأربعاء والخميس والجمعة والسبت من 2 إلى 24 ديسمبر، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر. ومن الدمام، سُجّل تسيير الرحلتين QR1151 وQR1155 يوميًا حتى 25 ديسمبر، لكن لا توجد سجلات لتسيير الرحلة QR1157 (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
    },
    "refs": [
     21,
-    25,
     27,
     32,
     41,
@@ -47,7 +46,8 @@
     48,
     49,
     55,
-    57
+    57,
+    58
    ]
   },
   {
@@ -148,9 +148,9 @@
     "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1151은 12/25, QR1155는 12/24까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(12/23 연합군 미사일 요격 발표).",
-    "en": "QR1151 has records of operating every day up to 25 Dec, and QR1155 up to 24 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (the coalition announced a missile interception on 23 Dec).",
-    "ar": "سُجّل تسيير الرحلة QR1151 يوميًا حتى 25 ديسمبر، والرحلة QR1155 حتى 24 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (أعلن التحالف اعتراض صاروخ في 23 ديسمبر)."
+    "ko": "QR1151·QR1155 모두 12/25까지 매일 운항 기록. QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(12/23 연합군 미사일 요격 발표).",
+    "en": "QR1151 and QR1155 have records of operating every day up to 25 Dec. QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (the coalition announced a missile interception on 23 Dec).",
+    "ar": "سُجّل تسيير الرحلتين QR1151 وQR1155 يوميًا حتى 25 ديسمبر. وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (أعلن التحالف اعتراض صاروخ في 23 ديسمبر)."
    },
    "refs": [
     8,
@@ -163,7 +163,8 @@
     41,
     49,
     53,
-    57
+    57,
+    58
    ]
   },
   {
@@ -1159,9 +1160,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/25 20:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 20:40, 25 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 20:40، 25 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/25 21:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 21:40, 25 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 21:40، 25 ديسمبر)"
    },
    "date": "2026-12-25",
    "kind": "항공사 공지",
@@ -1451,12 +1452,12 @@
     "en": "Flightradar24 (QR1155)",
     "ar": "Flightradar24 (QR1155)"
    },
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1155 담맘→도하: 12/12~12/23 매일 착륙 표시",
-    "en": "QR1155 Dammam→Doha: shown as landed every day 12–23 Dec",
-    "ar": "QR1155 الدمام→الدوحة: تظهر هابطة يوميًا من 12 إلى 23 ديسمبر"
+    "ko": "QR1155 담맘→도하: 12/12~12/24 매일 착륙 표시",
+    "en": "QR1155 Dammam→Doha: shown as landed every day 12–24 Dec",
+    "ar": "QR1155 الدمام→الدوحة: تظهر هابطة يوميًا من 12 إلى 24 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
@@ -1715,6 +1716,22 @@
     "ar": "QR1151 الدمام→الدوحة: تظهر واصلة في 25 ديسمبر"
    },
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
+  },
+  {
+   "n": 58,
+   "date": "2026-12-25",
+   "kind": "항공편 추적",
+   "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh",
+   "name": {
+    "ko": "Aviability (QR1155)",
+    "en": "Aviability (QR1155)",
+    "ar": "Aviability (QR1155)"
+   },
+   "what": {
+    "ko": "QR1155 담맘→도하: 12/25 도착 표시",
+    "en": "QR1155 Dammam→Doha: arrival shown on 25 Dec",
+    "ar": "QR1155 الدمام→الدوحة: يظهر الوصول في 25 ديسمبر"
+   }
   }
  ]
 }

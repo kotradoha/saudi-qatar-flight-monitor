@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:50:00+03:00",
+ "updated_at": "2026-12-25T12:50:00+03:00",
  "window_start": "2026-12-25",
  "pills": [
   {
@@ -63,9 +63,9 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/20 지잔 산업항이 피격돼 1명이 숨지고 2명이 다쳤고(사우디 에너지부 발표), 12/23에도 서부·리야드·동부 지역을 향한 드론·미사일이 요격됐습니다(연합군 발표, 피해 보고 없음). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 20 Dec Jazan industrial port was hit, killing one person and injuring two (per the Saudi Energy Ministry), and on 23 Dec drones and missiles aimed at western Saudi Arabia, the Riyadh region and the Eastern Province were intercepted (per the coalition; no damage reported). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية)، وفي 23 ديسمبر جرى اعتراض مسيّرات وصواريخ أُطلقت باتجاه المنطقة الغربية ومنطقة الرياض والمنطقة الشرقية (وفق التحالف، دون الإبلاغ عن أضرار). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/20 지잔 산업항이 피격돼 1명이 숨지고 2명이 다쳤고(사우디 에너지부 발표), 12/23에는 서부·리야드·동부, 12/25에는 리야드 지역을 향한 드론·미사일이 요격됐습니다(연합군 발표, 피해 보고 없음). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 20 Dec Jazan industrial port was hit, killing one person and injuring two (per the Saudi Energy Ministry), and drones and missiles aimed at western Saudi Arabia, the Riyadh region and the Eastern Province on 23 Dec, and at the Riyadh region on 25 Dec, were intercepted (per the coalition; no damage reported). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية)، وجرى اعتراض مسيّرات وصواريخ أُطلقت في 23 ديسمبر باتجاه المنطقة الغربية ومنطقة الرياض والمنطقة الشرقية، وفي 25 ديسمبر باتجاه منطقة الرياض (وفق التحالف، دون الإبلاغ عن أضرار). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
@@ -1158,9 +1158,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/25 11:50경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 11:50, 25 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 11:50، 25 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/25 12:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 12:40, 25 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 12:40، 25 ديسمبر)"
    },
    "date": "2026-12-25",
    "kind": "항공사 공지",
@@ -1621,18 +1621,18 @@
   },
   {
    "n": 52,
-   "date": "2026-12-23",
+   "date": "2026-12-25",
    "kind": "언론 보도",
-   "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-3017507",
+   "url": "https://english.aawsat.com/gulf/5356756-coalition-air-defenses-intercept-destroy-drone-launched-houthis-riyadh-region",
    "name": {
-    "ko": "아랍뉴스 (Arab News, 12/23 09:47 UTC) — 연합군, 리야드 향한 후티 드론 요격",
-    "en": "Arab News (09:47 UTC, 23 Dec) — Coalition intercepts Houthi drone launched toward Riyadh",
-    "ar": "عرب نيوز (Arab News، 09:47 بتوقيت UTC، 23 ديسمبر) — التحالف يعترض طائرة مسيّرة حوثية أُطلقت باتجاه الرياض"
+    "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/25) — 연합군, 리야드 향한 후티 드론 요격",
+    "en": "Asharq Al-Awsat (25 Dec) — Coalition intercepts Houthi drone launched toward Riyadh",
+    "ar": "الشرق الأوسط (Asharq Al-Awsat، 25 ديسمبر) — التحالف يعترض طائرة مسيّرة حوثية أُطلقت باتجاه الرياض"
    },
    "what": {
-    "ko": "12/23 게재: 연합군이 수요일(12/23) 후티가 리야드 지역을 향해 발사한 드론 1기를 방공망이 요격·파괴했다고 발표, 추가 세부 내용 없음. 피해·사상자·공항 영향 언급 없음.",
-    "en": "Published 23 Dec: the coalition said air defences intercepted and destroyed a drone launched by the Houthis toward the Riyadh region on Wednesday (23 Dec), giving no further details. No damage, casualties or airport impact mentioned.",
-    "ar": "نُشر 23 ديسمبر: أعلن التحالف أن الدفاعات الجوية اعترضت ودمّرت طائرة مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض يوم الأربعاء (23 ديسمبر)، دون تفاصيل إضافية. لم تُذكر أضرار أو إصابات أو تأثير على المطارات."
+    "ko": "12/25 09:08 게재: 연합군 대변인 투르키 알말리키가 금요일(12/25) 후티가 리야드 지역을 향해 발사한 드론을 요격·파괴했고 파편으로 인한 부상자는 없다고 발표. 공항 언급 없음.",
+    "en": "Published 09:08, 25 Dec: coalition spokesman Turki Al-Maliki said on Friday (25 Dec) that a drone launched by the Houthis toward the Riyadh region was intercepted and destroyed, with no injuries from debris. No mention of airports.",
+    "ar": "نُشر 09:08، 25 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي يوم الجمعة (25 ديسمبر) اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض، دون إصابات جراء الشظايا. لا ذكر للمطارات."
    }
   },
   {

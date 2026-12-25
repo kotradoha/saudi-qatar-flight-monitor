@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:45:00+03:00",
+ "updated_at": "2026-12-25T03:38:00+03:00",
  "window_start": "2026-12-25",
  "pills": [
   {
@@ -810,7 +810,7 @@
     "en": "Flightradar24 (SV542)",
     "ar": "Flightradar24 (SV542)"
    },
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "kind": "항공편 추적",
    "what": {
     "ko": "SV542 제다→도하: 12/14, 12/16, 12/20~12/23 착륙 표시, 12/27·12/28 편은 확인 당시 예정",
@@ -1146,21 +1146,21 @@
     "en": "Aviability (QR1175)",
     "ar": "Aviability (QR1175)"
    },
-   "date": "2026-12-23",
+   "date": "2026-12-25",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 11/24~12/23 매일 도착 표시",
-    "en": "QR1175 Madinah→Doha: shown as arrived every day 24 Nov–23 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 23 ديسمبر"
+    "ko": "QR1175 메디나→도하: 11/24~12/24 매일 도착 표시",
+    "en": "QR1175 Madinah→Doha: shown as arrived every day 24 Nov–24 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 24 ديسمبر"
    },
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/25 02:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 02:40, 25 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 02:40، 25 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/25 03:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 03:40, 25 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:40، 25 ديسمبر)"
    },
    "date": "2026-12-25",
    "kind": "항공사 공지",

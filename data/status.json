@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:36:00+03:00",
+ "updated_at": "2026-12-26T10:36:00+03:00",
  "window_start": "2026-12-26",
  "pills": [
   {
@@ -1161,9 +1161,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/26 08:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 08:40, 26 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 08:40، 26 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/26 10:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 10:40, 26 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 10:40، 26 ديسمبر)"
    },
    "date": "2026-12-26",
    "kind": "항공사 공지",
@@ -1549,12 +1549,12 @@
     "en": "Flightradar24 (QR1171)",
     "ar": "Flightradar24 (QR1171)"
    },
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1171 리야드→도하: 12/14~12/24 매일 착륙 표시, 예정 11:45 → 13:15",
-    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–24 Dec; scheduled 11:45 → 13:15",
-    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 24 ديسمبر؛ والموعد المجدول 11:45 → 13:15"
+    "ko": "QR1171 리야드→도하: 12/14~12/25 매일 착륙 표시, 예정 11:45 → 13:15",
+    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–25 Dec; scheduled 11:45 → 13:15",
+    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 25 ديسمبر؛ والموعد المجدول 11:45 → 13:15"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },

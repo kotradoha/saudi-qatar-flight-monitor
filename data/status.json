@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:38:00+03:00",
+ "updated_at": "2026-12-27T01:37:00+03:00",
  "window_start": "2026-12-27",
  "pills": [
   {
@@ -1174,9 +1174,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/27 00:37경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 00:37, 27 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:37، 27 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/27 01:37경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 01:37, 27 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 01:37، 27 ديسمبر)"
    },
    "date": "2026-12-27",
    "kind": "항공사 공지",
@@ -1185,7 +1185,7 @@
     "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
     "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en-sg/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
   {
    "n": 24,

@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-26T17:36:00+03:00",
+ "updated_at": "2026-12-26T18:36:00+03:00",
  "window_start": "2026-12-26",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>12/26(토) 리야드 요격 미사일 파편 낙하</b>: 2명 사망·24명 부상, 민간 시설 일부 피해 (사우디 민방위청 발표, 공항 영향 보도 없음)",
+    "en": "<b>26 Dec (Sat) Riyadh: debris from intercepted missile</b>: 2 killed, 24 injured, limited damage to civilian property (Saudi Civil Defense; no airport impact reported)",
+    "ar": "<b>26 ديسمبر (السبت) الرياض: سقوط شظايا صاروخ تم اعتراضه</b>: مقتل شخصين وإصابة 24، وأضرار محدودة في ممتلكات مدنية (الدفاع المدني السعودي، ولم يُبلَّغ عن تأثر المطار)"
+   },
+   "refs": [
+    59,
+    60,
+    61
+   ]
+  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -63,21 +75,21 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/20 지잔 산업항이 피격돼 1명이 숨지고 2명이 다쳤고(사우디 에너지부 발표), 12/23에는 서부·리야드·동부, 12/25·12/26에는 리야드 지역을 향한 드론·미사일이 요격됐습니다(연합군 발표, 피해 보고 없음). 후티는 12/5 메카·메디나 상공을 제외한 사우디 영공이 곧 안전하지 않을 것이라고 경고했고, 12/19에는 제다 항 등 홍해 연안 항구를 공격하겠다고 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 20 Dec Jazan industrial port was hit, killing one person and injuring two (per the Saudi Energy Ministry), and drones and missiles aimed at western Saudi Arabia, the Riyadh region and the Eastern Province on 23 Dec, and at the Riyadh region on 25 and 26 Dec, were intercepted (per the coalition; no damage reported). On 5 Dec the Houthis warned that Saudi airspace except over Makkah and Madinah would soon be unsafe, and on 19 Dec threatened to attack Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص وإصابة اثنين (وفق وزارة الطاقة السعودية)، وجرى اعتراض مسيّرات وصواريخ أُطلقت في 23 ديسمبر باتجاه المنطقة الغربية ومنطقة الرياض والمنطقة الشرقية، وفي 25 و26 ديسمبر باتجاه منطقة الرياض (وفق التحالف، دون الإبلاغ عن أضرار). وحذّر الحوثيون في 5 ديسمبر من أن الأجواء السعودية باستثناء أجواء مكة المكرمة والمدينة المنورة ستصبح قريبًا غير آمنة، وهدّدوا في 19 ديسمبر بمهاجمة ميناء جدة وموانئ أخرى على البحر الأحمر (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤습니다(사우디 민방위청 발표). 12/20에는 지잔 산업항이 피격돼 1명이 숨졌고(사우디 에너지부 발표), 12/23·12/25에도 리야드·동부·서부를 향한 드론·미사일이 요격됐습니다(연합군 발표). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라고 경고했고, 제다 항 등 홍해 연안 항구 공격을 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense). On 20 Dec Jazan industrial port was hit, killing one person (per the Saudi Energy Ministry), and on 23 and 25 Dec drones and missiles aimed at Riyadh, the Eastern Province and western Saudi Arabia were intercepted (per the coalition). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe, and threatened Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي). وفي 20 ديسمبر تعرّض الميناء الصناعي في جازان لهجوم أسفر عن مقتل شخص (وفق وزارة الطاقة السعودية)، وفي 23 و25 ديسمبر جرى اعتراض مسيّرات وصواريخ أُطلقت باتجاه الرياض والمنطقة الشرقية والمنطقة الغربية (وفق التحالف). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، وهدّدوا ميناء جدة وموانئ البحر الأحمر الأخرى (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
     33,
     34,
     38,
-    39,
     44,
     50,
     51,
     52,
-    59
+    60,
+    61
    ]
   }
  ],
@@ -1161,9 +1173,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/26 17:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 17:40, 26 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:40، 26 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/26 18:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 18:40, 26 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:40، 26 ديسمبر)"
    },
    "date": "2026-12-26",
    "kind": "항공사 공지",
@@ -1748,6 +1760,38 @@
     "ko": "12/26 게재: 연합군 대변인 투르키 알말리키가 X 성명에서 토요일(12/26) 후티가 리야드 지역을 향해 발사한 순항미사일을 요격·파괴했다고 발표. 목표·사상자·피해 세부 내용은 밝히지 않음. 공항 언급 없음.",
     "en": "Published 26 Dec: coalition spokesman Turki Al-Maliki said in a statement on X that a cruise missile launched by the Houthis toward the Riyadh region was intercepted and destroyed on Saturday (26 Dec). No details given on the target, casualties or damage. No mention of airports.",
     "ar": "نُشر 26 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيان على منصة X اعتراض وتدمير صاروخ كروز أطلقه الحوثيون باتجاه منطقة الرياض يوم السبت (26 ديسمبر)، دون تفاصيل عن الهدف أو الإصابات أو الأضرار. لا ذكر للمطارات."
+   }
+  },
+  {
+   "n": 60,
+   "date": "2026-12-26",
+   "kind": "언론 보도",
+   "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856",
+   "name": {
+    "ko": "아랍뉴스 (Arab News, 12/26) — 리야드 미사일 파편 낙하로 2명 사망·24명 부상",
+    "en": "Arab News (26 Dec) — Two killed, 24 injured by missile debris in Riyadh",
+    "ar": "عرب نيوز (26 ديسمبر) — مقتل شخصين وإصابة 24 جراء شظايا صاروخ في الرياض"
+   },
+   "what": {
+    "ko": "12/26 14:35 UTC 게재: 사우디 민방위청이 요격된 후티 순항미사일 파편이 리야드에 떨어져 여성 2명(이집트·시리아 국적)이 숨지고 24명(사우디인 8명, 외국인 16명)이 다쳤으며 민간 재산에 제한적 피해가 났다고 발표. 공항 언급 없음.",
+    "en": "Published 14:35 UTC, 26 Dec: Saudi Civil Defense said debris from an intercepted Houthi cruise missile fell in Riyadh, killing two women (Egyptian and Syrian) and injuring 24 (8 Saudis, 16 foreign nationals), with limited damage to civilian property. No mention of airports.",
+    "ar": "نُشر 26 ديسمبر الساعة 14:35 بتوقيت UTC: أعلن الدفاع المدني السعودي سقوط شظايا صاروخ كروز حوثي تم اعتراضه في الرياض، ما أسفر عن مقتل امرأتين (مصرية وسورية) وإصابة 24 شخصًا (8 سعوديين و16 من جنسيات أخرى)، مع أضرار مادية محدودة في ممتلكات مدنية. لا ذكر للمطارات."
+   }
+  },
+  {
+   "n": 61,
+   "date": "2026-12-26",
+   "kind": "언론 보도",
+   "url": "https://www.cp24.com/news/world/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
+   "name": {
+    "ko": "AP 통신 (CP24 게재, 12/26) — 리야드 요격 미사일 파편으로 여성 2명 사망",
+    "en": "AP (via CP24, 26 Dec) — 2 women killed in Riyadh by debris from intercepted missile",
+    "ar": "أسوشيتد برس (عبر CP24، 26 ديسمبر) — مقتل امرأتين في الرياض جراء شظايا صاروخ تم اعتراضه"
+   },
+   "what": {
+    "ko": "12/26 15:22 UTC 게재: 연합군이 리야드 상공에서 순항미사일을 요격했고, 사우디 민방위청은 파편으로 2명 사망·24명 부상, 민간 시설 피해를 발표. 후티는 리야드 발전소 2곳을 공격했다고 주장(후티 측 주장). 공항·항공편 영향 보도 없음.",
+    "en": "Published 15:22 UTC, 26 Dec: the coalition intercepted a cruise missile over Riyadh; Saudi Civil Defense reported 2 dead, 24 injured and damage to civilian facilities from debris. The Houthis claimed to have struck two power stations in Riyadh (Houthi claim). No airport or flight impact reported.",
+    "ar": "نُشر 26 ديسمبر الساعة 15:22 بتوقيت UTC: اعترض التحالف صاروخ كروز فوق الرياض، وأعلن الدفاع المدني السعودي مقتل شخصين وإصابة 24 وتضرر منشآت مدنية جراء الشظايا. وادّعى الحوثيون استهداف محطتين للكهرباء في الرياض (ادعاء حوثي). لم يُبلَّغ عن تأثر المطار أو الرحلات."
    }
   }
  ]

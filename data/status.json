@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T05:36:00+03:00",
+ "updated_at": "2026-12-26T06:36:00+03:00",
  "window_start": "2026-12-26",
  "pills": [
   {
@@ -1293,12 +1293,12 @@
     "en": "Planefinder (QR1175)",
     "ar": "Planefinder (QR1175)"
    },
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 12/10~12/23 매일 실제 출발·도착 시각 표시",
-    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–23 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 23 ديسمبر"
+    "ko": "QR1175 메디나→도하: 12/10~12/25 매일 실제 출발·도착 시각 표시",
+    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–25 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 25 ديسمبر"
    },
    "url": "https://planefinder.net/data/flight/QR1175"
   },

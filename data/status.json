@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T22:36:00+03:00",
+ "updated_at": "2026-12-26T23:36:00+03:00",
  "window_start": "2026-12-26",
  "pills": [
   {
@@ -1253,7 +1253,7 @@
   },
   {
    "n": 28,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "kind": "항공편 추적",
    "url": "https://aviability.com/flight-number/flight-qr1185-qatar-airways",
    "name": {
@@ -1262,9 +1262,9 @@
     "ar": "Aviability (QR1185)"
    },
    "what": {
-    "ko": "QR1185 제다→도하: 11/24~12/25 매일 도착 표시",
-    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–25 Dec",
-    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 25 ديسمبر"
+    "ko": "QR1185 제다→도하: 11/24~12/26 매일 도착 표시",
+    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–26 Dec",
+    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 26 ديسمبر"
    }
   },
   {

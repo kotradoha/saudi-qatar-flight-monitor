@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T11:36:00+03:00",
+ "updated_at": "2026-12-26T12:36:00+03:00",
  "window_start": "2026-12-26",
  "pills": [
   {
@@ -16,9 +16,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편은 11/24~12/25, 메디나 QR1175편은 11/24~12/25 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah have records of operating every day from 24 Nov to 25 Dec, and QR1175 from Madinah from 24 Nov to 25 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
-    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة يوميًا من 24 نوفمبر إلى 25 ديسمبر، والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 25 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편은 11/24~12/26, 메디나 QR1175편은 11/24~12/25 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah have records of operating every day from 24 Nov to 26 Dec, and QR1175 from Madinah from 24 Nov to 25 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
+    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة يوميًا من 24 نوفمبر إلى 26 ديسمبر، والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 25 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
    },
    "refs": [
     6,
@@ -192,9 +192,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/25 매일, 사우디아 SV542는 12/20~12/23 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 25 Dec, and Saudia SV542 from 20 to 23 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 25 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~12/26 매일, 사우디아 SV542는 12/20~12/23 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/20 제다 가스회사가 드론 공격을 받았고(연합군 발표), 후티는 같은 날 제다 항도 공격했다고 주장(후티 측 주장, 확인되지 않음). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 26 Dec, and Saudia SV542 from 20 to 23 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 20 Dec a Jeddah gas company was attacked by a drone (per the coalition), and the Houthis claimed to have attacked Jeddah port the same day (Houthi claim, unconfirmed). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 26 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 20 ديسمبر تعرّضت شركة غاز في جدة لهجوم بطائرة مسيّرة (وفق التحالف)، وادّعى الحوثيون مهاجمة ميناء جدة في اليوم نفسه (ادعاء حوثي، غير مؤكد). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     1,
@@ -1161,9 +1161,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/26 10:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 10:40, 26 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 10:40، 26 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/26 12:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 12:40, 26 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 12:40، 26 ديسمبر)"
    },
    "date": "2026-12-26",
    "kind": "항공사 공지",
@@ -1172,7 +1172,7 @@
     "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
     "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en-za/travel-alerts.html"
   },
   {
    "n": 24,
@@ -1513,18 +1513,18 @@
   {
    "n": 45,
    "name": {
-    "ko": "Planefinder (QR1185)",
-    "en": "Planefinder (QR1185)",
-    "ar": "Planefinder (QR1185)"
+    "ko": "Flightradar24 (QR1185)",
+    "en": "Flightradar24 (QR1185)",
+    "ar": "Flightradar24 (QR1185)"
    },
-   "date": "2026-12-21",
+   "date": "2026-12-26",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1185 제다→도하: 12/10~12/21 매일 실제 출발·도착 시각 표시",
-    "en": "QR1185 Jeddah→Doha: actual departure and arrival times shown every day 10–21 Dec",
-    "ar": "QR1185 جدة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 21 ديسمبر"
+    "ko": "QR1185 제다→도하: 12/20~12/26 매일 착륙 표시",
+    "en": "QR1185 Jeddah→Doha: shown as landed every day 20–26 Dec",
+    "ar": "QR1185 جدة→الدوحة: تظهر هابطة يوميًا من 20 إلى 26 ديسمبر"
    },
-   "url": "https://planefinder.net/data/flight/QR1185"
+   "url": "https://www.flightradar24.com/data/flights/qr1185"
   },
   {
    "n": 46,

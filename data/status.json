@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T19:36:00+03:00",
+ "updated_at": "2026-12-27T20:36:00+03:00",
  "window_start": "2026-12-27",
  "pills": [
   {
@@ -350,9 +350,9 @@
     "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/25까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Operating records up to 25 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سجلات تسيير حتى 25 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/27까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Operating records up to 27 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سجلات تسيير حتى 27 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     19,
@@ -1173,9 +1173,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/27 19:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 19:36, 27 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 19:36، 27 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/27 20:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 20:36, 27 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 20:36، 27 ديسمبر)"
    },
    "date": "2026-12-27",
    "kind": "항공사 공지",
@@ -1184,7 +1184,7 @@
     "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
     "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en-bd/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
   {
    "n": 24,
@@ -1497,12 +1497,12 @@
     "en": "Flightradar24 (QR1203)",
     "ar": "Flightradar24 (QR1203)"
    },
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1203 알울라→도하: 12/16, 12/18, 12/20, 12/23, 12/25 착륙 표시",
-    "en": "QR1203 AlUla→Doha: shown as landed on 16, 18, 20, 23 and 25 Dec",
-    "ar": "QR1203 العُلا→الدوحة: تظهر هابطة في 16 و18 و20 و23 و25 ديسمبر"
+    "ko": "QR1203 알울라→도하: 12/16, 12/18, 12/20, 12/23, 12/25, 12/27 착륙 표시",
+    "en": "QR1203 AlUla→Doha: shown as landed on 16, 18, 20, 23, 25 and 27 Dec",
+    "ar": "QR1203 العُلا→الدوحة: تظهر هابطة في 16 و18 و20 و23 و25 و27 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },

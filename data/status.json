@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T08:36:00+03:00",
+ "updated_at": "2026-12-27T09:36:00+03:00",
  "window_start": "2026-12-27",
  "pills": [
   {
@@ -1034,12 +1034,12 @@
     "en": "Aviability (QR1183)",
     "ar": "Aviability (QR1183)"
    },
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1183 제다→도하: 11/24~12/26 매일 도착 표시 (12/10~12/14는 1곳 기준)",
-    "en": "QR1183 Jeddah→Doha: shown as arrived every day 24 Nov–26 Dec (10–14 Dec based on one site)",
-    "ar": "QR1183 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 26 ديسمبر (من 10 إلى 14 ديسمبر وفق موقع واحد)"
+    "ko": "QR1183 제다→도하: 11/24~12/27 매일 도착 표시 (12/10~12/14는 1곳 기준)",
+    "en": "QR1183 Jeddah→Doha: shown as arrived every day 24 Nov–27 Dec (10–14 Dec based on one site)",
+    "ar": "QR1183 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 27 ديسمبر (من 10 إلى 14 ديسمبر وفق موقع واحد)"
    },
    "url": "https://aviability.com/en/flight/qr1183-qatar-airways"
   },
@@ -1174,9 +1174,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/27 08:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 08:36, 27 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 08:36، 27 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/27 09:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 09:36, 27 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 09:36، 27 ديسمبر)"
    },
    "date": "2026-12-27",
    "kind": "항공사 공지",
@@ -1185,7 +1185,7 @@
     "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
     "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en-sa/travel-alerts.html"
   },
   {
    "n": 24,

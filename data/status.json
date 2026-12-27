@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:36:00+03:00",
+ "updated_at": "2026-12-28T02:36:00+03:00",
  "window_start": "2026-12-28",
  "pills": [
   {
@@ -87,15 +87,13 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤고(사우디 민방위청 발표), 12/27에는 제다 변전소 변압기가 공격받았습니다(연합군 발표). 12/20 지잔 산업항 피격으로 1명이 숨졌고(사우디 에너지부 발표), 드론·미사일 요격도 이어집니다(연합군 발표). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고하고 제다 항 등 홍해 연안 항구 공격을 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense), and on 27 Dec a transformer at a Jeddah power station was attacked (per the coalition). On 20 Dec an attack on Jazan industrial port killed one person (per the Saudi Energy Ministry), and drone and missile interceptions continue (per the coalition). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe and threatened Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي)، وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم (وفق التحالف). وفي 20 ديسمبر أسفر هجوم على الميناء الصناعي في جازان عن مقتل شخص (وفق وزارة الطاقة السعودية)، ولا يزال اعتراض المسيّرات والصواريخ مستمرًا (وفق التحالف). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، وهدّدوا ميناء جدة وموانئ البحر الأحمر الأخرى (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤고(사우디 민방위청 발표), 12/27에는 제다 변전소 변압기가 공격받았습니다(연합군 발표). 드론·미사일 요격도 이어집니다(연합군 발표). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고하고 제다 항 등 홍해 연안 항구 공격을 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense), and on 27 Dec a transformer at a Jeddah power station was attacked (per the coalition). Drone and missile interceptions continue (per the coalition). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe and threatened Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي)، وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم (وفق التحالف). ولا يزال اعتراض المسيّرات والصواريخ مستمرًا (وفق التحالف). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، وهدّدوا ميناء جدة وموانئ البحر الأحمر الأخرى (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
     33,
-    34,
-    40,
     46,
     54,
     55,

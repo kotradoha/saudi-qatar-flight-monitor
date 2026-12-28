@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T21:40:00+03:00",
+ "updated_at": "2026-12-28T22:40:00+03:00",
  "window_start": "2026-12-28",
  "pills": [
   {
@@ -1094,12 +1094,12 @@
     "en": "Flightradar24 (QR1183)",
     "ar": "Flightradar24 (QR1183)"
    },
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1183 제다→도하: 12/14~12/27 매일 착륙 표시",
-    "en": "QR1183 Jeddah→Doha: shown as landed every day 14–27 Dec",
-    "ar": "QR1183 جدة→الدوحة: تظهر هابطة يوميًا من 14 إلى 27 ديسمبر"
+    "ko": "QR1183 제다→도하: 12/14~12/28 매일 착륙 표시",
+    "en": "QR1183 Jeddah→Doha: shown as landed every day 14–28 Dec",
+    "ar": "QR1183 جدة→الدوحة: تظهر هابطة يوميًا من 14 إلى 28 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1183"
   },
@@ -1170,9 +1170,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/28 21:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 21:40, 28 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 21:40، 28 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/28 22:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 22:40, 28 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 22:40، 28 ديسمبر)"
    },
    "date": "2026-12-28",
    "kind": "항공사 공지",
@@ -1462,12 +1462,12 @@
     "en": "Flightradar24 (QR1185)",
     "ar": "Flightradar24 (QR1185)"
    },
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1185 제다→도하: 12/20~12/27 매일 착륙 표시",
-    "en": "QR1185 Jeddah→Doha: shown as landed every day 20–27 Dec",
-    "ar": "QR1185 جدة→الدوحة: تظهر هابطة يوميًا من 20 إلى 27 ديسمبر"
+    "ko": "QR1185 제다→도하: 12/20~12/28 매일 착륙 표시",
+    "en": "QR1185 Jeddah→Doha: shown as landed every day 20–28 Dec",
+    "ar": "QR1185 جدة→الدوحة: تظهر هابطة يوميًا من 20 إلى 28 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1185"
   },
@@ -1494,12 +1494,12 @@
     "en": "Flightradar24 (QR1171)",
     "ar": "Flightradar24 (QR1171)"
    },
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1171 리야드→도하: 12/14~12/27 매일 착륙 표시, 예정 11:45 → 13:15",
-    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–27 Dec; scheduled 11:45 → 13:15",
-    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 27 ديسمبر، والموعد المقرر 11:45 → 13:15"
+    "ko": "QR1171 리야드→도하: 12/14~12/28 매일 착륙 표시, 예정 11:45 → 13:15",
+    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–28 Dec; scheduled 11:45 → 13:15",
+    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 28 ديسمبر، والموعد المقرر 11:45 → 13:15"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },

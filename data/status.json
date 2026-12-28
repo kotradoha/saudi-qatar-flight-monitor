@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:45:00+03:00",
+ "updated_at": "2026-12-29T01:45:00+03:00",
  "window_start": "2026-12-29",
  "pills": [
   {
@@ -278,9 +278,9 @@
     "ar": "QR1229 المغادرة 17:35 والوصول 19:25 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/26까지 매회 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating on every scheduled day up to 26 Dec (according to flight-tracking sites, some dates from only one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 26 ديسمبر (وفق مواقع تتبّع الرحلات، وبعض التواريخ وفق موقع واحد فقط، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/28까지 매회 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating on every scheduled day up to 28 Dec (according to flight-tracking sites, some dates from only one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 28 ديسمبر (وفق مواقع تتبّع الرحلات، وبعض التواريخ وفق موقع واحد فقط، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     20,
@@ -1126,12 +1126,12 @@
     "en": "Planefinder (QR1229)",
     "ar": "Planefinder (QR1229)"
    },
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1229 하일→도하: 12/3~12/24 월·목·토 매회 실제 출발·도착 시각 표시",
-    "en": "QR1229 Hail→Doha: actual departure and arrival times shown for every Mon, Thu and Sat flight 3–24 Dec",
-    "ar": "QR1229 حائل→الدوحة: تظهر أوقات الإقلاع والوصول الفعلية لكل رحلة اثنين وخميس وسبت من 3 إلى 24 ديسمبر"
+    "ko": "QR1229 하일→도하: 12/3~12/28 월·목·토 매회 실제 출발·도착 시각 표시",
+    "en": "QR1229 Hail→Doha: actual departure and arrival times shown for every Mon, Thu and Sat flight 3–28 Dec",
+    "ar": "QR1229 حائل→الدوحة: تظهر أوقات الإقلاع والوصول الفعلية لكل رحلة اثنين وخميس وسبت من 3 إلى 28 ديسمبر"
    },
    "url": "https://planefinder.net/data/flight/QR1229/history/5-61397245"
   },
@@ -1170,9 +1170,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/29 00:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 00:40, 29 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:40، 29 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/29 01:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 01:40, 29 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 01:40، 29 ديسمبر)"
    },
    "date": "2026-12-29",
    "kind": "항공사 공지",

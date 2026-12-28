@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:40:00+03:00",
+ "updated_at": "2026-12-28T21:40:00+03:00",
  "window_start": "2026-12-28",
  "pills": [
   {
@@ -1170,16 +1170,16 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/28 20:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 20:40, 28 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 20:40، 28 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/28 21:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 21:40, 28 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 21:40، 28 ديسمبر)"
    },
    "date": "2026-12-28",
    "kind": "항공사 공지",
    "what": {
-    "ko": "사우디 노선 중 아브하·타이프만 일시 중단 유지(11/15 갱신, 재개일 미기재). 직전 11/11 공지는 리야드 11/13, 담맘 11/14 재개를 명시",
-    "en": "Of the Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov; no resumption date). The previous notice of 11 Nov stated resumption for Riyadh from 13 Nov and Dammam from 14 Nov",
-    "ar": "من بين الخطوط السعودية، لا تزال أبها والطائف فقط معلّقتين مؤقتًا (تحديث 15 نوفمبر، دون موعد للاستئناف). ونصّ الإشعار السابق في 11 نوفمبر على الاستئناف إلى الرياض اعتبارًا من 13 نوفمبر وإلى الدمام اعتبارًا من 14 نوفمبر"
+    "ko": "사우디 노선 중 아브하·타이프만 일시 중단 유지(11/15 갱신, 재개일 미기재). 리야드 11/13, 담맘 11/14 재개를 명시한 직전 11/11 공지는 현재 페이지에서 내려감",
+    "en": "Of Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov, no resumption date). The earlier 11 Nov notice stating Riyadh resumes 13 Nov and Dammam 14 Nov has been removed from the current page",
+    "ar": "من بين الوجهات السعودية، يستمر التعليق المؤقت لأبها والطائف فقط (تحديث 15 نوفمبر، دون موعد للاستئناف). أُزيل من الصفحة الحالية الإشعار السابق الصادر في 11 نوفمبر الذي نصّ على استئناف الرياض في 13 نوفمبر والدمام في 14 نوفمبر"
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },

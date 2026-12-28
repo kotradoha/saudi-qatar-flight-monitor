@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T05:36:00+03:00",
+ "updated_at": "2026-12-28T06:36:00+03:00",
  "window_start": "2026-12-28",
  "pills": [
   {
@@ -1182,9 +1182,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/28 05:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 05:40, 28 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:40، 28 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/28 06:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:40, 28 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:40، 28 ديسمبر)"
    },
    "date": "2026-12-28",
    "kind": "항공사 공지",
@@ -1709,18 +1709,18 @@
   },
   {
    "n": 56,
-   "date": "2026-12-27",
-   "kind": "언론 보도",
-   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-western-saudi-arabia/4172204",
+   "date": "2026-12-28",
+   "kind": "정부 발표",
+   "url": "https://www.spa.gov.sa/en/N2766297",
    "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 12/27) — 연합군, 서부 향한 후티 드론 2기 요격",
-    "en": "Anadolu Agency (27 Dec) — Coalition intercepts 2 Houthi drones targeting western Saudi Arabia",
-    "ar": "وكالة الأناضول (27 ديسمبر) — التحالف يعترض مسيّرتين حوثيتين باتجاه غرب السعودية"
+    "ko": "사우디 국영통신 SPA (12/28) — 연합군, 후티 드론 3기 요격",
+    "en": "Saudi Press Agency (SPA, 28 Dec) — Coalition intercepts 3 Houthi drones",
+    "ar": "وكالة الأنباء السعودية (واس، 28 ديسمبر) — التحالف يعترض 3 مسيّرات حوثية"
    },
    "what": {
-    "ko": "12/27 게재: 연합군 대변인 투르키 알말리키가 X 성명에서 후티가 서부 사우디를 향해 발사한 드론 2기를 요격·파괴했다고 발표. 목표·사상자·피해 세부 내용은 밝히지 않음. 공항 언급 없음.",
-    "en": "Published 27 Dec: coalition spokesman Turki Al-Malki said in a statement on X that air defences intercepted and destroyed two drones launched by the Houthis toward western Saudi Arabia. No details on targets, casualties or damage. No airport mentioned.",
-    "ar": "نُشر في 27 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيان على منصة X اعتراض وتدمير مسيّرتين أطلقهما الحوثيون باتجاه غرب السعودية، دون تفاصيل عن الأهداف أو الإصابات أو الأضرار. لم يُذكر أي مطار."
+    "ko": "12/28 02:26(리야드) 게재: 연합군 대변인 투르키 알말리키가 후티가 서부 사우디로 2기, 리야드 지역으로 1기 발사한 드론을 요격·파괴했다고 발표. 사상자·피해·공항 언급 없음.",
+    "en": "Published 02:26 (Riyadh), 28 Dec: coalition spokesman Turki Al-Malki said air defences intercepted and destroyed Houthi drones, two launched toward western Saudi Arabia and one toward the Riyadh region. No casualties, damage or airport mentioned.",
+    "ar": "نُشر في 28 ديسمبر الساعة 02:26 (بتوقيت الرياض): أعلن المتحدث باسم التحالف تركي المالكي اعتراض وتدمير مسيّرات حوثية، اثنتان أُطلقتا باتجاه غرب السعودية وواحدة باتجاه منطقة الرياض. لم يُذكر أي إصابات أو أضرار أو مطار."
    }
   },
   {

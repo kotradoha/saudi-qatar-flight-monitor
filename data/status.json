@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:36:00+03:00",
+ "updated_at": "2026-12-28T14:36:00+03:00",
  "window_start": "2026-12-28",
  "pills": [
   {
@@ -9,21 +9,9 @@
     "ar": "<b>27 ديسمبر (الأحد) جدة: هجوم حوثي على محوّل في محطة كهرباء</b>: لم يُعلَن عن إصابات أو حجم الأضرار (وفق التحالف، ولم يُبلَّغ عن تأثر المطار)"
    },
    "refs": [
+    56,
     57,
-    58,
-    59
-   ]
-  },
-  {
-   "text": {
-    "ko": "<b>12/26(토) 리야드 요격 미사일 파편 낙하</b>: 2명 사망·24명 부상, 민간 시설 일부 피해 (사우디 민방위청 발표, 공항 영향 보도 없음)",
-    "en": "<b>26 Dec (Sat) Riyadh: debris from intercepted missile</b>: 2 killed, 24 injured, limited damage to civilian property (Saudi Civil Defense; no airport impact reported)",
-    "ar": "<b>26 ديسمبر (السبت) الرياض: سقوط شظايا صاروخ تم اعتراضه</b>: مقتل شخصين وإصابة 24، وأضرار محدودة في ممتلكات مدنية (الدفاع المدني السعودي، ولم يُبلَّغ عن تأثر المطار)"
-   },
-   "refs": [
-    53,
-    54,
-    55
+    58
    ]
   },
   {
@@ -95,10 +83,10 @@
     29,
     33,
     46,
+    53,
     54,
     55,
-    56,
-    57
+    56
    ]
   }
  ],
@@ -227,8 +215,8 @@
     23,
     28,
     41,
-    57,
-    58
+    56,
+    57
    ]
   },
   {
@@ -1182,9 +1170,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/28 13:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 13:40, 28 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 13:40، 28 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/28 14:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 14:40, 28 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 14:40، 28 ديسمبر)"
    },
    "date": "2026-12-28",
    "kind": "항공사 공지",
@@ -1663,22 +1651,6 @@
    "n": 53,
    "date": "2026-12-26",
    "kind": "언론 보도",
-   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-targeting-riyadh-region/4171736",
-   "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, 12/26) — 연합군, 리야드 향한 후티 순항미사일 요격",
-    "en": "Anadolu Agency (26 Dec) — Coalition intercepts Houthi cruise missile targeting Riyadh region",
-    "ar": "وكالة الأناضول (26 ديسمبر) — التحالف يعترض صاروخ كروز حوثيًا استهدف منطقة الرياض"
-   },
-   "what": {
-    "ko": "12/26 게재: 연합군 대변인 투르키 알말리키가 X 성명에서 토요일(12/26) 후티가 리야드 지역을 향해 발사한 순항미사일을 요격·파괴했다고 발표. 목표·사상자·피해 세부 내용은 밝히지 않음. 공항 언급 없음.",
-    "en": "Published 26 Dec: coalition spokesman Turki Al-Maliki said in a statement on X that a cruise missile launched by the Houthis toward the Riyadh region was intercepted and destroyed on Saturday (26 Dec). No details given on the target, casualties or damage. No mention of airports.",
-    "ar": "نُشر 26 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي في بيان على منصة X اعتراض وتدمير صاروخ كروز أطلقه الحوثيون باتجاه منطقة الرياض يوم السبت (26 ديسمبر)، دون تفاصيل عن الهدف أو الإصابات أو الأضرار. لا ذكر للمطارات."
-   }
-  },
-  {
-   "n": 54,
-   "date": "2026-12-26",
-   "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856",
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/26) — 리야드 미사일 파편 낙하로 2명 사망·24명 부상",
@@ -1692,7 +1664,7 @@
    }
   },
   {
-   "n": 55,
+   "n": 54,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.cp24.com/news/world/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
@@ -1708,7 +1680,7 @@
    }
   },
   {
-   "n": 56,
+   "n": 55,
    "date": "2026-12-28",
    "kind": "정부 발표",
    "url": "https://www.spa.gov.sa/en/N2766297",
@@ -1724,7 +1696,7 @@
    }
   },
   {
-   "n": 57,
+   "n": 56,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/27) — 연합군, 후티의 제다 변전소 변압기 공격 발표",
     "en": "Asharq Al-Awsat (27 Dec) — Coalition: Houthis attack power transformer at Jeddah transmission station",
@@ -1740,7 +1712,7 @@
    "url": "https://english.aawsat.com/gulf/5357415-coalition-houthi-militia-attacks-power-transformer-electricity-transmission-station"
   },
   {
-   "n": 58,
+   "n": 57,
    "name": {
     "ko": "Gulf News (12/27) — 제다 변전소 후티 공격, 사우디 단호한 대응 경고",
     "en": "Gulf News (27 Dec) — Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
@@ -1756,7 +1728,7 @@
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487"
   },
   {
-   "n": 59,
+   "n": 58,
    "name": {
     "ko": "Middle East Eye (12/27) — 후티 미사일, 제다 발전소 변압기 타격",
     "en": "Middle East Eye (27 Dec) — Houthis hit power station in Jeddah",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:36:00+03:00",
+ "updated_at": "2026-12-29T19:36:00+03:00",
  "window_start": "2026-12-29",
  "pills": [
   {
@@ -1158,9 +1158,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/29 18:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 18:40, 29 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:40، 29 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/29 19:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 19:40, 29 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 19:40، 29 ديسمبر)"
    },
    "date": "2026-12-29",
    "kind": "항공사 공지",
@@ -1389,9 +1389,9 @@
    "date": "2026-12-28",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1155 담맘→도하: 12/12~12/27 매일 착륙 표시",
-    "en": "QR1155 Dammam→Doha: shown as landed every day 12–27 Dec",
-    "ar": "QR1155 الدمام→الدوحة: تظهر هابطة يوميًا من 12 إلى 27 ديسمبر"
+    "ko": "QR1155 담맘→도하: 12/12~12/28 매일 착륙 표시",
+    "en": "QR1155 Dammam→Doha: shown as landed every day 12–28 Dec",
+    "ar": "QR1155 الدمام→الدوحة: تظهر هابطة يوميًا من 12 إلى 28 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:40:00+03:00",
+ "updated_at": "2026-12-29T23:36:00+03:00",
  "window_start": "2026-12-29",
  "pills": [
   {
@@ -1158,9 +1158,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/29 22:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 22:40, 29 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 22:40، 29 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/29 23:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 23:36, 29 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:36، 29 ديسمبر)"
    },
    "date": "2026-12-29",
    "kind": "항공사 공지",
@@ -1450,12 +1450,12 @@
     "en": "Flightradar24 (QR1185)",
     "ar": "Flightradar24 (QR1185)"
    },
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1185 제다→도하: 12/20~12/28 매일 착륙 표시",
-    "en": "QR1185 Jeddah→Doha: shown as landed every day 20–28 Dec",
-    "ar": "QR1185 جدة→الدوحة: تظهر هابطة يوميًا من 20 إلى 28 ديسمبر"
+    "ko": "QR1185 제다→도하: 12/20~12/29 매일 착륙 표시",
+    "en": "QR1185 Jeddah→Doha: shown as landed every day 20–29 Dec",
+    "ar": "QR1185 جدة→الدوحة: تظهر هابطة يوميًا من 20 إلى 29 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1185"
   },

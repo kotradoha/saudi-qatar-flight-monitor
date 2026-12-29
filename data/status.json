@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:36:00+03:00",
+ "updated_at": "2026-12-29T11:36:00+03:00",
  "window_start": "2026-12-29",
  "pills": [
   {
@@ -1170,9 +1170,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/29 10:45경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 10:45, 29 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 10:45، 29 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/29 11:45경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 11:45, 29 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 11:45، 29 ديسمبر)"
    },
    "date": "2026-12-29",
    "kind": "항공사 공지",
@@ -1302,12 +1302,12 @@
     "en": "Planefinder (QR1175)",
     "ar": "Planefinder (QR1175)"
    },
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 12/10~12/28 매일 실제 출발·도착 시각 표시",
-    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–28 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 28 ديسمبر"
+    "ko": "QR1175 메디나→도하: 12/10~12/29 매일 실제 출발·도착 시각 표시",
+    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–29 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 29 ديسمبر"
    },
    "url": "https://planefinder.net/data/flight/QR1175"
   },

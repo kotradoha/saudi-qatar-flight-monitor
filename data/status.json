@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T03:36:00+03:00",
+ "updated_at": "2026-12-30T04:36:00+03:00",
  "window_start": "2026-12-30",
  "pills": [
   {
@@ -27,8 +27,8 @@
     22,
     28,
     31,
-    41,
-    47
+    40,
+    46
    ]
   },
   {
@@ -41,13 +41,13 @@
     17,
     27,
     32,
+    35,
     36,
-    37,
-    42,
-    44,
-    48,
-    50,
-    52
+    41,
+    43,
+    47,
+    49,
+    51
    ]
   },
   {
@@ -63,18 +63,18 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤고(사우디 민방위청 발표), 12/27에는 제다 변전소 변압기가 공격받았습니다(연합군 발표). 드론·미사일 요격도 이어집니다(연합군 발표). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고하고 제다 항 등 홍해 연안 항구 공격을 위협했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense), and on 27 Dec a transformer at a Jeddah power station was attacked (per the coalition). Drone and missile interceptions continue (per the coalition). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe and threatened Jeddah port and other Red Sea ports (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي)، وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم (وفق التحالف). ولا يزال اعتراض المسيّرات والصواريخ مستمرًا (وفق التحالف). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، وهدّدوا ميناء جدة وموانئ البحر الأحمر الأخرى (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤고(사우디 민방위청 발표), 12/27에는 제다 변전소 변압기가 공격받았습니다(연합군 발표). 드론·미사일 요격도 이어집니다(연합군 발표). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고했고, 12/29에는 제다 등 홍해 연안 7개 항구의 대피를 촉구했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense), and on 27 Dec a transformer at a Jeddah power station was attacked (per the coalition). Drone and missile interceptions continue (per the coalition). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe, and on 29 Dec urged the evacuation of seven Red Sea ports including Jeddah (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي)، وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم (وفق التحالف). ولا يزال اعتراض المسيّرات والصواريخ مستمرًا (وفق التحالف). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، ودعوا في 29 ديسمبر إلى إخلاء سبعة موانئ على البحر الأحمر من بينها جدة (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
-    33,
-    46,
+    45,
+    52,
     53,
     54,
     55,
-    56
+    57
    ]
   }
  ],
@@ -115,12 +115,12 @@
     21,
     23,
     24,
-    36,
+    35,
+    41,
     42,
     43,
-    44,
-    48,
-    52
+    47,
+    51
    ]
   },
   {
@@ -159,11 +159,11 @@
     26,
     27,
     32,
-    37,
+    36,
+    44,
     45,
-    46,
-    50,
-    51
+    49,
+    50
    ]
   },
   {
@@ -202,9 +202,9 @@
     18,
     23,
     28,
-    41,
-    56,
-    57
+    40,
+    55,
+    56
    ]
   },
   {
@@ -239,7 +239,7 @@
     22,
     23,
     31,
-    47
+    46
    ]
   },
   {
@@ -273,7 +273,7 @@
    "refs": [
     20,
     23,
-    49
+    48
    ]
   },
   {
@@ -306,9 +306,9 @@
    },
    "refs": [
     23,
+    33,
     34,
-    35,
-    40
+    39
    ]
   },
   {
@@ -342,7 +342,7 @@
    "refs": [
     19,
     23,
-    39
+    38
    ]
   }
  ],
@@ -375,9 +375,9 @@
    "refs": [
     23,
     24,
+    41,
     42,
-    43,
-    44
+    43
    ]
   },
   {
@@ -408,7 +408,7 @@
    "refs": [
     17,
     21,
-    36
+    35
    ]
   },
   {
@@ -531,7 +531,7 @@
     22,
     23,
     31,
-    47
+    46
    ]
   },
   {
@@ -564,7 +564,7 @@
     25,
     26,
     32,
-    45
+    44
    ]
   },
   {
@@ -595,7 +595,7 @@
    "refs": [
     20,
     23,
-    49
+    48
    ]
   },
   {
@@ -626,7 +626,7 @@
    "refs": [
     19,
     23,
-    39
+    38
    ]
   },
   {
@@ -674,7 +674,7 @@
    "refs": [
     13,
     15,
-    38
+    37
    ]
   },
   {
@@ -736,9 +736,9 @@
    },
    "refs": [
     2,
+    33,
     34,
-    35,
-    40
+    39
    ]
   },
   {
@@ -1158,9 +1158,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/30 03:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 03:36, 30 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:36، 30 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/30 04:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 04:36, 30 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:36، 30 ديسمبر)"
    },
    "date": "2026-12-30",
    "kind": "항공사 공지",
@@ -1318,22 +1318,6 @@
   {
    "n": 33,
    "name": {
-    "ko": "아나돌루통신 (Anadolu Agency, A News 게재, 12/19) — 후티, 제다 등 홍해 연안 사우디 항구 공격 위협",
-    "en": "Anadolu Agency (via A News, 19 Dec) — Houthis threaten to target Jeddah and all Saudi Red Sea ports",
-    "ar": "وكالة الأناضول (عبر A News، 19 ديسمبر) — الحوثيون يهددون باستهداف جدة وجميع الموانئ السعودية على البحر الأحمر"
-   },
-   "date": "2026-12-19",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/19 게재: 후티 군 대변인 야히야 사리가 “제다 항과 홍해 연안의 모든 사우디 항구가 우리 군의 목표가 될 것”이라며 직원·노동자·인근 주민의 즉시 대피와 해운사의 선박 철수를 촉구(후티 측 경고). 예멘 라스이사 항에 대한 사우디 공격에 대한 대응이라고 주장. 공항 언급 없음.",
-    "en": "Published 19 Dec: Houthi military spokesman Yahya Saree said “the Port of Jeddah and all Saudi enemy ports along the Red Sea coast will be targets of our forces”, urging employees, workers and nearby residents to evacuate immediately and shipping companies to withdraw their vessels (Houthi warning), framed as a response to Saudi targeting of Yemen’s Ras Isa port. No airport mentioned.",
-    "ar": "نُشر في 19 ديسمبر: قال المتحدث العسكري باسم الحوثيين يحيى سريع إن «ميناء جدة وجميع موانئ العدو السعودي على ساحل البحر الأحمر ستكون أهدافًا لقواتنا»، وحثّ الموظفين والعمال والمقيمين بالقرب منها على الإخلاء الفوري وشركات الشحن على سحب سفنها (تحذير حوثي)، وقدّم ذلك ردًّا على استهداف السعودية لميناء رأس عيسى في اليمن. لم يُذكر أي مطار."
-   },
-   "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast"
-  },
-  {
-   "n": 34,
-   "name": {
     "ko": "더 내셔널 (The National, 12/21) — 지잔 항 피격으로 필리핀인 근로자 1명 사망·2명 부상",
     "en": "The National (21 Dec) — Filipino worker killed, two others injured in attack on Jazan port",
     "ar": "ذا ناشيونال (21 ديسمبر) — مقتل عامل فلبيني وإصابة اثنين آخرين في هجوم على ميناء جازان"
@@ -1348,7 +1332,7 @@
    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
   },
   {
-   "n": 35,
+   "n": 34,
    "name": {
     "ko": "아샤르크 알아우사트 아랍어판 (Asharq Al-Awsat, 12/21) — 지잔 항 피격, 1명 사망·2명 부상",
     "en": "Asharq Al-Awsat Arabic (21 Dec) — Jazan port attack kills one worker, injures two",
@@ -1364,7 +1348,7 @@
    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355101-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%8D-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D9%85%D9%84-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
   },
   {
-   "n": 36,
+   "n": 35,
    "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
@@ -1380,7 +1364,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 37,
+   "n": 36,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1396,7 +1380,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 38,
+   "n": 37,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1412,7 +1396,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 39,
+   "n": 38,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1428,7 +1412,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 40,
+   "n": 39,
    "name": {
     "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
     "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
@@ -1444,7 +1428,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
   },
   {
-   "n": 41,
+   "n": 40,
    "name": {
     "ko": "Flightradar24 (QR1185)",
     "en": "Flightradar24 (QR1185)",
@@ -1460,7 +1444,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1185"
   },
   {
-   "n": 42,
+   "n": 41,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1476,7 +1460,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 43,
+   "n": 42,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1492,7 +1476,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 44,
+   "n": 43,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1508,7 +1492,7 @@
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
   },
   {
-   "n": 45,
+   "n": 44,
    "kind": "항공편 추적",
    "date": "2026-12-28",
    "name": {
@@ -1524,7 +1508,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1151"
   },
   {
-   "n": 46,
+   "n": 45,
    "date": "2026-12-24",
    "kind": "언론 보도",
    "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
@@ -1540,7 +1524,7 @@
    }
   },
   {
-   "n": 47,
+   "n": 46,
    "name": {
     "ko": "Flightradar24 (QR1175)",
     "en": "Flightradar24 (QR1175)",
@@ -1556,7 +1540,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1175"
   },
   {
-   "n": 48,
+   "n": 47,
    "name": {
     "ko": "Aviability (QR1171)",
     "en": "Aviability (QR1171)",
@@ -1572,7 +1556,7 @@
    "url": "https://aviability.com/en/flight/qr1171-qatar-airways/ruh-doh"
   },
   {
-   "n": 49,
+   "n": 48,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1588,7 +1572,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 50,
+   "n": 49,
    "kind": "항공편 추적",
    "date": "2026-12-29",
    "name": {
@@ -1604,7 +1588,7 @@
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
   {
-   "n": 51,
+   "n": 50,
    "date": "2026-12-27",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh",
@@ -1620,7 +1604,7 @@
    }
   },
   {
-   "n": 52,
+   "n": 51,
    "name": {
     "ko": "Trip.com (QR1239)",
     "en": "Trip.com (QR1239)",
@@ -1636,7 +1620,7 @@
    "url": "https://www.trip.com/flights/status-qr1239/"
   },
   {
-   "n": 53,
+   "n": 52,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856",
@@ -1652,7 +1636,7 @@
    }
   },
   {
-   "n": 54,
+   "n": 53,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.cp24.com/news/world/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
@@ -1668,7 +1652,7 @@
    }
   },
   {
-   "n": 55,
+   "n": 54,
    "date": "2026-12-28",
    "kind": "정부 발표",
    "url": "https://www.spa.gov.sa/en/N2766297",
@@ -1684,7 +1668,7 @@
    }
   },
   {
-   "n": 56,
+   "n": 55,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/27) — 연합군, 후티의 제다 변전소 변압기 공격 발표",
     "en": "Asharq Al-Awsat (27 Dec) — Coalition: Houthis attack power transformer at Jeddah transmission station",
@@ -1700,7 +1684,7 @@
    "url": "https://english.aawsat.com/gulf/5357415-coalition-houthi-militia-attacks-power-transformer-electricity-transmission-station"
   },
   {
-   "n": 57,
+   "n": 56,
    "name": {
     "ko": "Gulf News (12/27) — 제다 변전소 후티 공격, 사우디 단호한 대응 경고",
     "en": "Gulf News (27 Dec) — Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
@@ -1714,6 +1698,22 @@
     "ar": "حُدّث في 27 ديسمبر: نقلًا عن المتحدث باسم التحالف تركي المالكي، تعرّض أحد المحوّلات في محطة لنقل الكهرباء في جدة لهجوم حوثي. لم يُذكر حجم الأضرار أو إصابات أو انقطاع للكهرباء أو المطارات."
    },
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487"
+  },
+  {
+   "n": 57,
+   "name": {
+    "ko": "로이터 (Reuters, Yahoo 게재, 12/29) — 후티, 홍해 연안 사우디 7개 항구 대피 촉구·에너지 시설 공격 주장",
+    "en": "Reuters (via Yahoo, 29 Dec) — Houthis urge evacuation of seven Saudi Red Sea ports, claim energy attacks",
+    "ar": "رويترز (عبر Yahoo، 29 ديسمبر) — الحوثيون يدعون إلى إخلاء سبعة موانئ سعودية على البحر الأحمر ويزعمون مهاجمة منشآت طاقة"
+   },
+   "date": "2026-12-29",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/29 23:39 UTC 게재: 후티가 제다·킹압둘라항·얀부·킹파흐드산업항·라비그·지잔·네옴 등 홍해 연안 7개 항구의 대피를 촉구하고 해운사에 운항 취소를 요구. 나즈란·지잔 지역 에너지 시설과 얀부 동쪽 아람코 펌프장 공격도 주장(후티 측 주장). 사우디의 즉각적인 확인 없음. 공항 언급 없음.",
+    "en": "Published 29 Dec 23:39 UTC: the Houthis urged evacuation of seven Red Sea ports (Jeddah, King Abdullah Port, Yanbu, King Fahd Industrial Port, Rabigh, Jazan, NEOM) and told shipping firms to cancel voyages. They also claimed attacks on energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu (Houthi claims). No immediate Saudi confirmation. No airport mentioned.",
+    "ar": "نُشر في 29 ديسمبر 23:39 بتوقيت UTC: دعا الحوثيون إلى إخلاء سبعة موانئ على البحر الأحمر (جدة، وميناء الملك عبدالله، وينبع، وميناء الملك فهد الصناعي، ورابغ، وجازان، ونيوم) وطالبوا شركات الشحن بإلغاء رحلاتها. وزعموا أيضًا مهاجمة منشآت طاقة في نجران وجازان ومحطة ضخ تابعة لأرامكو شرق ينبع (مزاعم حوثية). لم يصدر تأكيد سعودي فوري. لم يُذكر أي مطار."
+   },
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-attacked-energy-facilities-233925557.html"
   }
  ]
 }

@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-30T07:36:00+03:00",
+ "updated_at": "2026-12-30T08:36:00+03:00",
  "window_start": "2026-12-30",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>12/30(수) 지잔 정유소 유조선 피격</b>: 선원 무사, 환경 피해 확인되지 않음 (UKMTO 발표, 사우디 확인 없음, 공항 언급 없음)",
+    "en": "<b>30 Dec (Wed) tanker hit at Jazan refinery</b>: crew safe, no environmental impact identified (UKMTO; no Saudi confirmation; airports not mentioned)",
+    "ar": "<b>30 ديسمبر (الأربعاء) إصابة ناقلة في مصفاة جازان</b>: الطاقم بأمان ولم يُرصد أثر بيئي (UKMTO؛ لا تأكيد سعودي؛ لم تُذكر المطارات)"
+   },
+   "refs": [
+    56,
+    57
+   ]
+  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -27,8 +38,8 @@
     22,
     28,
     31,
-    40,
-    46
+    37,
+    43
    ]
   },
   {
@@ -41,13 +52,13 @@
     17,
     27,
     32,
-    35,
-    36,
-    41,
-    43,
-    47,
-    49,
-    51
+    33,
+    34,
+    38,
+    40,
+    44,
+    46,
+    48
    ]
   },
   {
@@ -69,12 +80,12 @@
    },
    "refs": [
     29,
-    45,
+    42,
+    49,
+    50,
+    51,
     52,
-    53,
-    54,
-    55,
-    57
+    54
    ]
   }
  ],
@@ -115,12 +126,12 @@
     21,
     23,
     24,
-    35,
-    41,
-    42,
-    43,
-    47,
-    51
+    33,
+    38,
+    39,
+    40,
+    44,
+    48
    ]
   },
   {
@@ -159,11 +170,11 @@
     26,
     27,
     32,
-    36,
-    44,
-    45,
-    49,
-    50
+    34,
+    41,
+    42,
+    46,
+    47
    ]
   },
   {
@@ -202,9 +213,9 @@
     18,
     23,
     28,
-    40,
-    55,
-    56
+    37,
+    52,
+    53
    ]
   },
   {
@@ -231,15 +242,15 @@
     "ar": "QR1175 المغادرة 04:50 والوصول 06:55 (حسب الجدول)"
    },
    "note": {
-    "ko": "11/24~12/29 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating every day from 24 Nov to 29 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 29 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "11/24~12/30 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating every day from 24 Nov to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     22,
     23,
     31,
-    46
+    43
    ]
   },
   {
@@ -273,7 +284,7 @@
    "refs": [
     20,
     23,
-    48
+    45
    ]
   },
   {
@@ -306,7 +317,7 @@
    },
    "refs": [
     23,
-    58
+    55
    ]
   },
   {
@@ -340,7 +351,7 @@
    "refs": [
     19,
     23,
-    38
+    36
    ]
   }
  ],
@@ -373,9 +384,9 @@
    "refs": [
     23,
     24,
-    41,
-    42,
-    43
+    38,
+    39,
+    40
    ]
   },
   {
@@ -406,7 +417,7 @@
    "refs": [
     17,
     21,
-    35
+    33
    ]
   },
   {
@@ -529,7 +540,7 @@
     22,
     23,
     31,
-    46
+    43
    ]
   },
   {
@@ -562,7 +573,7 @@
     25,
     26,
     32,
-    44
+    41
    ]
   },
   {
@@ -593,7 +604,7 @@
    "refs": [
     20,
     23,
-    48
+    45
    ]
   },
   {
@@ -624,7 +635,7 @@
    "refs": [
     19,
     23,
-    38
+    36
    ]
   },
   {
@@ -672,7 +683,7 @@
    "refs": [
     13,
     15,
-    37
+    35
    ]
   },
   {
@@ -728,15 +739,12 @@
     "ar": "جازان"
    },
    "note": {
-    "ko": "노선 없음 · 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음 · 12/20 산업항 피격, 1명 사망(사우디 에너지부 발표)",
-    "en": "No route · airport closed until 15 Oct; whether it has operated since is unconfirmed · industrial port attacked on 20 Dec, one killed (Saudi Energy Ministry)",
-    "ar": "لا يوجد خط · المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك · هجوم على الميناء الصناعي في 20 ديسمبر أسفر عن قتيل (وزارة الطاقة السعودية)"
+    "ko": "노선 없음 · 공항 10/15까지 폐쇄, 이후 운영 여부 확인되지 않음",
+    "en": "No route · airport closed until 15 Oct; whether it has operated since is unconfirmed",
+    "ar": "لا يوجد خط · المطار مغلق حتى 15 أكتوبر، ولم يتأكّد تشغيله بعد ذلك"
    },
    "refs": [
-    2,
-    33,
-    34,
-    39
+    2
    ]
   },
   {
@@ -1316,38 +1324,6 @@
   {
    "n": 33,
    "name": {
-    "ko": "더 내셔널 (The National, 12/21) — 지잔 항 피격으로 필리핀인 근로자 1명 사망·2명 부상",
-    "en": "The National (21 Dec) — Filipino worker killed, two others injured in attack on Jazan port",
-    "ar": "ذا ناشيونال (21 ديسمبر) — مقتل عامل فلبيني وإصابة اثنين آخرين في هجوم على ميناء جازان"
-   },
-   "date": "2026-12-21",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/21 09:36 UTC 갱신: 사우디 에너지부가 지잔 항의 부두에 발사체가 맞아 필리핀인 근로자 1명이 숨지고 2명이 다쳤다고 발표. 작은 화재는 진압됐고 운영에는 영향이 없었다고 밝힘. 공항 언급 없음.",
-    "en": "Updated 09:36 UTC on 21 Dec: the Saudi Energy Ministry said a projectile hit a berth at Jazan port, killing one Filipino worker and injuring two others. It said a limited fire was brought under control and operations were not affected. No mention of airports.",
-    "ar": "حُدّث الساعة 09:36 بتوقيت UTC يوم 21 ديسمبر: أعلنت وزارة الطاقة السعودية أن مقذوفًا أصاب رصيفًا في ميناء جازان، ما أدى إلى مقتل عامل فلبيني وإصابة اثنين آخرين. وذكرت أن حريقًا محدودًا تمت السيطرة عليه وأن العمليات لم تتأثر. دون ذكر المطارات."
-   },
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
-  },
-  {
-   "n": 34,
-   "name": {
-    "ko": "아샤르크 알아우사트 아랍어판 (Asharq Al-Awsat, 12/21) — 지잔 항 피격, 1명 사망·2명 부상",
-    "en": "Asharq Al-Awsat Arabic (21 Dec) — Jazan port attack kills one worker, injures two",
-    "ar": "الشرق الأوسط (21 ديسمبر) — استهداف ميناء جازان يودي بحياة عامل ويصيب اثنين"
-   },
-   "date": "2026-12-21",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/21 07:40 게재(08:57 갱신, 시간대 미기재): 일요일(12/20) 지잔 항이 공격받아 근로자 1명이 숨지고 2명이 다쳤으며, 화재는 진압됐고 운영에는 영향이 없었다는 에너지부의 12/21 발표를 보도. 공항 언급 없음.",
-    "en": "Published 07:40 on 21 Dec (updated 08:57, time zone not stated): reports the Energy Ministry’s 21 Dec statement that Jazan port was attacked on Sunday (20 Dec), with one worker killed and two injured, the fire controlled and operations unaffected. No mention of airports.",
-    "ar": "نُشر الساعة 07:40 يوم 21 ديسمبر (حُدّث 08:57، دون ذكر المنطقة الزمنية): ينقل بيان وزارة الطاقة الصادر في 21 ديسمبر عن استهداف ميناء جازان يوم الأحد (20 ديسمبر)، ما أدى إلى مقتل عامل وإصابة اثنين، مع السيطرة على الحريق وعدم تأثر العمليات. دون ذكر المطارات."
-   },
-   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355101-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%8D-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D9%85%D9%84-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A7%D8%AB%D9%86%D9%8A%D9%86"
-  },
-  {
-   "n": 35,
-   "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
     "ar": "Flightradar24 (SV540)"
@@ -1362,7 +1338,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 36,
+   "n": 34,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1378,7 +1354,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 37,
+   "n": 35,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1394,7 +1370,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 38,
+   "n": 36,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1410,23 +1386,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 39,
-   "name": {
-    "ko": "아랍뉴스 (Arab News, 12/21) — 후티의 지잔 항 공격으로 1명 사망·2명 부상",
-    "en": "Arab News (21 Dec) — One dead, two injured in Houthi attack on Jazan port",
-    "ar": "عرب نيوز (21 ديسمبر) — قتيل وجريحان في هجوم حوثي على ميناء جازان"
-   },
-   "date": "2026-12-21",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/21 02:38 게재, 12:35 갱신(리야드 시각): 일요일(12/20) 지잔 기초·가공산업도시 항만의 부두에 발사체가 맞아 필리핀인 근로자 1명이 숨지고 2명이 다쳤다고 보도(사우디 에너지부 소식통). 연합군은 후티의 공격이라고 발표. 공항 영향 언급 없음.",
-    "en": "Published 02:38 and updated 12:35 on 21 Dec (Riyadh time): a projectile hit a pier at the port of Jazan City for Primary and Downstream Industries on Sunday (20 Dec), killing one Filipino worker and injuring two others (Saudi Energy Ministry source). The coalition said it was a Houthi attack. No mention of airport impact.",
-    "ar": "نُشر الساعة 02:38 وحُدّث الساعة 12:35 يوم 21 ديسمبر (بتوقيت الرياض): أصاب مقذوف رصيفًا في ميناء مدينة جازان للصناعات الأساسية والتحويلية يوم الأحد (20 ديسمبر)، ما أدى إلى مقتل عامل فلبيني وإصابة اثنين آخرين (مصدر في وزارة الطاقة السعودية). وأعلن التحالف أن الهجوم حوثي. دون ذكر أي تأثير على المطارات."
-   },
-   "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
-  },
-  {
-   "n": 40,
+   "n": 37,
    "name": {
     "ko": "Flightradar24 (QR1185)",
     "en": "Flightradar24 (QR1185)",
@@ -1442,7 +1402,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1185"
   },
   {
-   "n": 41,
+   "n": 38,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1458,7 +1418,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 42,
+   "n": 39,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1474,7 +1434,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 43,
+   "n": 40,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1490,7 +1450,7 @@
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
   },
   {
-   "n": 44,
+   "n": 41,
    "kind": "항공편 추적",
    "date": "2026-12-28",
    "name": {
@@ -1506,7 +1466,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1151"
   },
   {
-   "n": 45,
+   "n": 42,
    "date": "2026-12-24",
    "kind": "언론 보도",
    "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
@@ -1522,23 +1482,23 @@
    }
   },
   {
-   "n": 46,
+   "n": 43,
    "name": {
     "ko": "Flightradar24 (QR1175)",
     "en": "Flightradar24 (QR1175)",
     "ar": "Flightradar24 (QR1175)"
    },
-   "date": "2026-12-27",
+   "date": "2026-12-30",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 12/17~12/26 매일 착륙 표시",
-    "en": "QR1175 Madinah→Doha: shown as landed every day 17–26 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر كهابطة يوميًا من 17 إلى 26 ديسمبر"
+    "ko": "QR1175 메디나→도하: 12/17~12/30 매일 착륙 표시",
+    "en": "QR1175 Madinah→Doha: shown as landed every day 17–30 Dec",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر كهابطة يوميًا من 17 إلى 30 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1175"
   },
   {
-   "n": 47,
+   "n": 44,
    "name": {
     "ko": "Aviability (QR1171)",
     "en": "Aviability (QR1171)",
@@ -1554,7 +1514,7 @@
    "url": "https://aviability.com/en/flight/qr1171-qatar-airways/ruh-doh"
   },
   {
-   "n": 48,
+   "n": 45,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1570,7 +1530,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 49,
+   "n": 46,
    "kind": "항공편 추적",
    "date": "2026-12-29",
    "name": {
@@ -1586,7 +1546,7 @@
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
   {
-   "n": 50,
+   "n": 47,
    "date": "2026-12-27",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh",
@@ -1602,7 +1562,7 @@
    }
   },
   {
-   "n": 51,
+   "n": 48,
    "name": {
     "ko": "Trip.com (QR1239)",
     "en": "Trip.com (QR1239)",
@@ -1618,7 +1578,7 @@
    "url": "https://www.trip.com/flights/status-qr1239/"
   },
   {
-   "n": 52,
+   "n": 49,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856",
@@ -1634,7 +1594,7 @@
    }
   },
   {
-   "n": 53,
+   "n": 50,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.cp24.com/news/world/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
@@ -1650,7 +1610,7 @@
    }
   },
   {
-   "n": 54,
+   "n": 51,
    "date": "2026-12-28",
    "kind": "정부 발표",
    "url": "https://www.spa.gov.sa/en/N2766297",
@@ -1666,7 +1626,7 @@
    }
   },
   {
-   "n": 55,
+   "n": 52,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/27) — 연합군, 후티의 제다 변전소 변압기 공격 발표",
     "en": "Asharq Al-Awsat (27 Dec) — Coalition: Houthis attack power transformer at Jeddah transmission station",
@@ -1682,7 +1642,7 @@
    "url": "https://english.aawsat.com/gulf/5357415-coalition-houthi-militia-attacks-power-transformer-electricity-transmission-station"
   },
   {
-   "n": 56,
+   "n": 53,
    "name": {
     "ko": "Gulf News (12/27) — 제다 변전소 후티 공격, 사우디 단호한 대응 경고",
     "en": "Gulf News (27 Dec) — Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
@@ -1698,7 +1658,7 @@
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487"
   },
   {
-   "n": 57,
+   "n": 54,
    "name": {
     "ko": "로이터 (Reuters, Yahoo 게재, 12/29) — 후티, 홍해 연안 사우디 7개 항구 대피 촉구·에너지 시설 공격 주장",
     "en": "Reuters (via Yahoo, 29 Dec) — Houthis urge evacuation of seven Saudi Red Sea ports, claim energy attacks",
@@ -1714,7 +1674,7 @@
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-attacked-energy-facilities-233925557.html"
   },
   {
-   "n": 58,
+   "n": 55,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/30) — 후티, 사우디 에너지 시설·아브하 공항 공격 주장",
     "en": "Al Jazeera (30 Dec) — Houthis claim attacks on Saudi energy sites and Abha airport",
@@ -1728,6 +1688,38 @@
     "ar": "نُشر في 30 ديسمبر: زعم المتحدث باسم الحوثيين يحيى سريع في بيان مساء 29 ديسمبر (الثلاثاء) شنّ هجمات على منشأتين لتخزين الطاقة في نجران وجازان، ومحطة ضخ تابعة لأرامكو شرق ينبع، ومطار أبها الدولي (مزاعم حوثية). لم يصدر تأكيد سعودي فوري. لم تُذكر أضرار أو إصابات أو تأثير على المطار. وفجر 30 ديسمبر أصدر الدفاع المدني السعودي تنبيهًا بـ«خطر محتمل» في منطقة جازان."
    },
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "n": 56,
+   "name": {
+    "ko": "로이터 (Reuters, Investing.com 게재, 12/30) — UKMTO, 지잔 아람코 정유소의 유조선 피격 발표",
+    "en": "Reuters (via Investing.com, 30 Dec) — UKMTO says tanker hit at Aramco refinery in Jazan",
+    "ar": "رويترز (عبر Investing.com، 30 ديسمبر) — UKMTO: إصابة ناقلة في مصفاة أرامكو بجازان"
+   },
+   "date": "2026-12-30",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/30 게재: 영국 해사무역기구(UKMTO)가 지잔 아람코 정유소의 유조선이 미확인 발사체에 맞았다고 발표. 선원은 무사하고 환경 피해는 확인되지 않음. 사우디 민방위청은 지잔 경보 몇 분 뒤 위협이 지나갔다고 밝혔으나 피해 시설 여부는 언급하지 않음. 사우디 측 확인 없음. 공항 언급 없음.",
+    "en": "Published 30 Dec: UK Maritime Trade Operations (UKMTO) said an unidentified projectile struck a tanker at the Aramco refinery in Jazan. Crew safe; no environmental impact identified. Saudi Civil Defense said the threat in Jazan had passed minutes after an alert but did not say whether any site was affected. No Saudi confirmation. No mention of airports.",
+    "ar": "نُشر في 30 ديسمبر: أعلنت هيئة عمليات التجارة البحرية البريطانية (UKMTO) أن مقذوفًا مجهولًا أصاب ناقلة في مصفاة أرامكو بجازان. الطاقم بأمان ولم يُرصد أثر بيئي. وقال الدفاع المدني السعودي إن الخطر في جازان زال بعد دقائق من التنبيه، دون أن يذكر ما إذا تضرّر أي موقع. لا تأكيد سعودي. لا ذكر للمطارات."
+   },
+   "url": "https://investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
+  },
+  {
+   "n": 57,
+   "name": {
+    "ko": "AFP 통신 (24 News HD 게재, 12/30) — 지잔 정유소 정박 유조선 발사체 피격",
+    "en": "AFP (via 24 News HD, 30 Dec) — tanker at Jazan refinery hit by projectile",
+    "ar": "وكالة فرانس برس (عبر 24 News HD، 30 ديسمبر) — إصابة ناقلة راسية في مصفاة جازان بمقذوف"
+   },
+   "date": "2026-12-30",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/30 게재: UKMTO 발표 인용, 예멘 국경 북쪽 약 70km 홍해 연안 지잔 아람코 정유소에 정박한 유조선이 미확인 발사체에 맞음. 선원 무사, 환경 피해 미확인. 공격 주체·사우디 확인·공항 언급 없음.",
+    "en": "Published 30 Dec: citing UKMTO, a tanker docked at the Aramco refinery in Jazan, on the Red Sea about 70 km north of the Yemen border, was struck by an unidentified projectile. Crew safe; no environmental impact identified. No attacker named, no Saudi confirmation, no mention of airports.",
+    "ar": "نُشر في 30 ديسمبر: نقلًا عن UKMTO، أصاب مقذوف مجهول ناقلة راسية في مصفاة أرامكو بجازان على البحر الأحمر، على بُعد نحو 70 كم شمال الحدود اليمنية. الطاقم بأمان ولم يُرصد أثر بيئي. لم تُحدَّد الجهة المهاجمة، ولا تأكيد سعودي، ولا ذكر للمطارات."
+   },
+   "url": "https://24newshd.tv/30-Dec-2026/tanker-saudi-refinery-hit-projectile-maritime-agency"
   }
  ]
 }

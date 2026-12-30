@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T05:36:00+03:00",
+ "updated_at": "2026-12-30T06:45:00+03:00",
  "window_start": "2026-12-30",
  "pills": [
   {
@@ -300,15 +300,13 @@
     "ar": "لم يُعلن موعد للاستئناف"
    },
    "note": {
-    "ko": "인근 지잔의 산업항 부두가 12/20 피격됨(사우디 에너지부 발표). 공항 영향 보도 없음.",
-    "en": "In nearby Jazan, an industrial port pier was hit on 20 Dec (Saudi Energy Ministry). No reported airport impact.",
-    "ar": "في جازان المجاورة تعرّض رصيف الميناء الصناعي لهجوم في 20 ديسمبر (وزارة الطاقة السعودية). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "후티가 12/29 밤 성명에서 아브하 공항 공격을 주장(사우디 확인 없음). 피해·공항 영향 보도 없음.",
+    "en": "In a statement late on 29 Dec, the Houthis claimed an attack on Abha airport (not confirmed by Saudi Arabia). No reported damage or airport impact.",
+    "ar": "زعم الحوثيون في بيان ليل 29 ديسمبر مهاجمة مطار أبها (دون تأكيد سعودي). ولم يُبلَّغ عن أضرار أو تأثير على المطار."
    },
    "refs": [
     23,
-    33,
-    34,
-    39
+    58
    ]
   },
   {
@@ -1082,12 +1080,12 @@
     "en": "Flightradar24 (QR1183)",
     "ar": "Flightradar24 (QR1183)"
    },
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1183 제다→도하: 12/14~12/28 매일 착륙 표시",
-    "en": "QR1183 Jeddah→Doha: shown as landed every day 14–28 Dec",
-    "ar": "QR1183 جدة→الدوحة: تظهر هابطة يوميًا من 14 إلى 28 ديسمبر"
+    "ko": "QR1183 제다→도하: 12/14~12/30 매일 착륙 표시",
+    "en": "QR1183 Jeddah→Doha: shown as landed every day 14–30 Dec",
+    "ar": "QR1183 جدة→الدوحة: تظهر هابطة يوميًا من 14 إلى 30 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1183"
   },
@@ -1158,9 +1156,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/30 05:36경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 05:36, 30 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:36، 30 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/30 06:45경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:45, 30 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:45، 30 ديسمبر)"
    },
    "date": "2026-12-30",
    "kind": "항공사 공지",
@@ -1714,6 +1712,22 @@
     "ar": "نُشر في 29 ديسمبر 23:39 بتوقيت UTC: دعا الحوثيون إلى إخلاء سبعة موانئ على البحر الأحمر (جدة، وميناء الملك عبدالله، وينبع، وميناء الملك فهد الصناعي، ورابغ، وجازان، ونيوم) وطالبوا شركات الشحن بإلغاء رحلاتها. وزعموا أيضًا مهاجمة منشآت طاقة في نجران وجازان ومحطة ضخ تابعة لأرامكو شرق ينبع (مزاعم حوثية). لم يصدر تأكيد سعودي فوري. لم يُذكر أي مطار."
    },
    "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-attacked-energy-facilities-233925557.html"
+  },
+  {
+   "n": 58,
+   "name": {
+    "ko": "알자지라 (Al Jazeera, 12/30) — 후티, 사우디 에너지 시설·아브하 공항 공격 주장",
+    "en": "Al Jazeera (30 Dec) — Houthis claim attacks on Saudi energy sites and Abha airport",
+    "ar": "الجزيرة (30 ديسمبر) — الحوثيون يزعمون مهاجمة منشآت طاقة سعودية ومطار أبها"
+   },
+   "date": "2026-12-30",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/30 게재: 후티 대변인 야흐야 사리가 12/29(화) 밤 성명에서 나즈란·지잔 에너지 저장시설, 얀부 동쪽 아람코 펌프장, 아브하 국제공항 공격을 주장(후티 측 주장). 사우디 당국의 즉각적인 확인 없음. 피해·사상자·공항 영향 언급 없음. 12/30 새벽 사우디 민방위청이 지잔주에 '잠재적 위험' 경보 발령.",
+    "en": "Published 30 Dec: Houthi spokesman Yahya Saree in a statement late on 29 Dec (Tue) claimed attacks on energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha International Airport (Houthi claims). No immediate Saudi confirmation. No damage, casualties or airport impact mentioned. Early 30 Dec, Saudi Civil Defense issued a 'potential danger' alert for Jazan province.",
+    "ar": "نُشر في 30 ديسمبر: زعم المتحدث باسم الحوثيين يحيى سريع في بيان مساء 29 ديسمبر (الثلاثاء) شنّ هجمات على منشأتين لتخزين الطاقة في نجران وجازان، ومحطة ضخ تابعة لأرامكو شرق ينبع، ومطار أبها الدولي (مزاعم حوثية). لم يصدر تأكيد سعودي فوري. لم تُذكر أضرار أو إصابات أو تأثير على المطار. وفجر 30 ديسمبر أصدر الدفاع المدني السعودي تنبيهًا بـ«خطر محتمل» في منطقة جازان."
+   },
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
   }
  ]
 }

@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-30T22:36:00+03:00",
+ "updated_at": "2026-12-30T23:36:00+03:00",
  "window_start": "2026-12-30",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>12/30(수) 지잔 알마우심에 후티 발사체 낙하</b>: 사상자 미발표, 피해 조사 중 (연합군 발표, 공항 언급 없음)",
+    "en": "<b>30 Dec (Wed) Houthi projectile lands in Al-Mawsim, Jazan</b>: casualties not disclosed, damage being assessed (coalition statement, no airport mentioned)",
+    "ar": "<b>30 ديسمبر (الأربعاء) سقوط مقذوف حوثي في الموسم بجازان</b>: لم تُعلن تفاصيل عن إصابات، والأضرار قيد التقييم (بيان التحالف، دون ذكر للمطار)"
+   },
+   "refs": [
+    58,
+    59
+   ]
+  },
   {
    "text": {
     "ko": "<b>12/30(수) 지잔 정유소 유조선 피격</b>: 선원 무사, 환경 피해 확인되지 않음 (UKMTO 발표, 사우디 확인 없음, 공항 언급 없음)",
@@ -1164,9 +1175,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/30 20:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 20:40, 30 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 20:40، 30 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/30 23:35경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 23:35, 30 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:35، 30 ديسمبر)"
    },
    "date": "2026-12-30",
    "kind": "항공사 공지",
@@ -1720,6 +1731,38 @@
     "ar": "نُشر في 30 ديسمبر: نقلًا عن UKMTO، أصاب مقذوف مجهول ناقلة راسية في مصفاة أرامكو بجازان على البحر الأحمر، على بُعد نحو 70 كم شمال الحدود اليمنية. الطاقم بأمان ولم يُرصد أثر بيئي. لم تُحدَّد الجهة المهاجمة، ولا تأكيد سعودي، ولا ذكر للمطارات."
    },
    "url": "https://24newshd.tv/30-Dec-2026/tanker-saudi-refinery-hit-projectile-maritime-agency"
+  },
+  {
+   "n": 58,
+   "name": {
+    "ko": "아랍뉴스 (Arab News, 12/30) — 지잔 알마우심에 후티 발사체 낙하",
+    "en": "Arab News (30 Dec) — Houthi projectile lands in Jazan's Al-Mawsim area",
+    "ar": "عرب نيوز (30 ديسمبر) — سقوط مقذوف حوثي في منطقة الموسم بجازان"
+   },
+   "date": "2026-12-30",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/30 17:45 UTC 게재: 연합군 대변인 투르키 알말리키가 후티 발사체가 지잔주 알마우심 일대에 떨어졌고 당국이 현장에서 피해 여부를 확인 중이라고 발표. 사상자·공항 언급 없음.",
+    "en": "Published 30 Dec, 17:45 UTC: coalition spokesman Turki Al-Maliki said a Houthi projectile landed around Al-Mawsim in Jazan region and authorities were checking the site for damage. No casualties or airport mentioned.",
+    "ar": "نُشر في 30 ديسمبر، 17:45 بتوقيت UTC: أعلن المتحدث باسم التحالف تركي المالكي سقوط مقذوف حوثي في محيط الموسم بمنطقة جازان، وأن الجهات المختصة تتحقق في الموقع من وجود أضرار. لا ذكر لإصابات أو للمطار."
+   },
+   "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322"
+  },
+  {
+   "n": 59,
+   "name": {
+    "ko": "사우디가제트 (Saudi Gazette, 12/30) — 지잔 후티 발사체 낙하, 피해 조사 중",
+    "en": "Saudi Gazette (30 Dec) — Houthi projectile lands in Jazan, damage being assessed",
+    "ar": "سعودي جازيت (30 ديسمبر) — سقوط مقذوف حوثي في جازان وتقييم الأضرار"
+   },
+   "date": "2026-12-30",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/30 19:17(+03:00) 게재: 연합군 대변인 투르키 알말리키가 수요일(12/30) 저녁 알마우심을 향해 발사된 후티 발사체가 그곳에 떨어졌고 관계 당국이 피해를 조사 중이라고 발표. 사상자·공항 언급 없음.",
+    "en": "Published 30 Dec, 19:17 (+03:00): coalition spokesman Turki Al-Malki said a Houthi projectile fired toward Al-Mawsim landed on Wednesday (30 Dec) evening and authorities were assessing any damage. No casualties or airport mentioned.",
+    "ar": "نُشر في 30 ديسمبر، 19:17 (+03:00): أعلن المتحدث باسم التحالف تركي المالكي سقوط مقذوف حوثي أُطلق باتجاه الموسم مساء الأربعاء (30 ديسمبر)، وأن الجهات المختصة تقيّم الأضرار. لا ذكر لإصابات أو للمطار."
+   },
+   "url": "https://saudigazette.com.sa/article/667338/saudi-arabia/houthi-projectile-lands-in-jazan-authorities-assessing-damage"
   }
  ]
 }

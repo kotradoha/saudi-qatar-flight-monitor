@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T18:38:00+03:00",
+ "updated_at": "2026-12-30T19:50:00+03:00",
  "window_start": "2026-12-30",
  "pills": [
   {
@@ -201,9 +201,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/30 매일, 사우디아 SV542는 12/20~12/23·12/27~12/29 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 30 Dec, and Saudia SV542 from 20 to 23 Dec and from 27 to 29 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 30 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 29 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~12/30 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 30 Dec, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 30 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     1,
@@ -1056,12 +1056,12 @@
     "en": "Aviability (SV542)",
     "ar": "Aviability (SV542)"
    },
-   "date": "2026-12-22",
+   "date": "2026-12-30",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV542 제다→도하: 12/16, 12/20, 12/22 도착 표시(12/21은 이 사이트에서 미확인). 주 4회 운항으로 안내(요일 미기재)",
-    "en": "SV542 Jeddah→Doha: shown as arrived on 16, 20 and 22 Dec (21 Dec not confirmed on this site). Listed as four days a week (days not stated)",
-    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 16 و20 و22 ديسمبر (لم يُتحقَّق من 21 ديسمبر على هذا الموقع). ومدرجة أربعة أيام أسبوعيًا (دون ذكر الأيام)"
+    "ko": "SV542 제다→도하: 12/16, 12/20, 12/22, 12/30 도착 표시(12/21은 이 사이트에서 미확인)",
+    "en": "SV542 Jeddah→Doha: shown as arrived on 16, 20, 22 and 30 Dec (21 Dec not confirmed on this site)",
+    "ar": "SV542 جدة→الدوحة: تظهر واصلة في 16 و20 و22 و30 ديسمبر (لم يُتحقَّق من 21 ديسمبر على هذا الموقع)"
    },
    "url": "https://aviability.com/en/flight/sv542-saudia/jed-doh"
   },
@@ -1164,9 +1164,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/30 18:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 18:40, 30 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 18:40، 30 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/30 19:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 19:40, 30 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 19:40، 30 ديسمبر)"
    },
    "date": "2026-12-30",
    "kind": "항공사 공지",

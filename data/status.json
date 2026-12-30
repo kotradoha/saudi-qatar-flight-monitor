@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T23:36:00+03:00",
- "window_start": "2026-12-30",
+ "updated_at": "2026-12-31T00:40:00+03:00",
+ "window_start": "2026-12-31",
  "pills": [
   {
    "text": {
@@ -322,13 +322,14 @@
     "ar": "لم يُعلن موعد للاستئناف"
    },
    "note": {
-    "ko": "후티가 12/29 밤 성명에서 아브하 공항 공격을 주장(사우디 확인 없음). 피해·공항 영향 보도 없음.",
-    "en": "In a statement late on 29 Dec, the Houthis claimed an attack on Abha airport (not confirmed by Saudi Arabia). No reported damage or airport impact.",
-    "ar": "زعم الحوثيون في بيان ليل 29 ديسمبر مهاجمة مطار أبها (دون تأكيد سعودي). ولم يُبلَّغ عن أضرار أو تأثير على المطار."
+    "ko": "후티가 12/29 밤 성명과 12/30 발표에서 아브하 공항 공격을 주장(후티 측 주장, 사우디 확인 없음). 피해·공항 영향 보도 없음.",
+    "en": "The Houthis claimed an attack on Abha airport in a statement late on 29 Dec and again on 30 Dec (Houthi claims, not confirmed by Saudi Arabia). No reported damage or airport impact.",
+    "ar": "زعم الحوثيون مهاجمة مطار أبها في بيان ليل 29 ديسمبر ثم مجددًا في 30 ديسمبر (مزاعم حوثية، دون تأكيد سعودي). ولم يُبلَّغ عن أضرار أو تأثير على المطار."
    },
    "refs": [
     23,
-    55
+    55,
+    60
    ]
   },
   {
@@ -416,14 +417,14 @@
     "미정",
     "미정",
     "미정",
-    "미정",
     "–",
     "미정",
     "–",
     "미정",
     "미정",
     "미정",
-    "미정"
+    "미정",
+    "–"
    ],
    "refs": [
     17,
@@ -600,7 +601,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "–",
     "예정",
     "–",
     "예정",
@@ -610,7 +610,8 @@
     "–",
     "예정",
     "–",
-    "예정"
+    "예정",
+    "–"
    ],
    "refs": [
     20,
@@ -631,7 +632,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "미정",
     "–",
     "예정",
     "–",
@@ -641,7 +641,8 @@
     "미정",
     "–",
     "예정",
-    "–"
+    "–",
+    "예정"
    ],
    "refs": [
     19,
@@ -662,7 +663,6 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "–",
     "결항",
     "–",
     "결항",
@@ -672,7 +672,8 @@
     "–",
     "결항",
     "–",
-    "결항"
+    "결항",
+    "–"
    ],
    "refs": [
     23
@@ -1175,11 +1176,11 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/30 23:35경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 23:35, 30 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 23:35، 30 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/31 00:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 00:40, 31 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:40 في 31 ديسمبر)"
    },
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "kind": "항공사 공지",
    "what": {
     "ko": "사우디 노선 중 아브하·타이프만 일시 중단 유지(11/15 갱신, 재개일 미기재). 리야드 11/13, 담맘 11/14 재개를 명시한 직전 11/11 공지는 현재 페이지에서 내려감",
@@ -1543,16 +1544,16 @@
   {
    "n": 46,
    "kind": "항공편 추적",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "name": {
     "ko": "Aviability (QR1151)",
     "en": "Aviability (QR1151)",
     "ar": "Aviability (QR1151)"
    },
    "what": {
-    "ko": "QR1151 담맘→도하: 12/25~12/29 도착 표시",
-    "en": "QR1151 Dammam→Doha: shown as arrived 25–29 Dec",
-    "ar": "QR1151 الدمام→الدوحة: تظهر واصلة من 25 إلى 29 ديسمبر"
+    "ko": "QR1151 담맘→도하: 12/25~12/29 도착 표시, 12/30 이륙 표시",
+    "en": "QR1151 Dammam→Doha: shown as arrived 25–29 Dec; take-off shown 30 Dec",
+    "ar": "QR1151 الدمام→الدوحة: تظهر واصلة من 25 إلى 29 ديسمبر، ويظهر إقلاعها في 30 ديسمبر"
    },
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
@@ -1763,6 +1764,22 @@
     "ar": "نُشر في 30 ديسمبر، 19:17 (+03:00): أعلن المتحدث باسم التحالف تركي المالكي سقوط مقذوف حوثي أُطلق باتجاه الموسم مساء الأربعاء (30 ديسمبر)، وأن الجهات المختصة تقيّم الأضرار. لا ذكر لإصابات أو للمطار."
    },
    "url": "https://saudigazette.com.sa/article/667338/saudi-arabia/houthi-projectile-lands-in-jazan-authorities-assessing-damage"
+  },
+  {
+   "n": 60,
+   "name": {
+    "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
+    "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
+    "ar": "ميدل إيست آي (30 ديسمبر) — الحوثيون يقولون إنهم هاجموا أربعة مواقع في السعودية"
+   },
+   "date": "2026-12-30",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "12/30 17:07 GMT 게재: 후티가 수요일(12/30) 리야드 발전소, 제다항, 지잔 경제항, 아브하 국제공항 등 4곳에 군사작전을 했다고 발표(후티 측 주장, 작전 시점 미기재). 사우디의 즉각적인 확인 없음. 피해·사상자 언급 없음.",
+    "en": "Published 30 Dec 17:07 GMT: the Houthis said on Wednesday (30 Dec) they had carried out operations against four sites: a Riyadh power station, Jeddah port, Jazan Economic Port and Abha International Airport (Houthi claims; timing of operations not stated). No immediate Saudi confirmation. No damage or casualties mentioned.",
+    "ar": "نُشر في 30 ديسمبر الساعة 17:07 بتوقيت غرينتش: قال الحوثيون يوم الأربعاء (30 ديسمبر) إنهم نفّذوا عمليات ضد أربعة مواقع هي محطة كهرباء في الرياض وميناء جدة وميناء جازان الاقتصادي ومطار أبها الدولي (مزاعم حوثية، دون تحديد توقيت العمليات). لم يصدر تأكيد سعودي فوري. ولم تُذكر أضرار أو إصابات."
+   },
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   }
  ]
 }

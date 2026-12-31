@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T07:36:00+03:00",
+ "updated_at": "2026-12-31T08:40:00+03:00",
  "window_start": "2026-12-31",
  "pills": [
   {
@@ -827,12 +827,12 @@
     "en": "Flightradar24 (SV542)",
     "ar": "Flightradar24 (SV542)"
    },
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV542 제다→도하: 12/14, 12/16, 12/20~12/23, 12/27~12/29 착륙 표시",
-    "en": "SV542 Jeddah→Doha: shown as landed on 14 and 16 Dec, 20–23 Dec and 27–29 Dec",
-    "ar": "SV542 جدة→الدوحة: تظهر هابطة في 14 و16 ديسمبر ومن 20 إلى 23 ديسمبر ومن 27 إلى 29 ديسمبر"
+    "ko": "SV542 제다→도하: 12/14, 12/16, 12/20~12/23, 12/27~12/30 착륙 표시",
+    "en": "SV542 Jeddah→Doha: shown as landed on 14 and 16 Dec, 20–23 Dec and 27–30 Dec",
+    "ar": "SV542 جدة→الدوحة: تظهر هابطة في 14 و16 ديسمبر ومن 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/sv542"
   },
@@ -1175,9 +1175,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/31 07:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 07:40, 31 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 07:40 في 31 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/31 08:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 08:40, 31 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 08:40 في 31 ديسمبر)"
    },
    "date": "2026-12-31",
    "kind": "항공사 공지",
@@ -1186,7 +1186,7 @@
     "en": "Of Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov, no resumption date). The earlier 11 Nov notice stating Riyadh resumes 13 Nov and Dammam 14 Nov has been removed from the current page",
     "ar": "من بين الوجهات السعودية، يستمر التعليق المؤقت لأبها والطائف فقط (تحديث 15 نوفمبر، دون موعد للاستئناف). أُزيل من الصفحة الحالية الإشعار السابق الصادر في 11 نوفمبر الذي نصّ على استئناف الرياض في 13 نوفمبر والدمام في 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en/travel-alerts.html?CID=SMALL0678502232000000001105"
+   "url": "https://www.qatarairways.com/en/travel-alerts.html"
   },
   {
    "n": 24,

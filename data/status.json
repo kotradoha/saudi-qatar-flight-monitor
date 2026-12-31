@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T02:36:00+03:00",
+ "updated_at": "2026-12-31T04:36:00+03:00",
  "window_start": "2026-12-31",
  "pills": [
   {
@@ -356,9 +356,9 @@
     "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/27까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Operating records up to 27 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سجلات تسيير حتى 27 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/30까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Operating records up to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سجلات تسيير حتى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     19,
@@ -1116,14 +1116,14 @@
     "en": "Aviability (QR1203)",
     "ar": "Aviability (QR1203)"
    },
-   "date": "2026-12-23",
+   "date": "2026-12-31",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1203 알울라→도하: 12/23까지 금·일·수 도착 표시. 주 3회 운항으로 안내(요일 미기재)",
-    "en": "QR1203 AlUla→Doha: shown as arrived on Fri, Sun and Wed up to 23 Dec. Listed as three days a week (days not stated)",
-    "ar": "QR1203 العُلا→الدوحة: تظهر واصلة أيام الجمعة والأحد والأربعاء حتى 23 ديسمبر. ومدرجة ثلاثة أيام أسبوعيًا (دون ذكر الأيام)"
+    "ko": "QR1203 알울라→도하: 12/23까지 금·일·수, 12/27·12/30 도착 표시. 주 3회 운항으로 안내(요일 미기재)",
+    "en": "QR1203 AlUla→Doha: shown as arrived on Fri, Sun and Wed up to 23 Dec, and on 27 and 30 Dec. Listed as three days a week (days not stated)",
+    "ar": "QR1203 العُلا→الدوحة: تظهر واصلة أيام الجمعة والأحد والأربعاء حتى 23 ديسمبر، وفي 27 و30 ديسمبر. ومدرجة ثلاثة أيام أسبوعيًا (دون ذكر الأيام)"
    },
-   "url": "https://aviability.com/en/flight/qr1203-qatar-airways"
+   "url": "https://aviability.com/flight-number/flight-qr1203-qatar-airways"
   },
   {
    "n": 20,
@@ -1176,9 +1176,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (12/31 00:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 00:40, 31 Dec)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 00:40 في 31 ديسمبر)"
+    "ko": "카타르항공 Travel Alerts (12/31 04:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 04:40, 31 Dec)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:40 في 31 ديسمبر)"
    },
    "date": "2026-12-31",
    "kind": "항공사 공지",

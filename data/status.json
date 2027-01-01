@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:50:00+03:00",
+ "updated_at": "2027-01-01T17:40:00+03:00",
  "window_start": "2027-01-01",
  "pills": [
   {
@@ -27,9 +27,9 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편과 메디나 QR1175편은 11/24~12/31 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah and QR1175 from Madinah have records of operating every day from 24 Nov to 31 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
-    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 31 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
+    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편과 메디나 QR1175편은 11/24~1/1 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
+    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah and QR1175 from Madinah have records of operating every day from 24 Nov to 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
+    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
    },
    "refs": [
     6,
@@ -202,9 +202,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~12/31 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 31 Dec, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 31 ديسمبر، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     1,
@@ -1166,9 +1166,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/1 16:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 16:40, 1 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 16:40 في 1 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/1 17:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 17:40, 1 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 17:40 في 1 يناير)"
    },
    "date": "2027-01-01",
    "kind": "항공사 공지",
@@ -1245,7 +1245,7 @@
   },
   {
    "n": 28,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "url": "https://aviability.com/flight-number/flight-qr1185-qatar-airways",
    "name": {
@@ -1254,9 +1254,9 @@
     "ar": "Aviability (QR1185)"
    },
    "what": {
-    "ko": "QR1185 제다→도하: 11/24~12/31 매일 도착 표시",
-    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–31 Dec",
-    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 31 ديسمبر"
+    "ko": "QR1185 제다→도하: 11/24~1/1 매일 도착 표시",
+    "en": "QR1185 Jeddah→Doha: shown as arrived every day 24 Nov–1 Jan",
+    "ar": "QR1185 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 1 يناير"
    }
   },
   {

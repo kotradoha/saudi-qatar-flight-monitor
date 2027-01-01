@@ -1,18 +1,7 @@
 {
- "updated_at": "2027-01-01T18:55:00+03:00",
+ "updated_at": "2027-01-01T19:37:00+03:00",
  "window_start": "2027-01-01",
  "pills": [
-  {
-   "text": {
-    "ko": "<b>12/30(수) 지잔 알마우심에 후티 발사체 낙하</b>: 사상자 미발표, 피해 조사 중 (연합군 발표, 공항 언급 없음)",
-    "en": "<b>30 Dec (Wed) Houthi projectile lands in Al-Mawsim, Jazan</b>: casualties not disclosed, damage being assessed (coalition statement, no airport mentioned)",
-    "ar": "<b>30 ديسمبر (الأربعاء) سقوط مقذوف حوثي في الموسم بجازان</b>: لم تُعلن تفاصيل عن إصابات، والأضرار قيد التقييم (بيان التحالف، دون ذكر للمطار)"
-   },
-   "refs": [
-    55,
-    56
-   ]
-  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -58,7 +47,7 @@
     41,
     44,
     48,
-    60
+    58
    ]
   },
   {
@@ -83,9 +72,9 @@
     49,
     50,
     53,
-    58,
-    59,
-    61
+    56,
+    57,
+    59
    ]
   }
  ],
@@ -175,7 +164,7 @@
     42,
     46,
     47,
-    60
+    58
    ]
   },
   {
@@ -319,7 +308,7 @@
    "refs": [
     23,
     54,
-    57
+    55
    ]
   },
   {
@@ -1678,38 +1667,6 @@
   {
    "n": 55,
    "name": {
-    "ko": "아랍뉴스 (Arab News, 12/30) — 지잔 알마우심에 후티 발사체 낙하",
-    "en": "Arab News (30 Dec) — Houthi projectile lands in Jazan's Al-Mawsim area",
-    "ar": "عرب نيوز (30 ديسمبر) — سقوط مقذوف حوثي في منطقة الموسم بجازان"
-   },
-   "date": "2026-12-30",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/30 17:45 UTC 게재: 연합군 대변인 투르키 알말리키가 후티 발사체가 지잔주 알마우심 일대에 떨어졌고 당국이 현장에서 피해 여부를 확인 중이라고 발표. 사상자·공항 언급 없음.",
-    "en": "Published 30 Dec, 17:45 UTC: coalition spokesman Turki Al-Maliki said a Houthi projectile landed around Al-Mawsim in Jazan region and authorities were checking the site for damage. No casualties or airport mentioned.",
-    "ar": "نُشر في 30 ديسمبر، 17:45 بتوقيت UTC: أعلن المتحدث باسم التحالف تركي المالكي سقوط مقذوف حوثي في محيط الموسم بمنطقة جازان، وأن الجهات المختصة تتحقق في الموقع من وجود أضرار. لا ذكر لإصابات أو للمطار."
-   },
-   "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322"
-  },
-  {
-   "n": 56,
-   "name": {
-    "ko": "사우디가제트 (Saudi Gazette, 12/30) — 지잔 후티 발사체 낙하, 피해 조사 중",
-    "en": "Saudi Gazette (30 Dec) — Houthi projectile lands in Jazan, damage being assessed",
-    "ar": "سعودي جازيت (30 ديسمبر) — سقوط مقذوف حوثي في جازان وتقييم الأضرار"
-   },
-   "date": "2026-12-30",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/30 19:17(+03:00) 게재: 연합군 대변인 투르키 알말리키가 수요일(12/30) 저녁 알마우심을 향해 발사된 후티 발사체가 그곳에 떨어졌고 관계 당국이 피해를 조사 중이라고 발표. 사상자·공항 언급 없음.",
-    "en": "Published 30 Dec, 19:17 (+03:00): coalition spokesman Turki Al-Malki said a Houthi projectile fired toward Al-Mawsim landed on Wednesday (30 Dec) evening and authorities were assessing any damage. No casualties or airport mentioned.",
-    "ar": "نُشر في 30 ديسمبر، 19:17 (+03:00): أعلن المتحدث باسم التحالف تركي المالكي سقوط مقذوف حوثي أُطلق باتجاه الموسم مساء الأربعاء (30 ديسمبر)، وأن الجهات المختصة تقيّم الأضرار. لا ذكر لإصابات أو للمطار."
-   },
-   "url": "https://saudigazette.com.sa/article/667338/saudi-arabia/houthi-projectile-lands-in-jazan-authorities-assessing-damage"
-  },
-  {
-   "n": 57,
-   "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
     "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
     "ar": "ميدل إيست آي (30 ديسمبر) — الحوثيون يقولون إنهم هاجموا أربعة مواقع في السعودية"
@@ -1724,7 +1681,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   },
   {
-   "n": 58,
+   "n": 56,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 12/31) — 후티, 리야드 마즈둘 타워 대피 경고·탄도미사일 요격",
     "en": "Reuters (via Devdiscourse, 31 Dec) — Houthis warn Riyadh's Al Majdoul Tower; ballistic missile intercepted",
@@ -1740,7 +1697,7 @@
    "url": "https://www.devdiscourse.com/article/international/4027292-yemens-houthis-threaten-riyadh-commercial-tower-as-saudi-arabia-intercepts-missile"
   },
   {
-   "n": 59,
+   "n": 57,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티 타워 위협 후 리야드 폭발음",
     "en": "Middle East Eye (30 Dec) — Explosion heard in Riyadh after Houthi tower threat",
@@ -1756,7 +1713,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
   },
   {
-   "n": 60,
+   "n": 58,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1772,7 +1729,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1157"
   },
   {
-   "n": 61,
+   "n": 59,
    "name": {
     "ko": "걸프뉴스 (Gulf News, 1/1) — 연합군, 후티 순항미사일·드론 2기·폭발물 보트 요격",
     "en": "Gulf News (1 Jan) — Coalition intercepts Houthi cruise missile, 2 drones and explosive boat",

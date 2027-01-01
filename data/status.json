@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T07:45:00+03:00",
+ "updated_at": "2027-01-01T08:50:00+03:00",
  "window_start": "2027-01-01",
  "pills": [
   {
@@ -74,9 +74,9 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤습니다(사우디 민방위청 발표). 후티가 리야드 마즈둘 타워 대피를 경고한 뒤 리야드를 향한 탄도미사일이 요격됐습니다(12/31 보도, 연합군 발표, 피해 보도 없음). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고했고, 12/29에는 제다 등 홍해 연안 7개 항구의 대피를 촉구했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense). After the Houthis urged evacuation of Riyadh's Al Majdoul Tower, a ballistic missile heading for Riyadh was intercepted (reported 31 Dec, per the coalition; no damage reported). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe, and on 29 Dec urged the evacuation of seven Red Sea ports including Jeddah (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي). وبعد أن دعا الحوثيون إلى إخلاء برج المجدول في الرياض، جرى اعتراض صاروخ باليستي متجه إلى الرياض (أُفيد به في 31 ديسمبر، وفق التحالف، ولم يُبلَّغ عن أضرار). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، ودعوا في 29 ديسمبر إلى إخلاء سبعة موانئ على البحر الأحمر من بينها جدة (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤습니다(사우디 민방위청 발표). 후티가 리야드 마즈둘 타워 대피를 경고했고, 12/31~1/1 리야드를 향한 미사일 2기·드론 1기가 요격됐습니다(연합군 발표, 피해 보도 없음). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고했고, 12/29에는 제다 등 홍해 연안 7개 항구의 대피를 촉구했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense). The Houthis urged evacuation of Riyadh's Al Majdoul Tower, and on 31 Dec–1 Jan two missiles and a drone heading for Riyadh were intercepted (per the coalition; no damage reported). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe, and on 29 Dec urged the evacuation of seven Red Sea ports including Jeddah (Houthi warnings). Always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي). ودعا الحوثيون إلى إخلاء برج المجدول في الرياض، وجرى في 31 ديسمبر و1 يناير اعتراض صاروخين ومسيّرة متجهة إلى الرياض (وفق التحالف، ولم يُبلَّغ عن أضرار). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، ودعوا في 29 ديسمبر إلى إخلاء سبعة موانئ على البحر الأحمر من بينها جدة (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
@@ -84,7 +84,8 @@
     50,
     53,
     58,
-    59
+    59,
+    61
    ]
   }
  ],
@@ -242,9 +243,9 @@
     "ar": "QR1175 المغادرة 04:50 والوصول 06:55 (حسب الجدول)"
    },
    "note": {
-    "ko": "11/24~12/31 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating every day from 24 Nov to 31 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 31 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "11/24~1/1 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating every day from 24 Nov to 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     22,
@@ -1025,12 +1026,12 @@
     "en": "Aviability (QR1183)",
     "ar": "Aviability (QR1183)"
    },
-   "date": "2026-12-30",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1183 제다→도하: 11/24~12/30 매일 도착 표시 (12/10~12/14는 1곳 기준)",
-    "en": "QR1183 Jeddah→Doha: shown as arrived every day 24 Nov–30 Dec (10–14 Dec based on one site)",
-    "ar": "QR1183 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 30 ديسمبر (من 10 إلى 14 ديسمبر وفق موقع واحد)"
+    "ko": "QR1183 제다→도하: 11/24~1/1 매일 도착 표시 (12/10~12/14는 1곳 기준)",
+    "en": "QR1183 Jeddah→Doha: shown as arrived every day 24 Nov–1 Jan (10–14 Dec based on one site)",
+    "ar": "QR1183 جدة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 1 يناير (من 10 إلى 14 ديسمبر وفق موقع واحد)"
    },
    "url": "https://aviability.com/en/flight/qr1183-qatar-airways"
   },
@@ -1153,21 +1154,21 @@
     "en": "Aviability (QR1175)",
     "ar": "Aviability (QR1175)"
    },
-   "date": "2026-12-30",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 11/24~12/30 매일 도착 표시",
-    "en": "QR1175 Madinah→Doha: shown as arrived every day 24 Nov–30 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 30 ديسمبر"
+    "ko": "QR1175 메디나→도하: 11/24~1/1 매일 도착 표시",
+    "en": "QR1175 Madinah→Doha: shown as arrived every day 24 Nov–1 Jan",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر واصلة يوميًا من 24 نوفمبر إلى 1 يناير"
    },
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/1 07:45경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 07:45, 1 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 07:45 في 1 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/1 08:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 08:40, 1 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 08:40 في 1 يناير)"
    },
    "date": "2027-01-01",
    "kind": "항공사 공지",
@@ -1176,7 +1177,7 @@
     "en": "Of Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov, no resumption date). The earlier 11 Nov notice stating Riyadh resumes 13 Nov and Dammam 14 Nov has been removed from the current page",
     "ar": "من بين الوجهات السعودية، يستمر التعليق المؤقت لأبها والطائف فقط (تحديث 15 نوفمبر، دون موعد للاستئناف). أُزيل من الصفحة الحالية الإشعار السابق الصادر في 11 نوفمبر الذي نصّ على استئناف الرياض في 13 نوفمبر والدمام في 14 نوفمبر"
    },
-   "url": "https://www.qatarairways.com/en-sd/travel-alerts.html"
+   "url": "https://www.qatarairways.com/en-sa/travel-alerts.html"
   },
   {
    "n": 24,
@@ -1297,12 +1298,12 @@
     "en": "Planefinder (QR1175)",
     "ar": "Planefinder (QR1175)"
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 12/10~12/31 매일 실제 출발·도착 시각 표시",
-    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10–31 Dec",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 إلى 31 ديسمبر"
+    "ko": "QR1175 메디나→도하: 12/10~1/1 매일 실제 출발·도착 시각 표시",
+    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10 Dec–1 Jan",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 ديسمبر إلى 1 يناير"
    },
    "url": "https://planefinder.net/data/flight/QR1175"
   },
@@ -1769,6 +1770,22 @@
     "ar": "QR1157 الدمام→الدوحة: تظهر هابطة في 1 يناير (لا سجلات من 24 إلى 31 ديسمبر)، والموعد المقرر 04:40 → 05:45"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1157"
+  },
+  {
+   "n": 61,
+   "name": {
+    "ko": "걸프뉴스 (Gulf News, 1/1) — 연합군, 후티 순항미사일·드론 2기·폭발물 보트 요격",
+    "en": "Gulf News (1 Jan) — Coalition intercepts Houthi cruise missile, 2 drones and explosive boat",
+    "ar": "غلف نيوز (1 يناير) — التحالف يعترض صاروخ كروز حوثيًا ومسيّرتين وزورقًا مفخخًا"
+   },
+   "date": "2027-01-01",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "1/1 04:08 갱신: 연합군 대변인 투르키 알말리키가 1/1(금) 새벽 X 게시로 리야드 지역을 향한 후티 순항미사일, 리야드·서부를 향한 드론 2기, 홍해 남부 폭발물 보트를 요격·파괴했다고 발표. 사상자·피해 즉각 보고 없음. 공항 언급 없음.",
+    "en": "Updated 04:08, 1 Jan: coalition spokesman Turki al-Maliki posted on X early Fri 1 Jan that a Houthi cruise missile toward the Riyadh region, two drones toward Riyadh and the west, and an explosive boat in the southern Red Sea were intercepted or destroyed. No immediate report of casualties or damage. No mention of airports.",
+    "ar": "حُدّث الساعة 04:08 في 1 يناير: أعلن المتحدث باسم التحالف تركي المالكي عبر X فجر الجمعة 1 يناير اعتراض أو تدمير صاروخ كروز حوثي نحو منطقة الرياض، ومسيّرتين نحو الرياض والغرب، وزورق مفخخ في جنوب البحر الأحمر. لم يُبلَّغ فورًا عن إصابات أو أضرار. لا ذكر للمطارات."
+   },
+   "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130"
   }
  ]
 }

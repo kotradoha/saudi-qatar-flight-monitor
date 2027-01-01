@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T03:50:00+03:00",
+ "updated_at": "2027-01-01T04:50:00+03:00",
  "window_start": "2027-01-01",
  "pills": [
   {
@@ -1175,9 +1175,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/1 03:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 03:40, 1 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 03:40 في 1 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/1 04:45경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 04:45, 1 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:45 في 1 يناير)"
    },
    "date": "2027-01-01",
    "kind": "항공사 공지",

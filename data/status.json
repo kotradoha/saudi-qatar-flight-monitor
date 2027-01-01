@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T05:50:00+03:00",
+ "updated_at": "2027-01-01T06:55:00+03:00",
  "window_start": "2027-01-01",
  "pills": [
   {
@@ -7,17 +7,6 @@
     "ko": "<b>12/30(수) 지잔 알마우심에 후티 발사체 낙하</b>: 사상자 미발표, 피해 조사 중 (연합군 발표, 공항 언급 없음)",
     "en": "<b>30 Dec (Wed) Houthi projectile lands in Al-Mawsim, Jazan</b>: casualties not disclosed, damage being assessed (coalition statement, no airport mentioned)",
     "ar": "<b>30 ديسمبر (الأربعاء) سقوط مقذوف حوثي في الموسم بجازان</b>: لم تُعلن تفاصيل عن إصابات، والأضرار قيد التقييم (بيان التحالف، دون ذكر للمطار)"
-   },
-   "refs": [
-    57,
-    58
-   ]
-  },
-  {
-   "text": {
-    "ko": "<b>12/30(수) 지잔 정유소 유조선 피격</b>: 선원 무사, 환경 피해 확인되지 않음 (UKMTO 발표, 사우디 확인 없음, 공항 언급 없음)",
-    "en": "<b>30 Dec (Wed) tanker hit at Jazan refinery</b>: crew safe, no environmental impact identified (UKMTO; no Saudi confirmation; airports not mentioned)",
-    "ar": "<b>30 ديسمبر (الأربعاء) إصابة ناقلة في مصفاة جازان</b>: الطاقم بأمان ولم يُرصد أثر بيئي (UKMTO؛ لا تأكيد سعودي؛ لم تُذكر المطارات)"
    },
    "refs": [
     55,
@@ -55,21 +44,21 @@
   },
   {
    "html": {
-    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 리야드는 카타르항공 QR1171편이 11/28~12/31 매일, 사우디아 SV540편이 12/12~12/31 월·수·목·금·토 운항 기록이 있으나, QR1239편은 12/21~12/23·12/25·12/28 결항으로 표시됩니다. 담맘은 QR1151·QR1155편이 12/31까지 운항 기록이 있으나(QR1151 12/30편은 도착 미확인), QR1157편은 운항 기록이 없습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
-    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 31 Dec, and Saudia SV540 on Mon, Wed, Thu, Fri and Sat from 12 to 31 Dec, but QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec. From Dammam, QR1151 and QR1155 have records of operating up to 31 Dec (arrival of QR1151 on 30 Dec not confirmed), but QR1157 has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement).",
-    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 31 ديسمبر، ورحلة الخطوط السعودية SV540 أيام الاثنين والأربعاء والخميس والجمعة والسبت من 12 إلى 31 ديسمبر، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر. ومن الدمام، سُجّل تسيير الرحلتين QR1151 وQR1155 حتى 31 ديسمبر (لم يُؤكَّد وصول رحلة QR1151 في 30 ديسمبر)، لكن لا توجد سجلات لتسيير الرحلة QR1157 (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
+    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 리야드는 카타르항공 QR1171편이 11/28~12/31 매일, 사우디아 SV540편이 12/12~12/31 월·수·목·금·토 운항 기록이 있으나, QR1239편은 12/21~12/23·12/25·12/28 결항으로 표시됩니다. 담맘은 QR1151·QR1155편이 12/31까지 운항 기록이 있고, QR1157편은 12월 결항 표시 후 1/1 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
+    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 31 Dec, and Saudia SV540 on Mon, Wed, Thu, Fri and Sat from 12 to 31 Dec, but QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec. From Dammam, QR1151 and QR1155 have records of operating up to 31 Dec, and QR1157, shown as cancelled in December, has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement).",
+    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 31 ديسمبر، ورحلة الخطوط السعودية SV540 أيام الاثنين والأربعاء والخميس والجمعة والسبت من 12 إلى 31 ديسمبر، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر. ومن الدمام، سُجّل تسيير الرحلتين QR1151 وQR1155 حتى 31 ديسمبر، أما الرحلة QR1157 التي ظهرت ملغاة في ديسمبر فقد سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
    },
    "refs": [
     21,
+    26,
     27,
-    33,
     34,
     38,
     40,
     41,
     44,
-    46,
-    48
+    48,
+    60
    ]
   },
   {
@@ -94,8 +83,8 @@
     49,
     50,
     53,
-    60,
-    61
+    58,
+    59
    ]
   }
  ],
@@ -163,14 +152,14 @@
     "ar": "الخطوط الجوية القطرية (أُعلن الاستئناف اعتبارًا من 14 نوفمبر)"
    },
    "times": {
-    "ko": "QR1151 11:30 → 12:35 · QR1155 19:00 → 20:05 (예정)",
-    "en": "QR1151 11:30 → 12:35 · QR1155 19:00 → 20:05 (scheduled)",
-    "ar": "QR1151 المغادرة 11:30 والوصول 12:35 · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
+    "ko": "QR1151 10:50/11:40 출발(사이트별 엇갈림) · QR1155 19:00 → 20:05 (예정)",
+    "en": "QR1151 dep. 10:50/11:40 (sites differ) · QR1155 19:00 → 20:05 (scheduled)",
+    "ar": "QR1151 المغادرة 10:50 أو 11:40 (تختلف المواقع) · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1155는 12/31까지 매일, QR1151은 12/31까지 운항 기록(12/30편은 도착 미확인). QR1157은 여러 날짜에 결항 표시, 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(12/23 연합군 미사일 요격 발표).",
-    "en": "QR1155 has records of operating every day up to 31 Dec, and QR1151 up to 31 Dec (arrival on 30 Dec not confirmed). QR1157 is shown as cancelled on several dates and has no operating records (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (the coalition announced a missile interception on 23 Dec).",
-    "ar": "سُجّل تسيير الرحلة QR1155 يوميًا حتى 31 ديسمبر، والرحلة QR1151 حتى 31 ديسمبر (لم يُؤكَّد وصول رحلة 30 ديسمبر). وتظهر الرحلة QR1157 ملغاة في عدة أيام ولا توجد سجلات لتسييرها (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (أعلن التحالف اعتراض صاروخ في 23 ديسمبر)."
+    "ko": "QR1155는 12/31까지 매일, QR1151은 12/31까지 운항 기록. QR1157은 12월 여러 날짜 결항 표시 후 1/1 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(12/23 연합군 미사일 요격 발표).",
+    "en": "QR1155 has records of operating every day up to 31 Dec, and QR1151 up to 31 Dec. QR1157 was shown as cancelled on several dates in December and has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (the coalition announced a missile interception on 23 Dec).",
+    "ar": "سُجّل تسيير الرحلة QR1155 يوميًا حتى 31 ديسمبر، والرحلة QR1151 حتى 31 ديسمبر. وظهرت الرحلة QR1157 ملغاة في عدة أيام من ديسمبر، ثم سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (أعلن التحالف اعتراض صاروخ في 23 ديسمبر)."
    },
    "refs": [
     8,
@@ -184,7 +173,8 @@
     41,
     42,
     46,
-    47
+    47,
+    60
    ]
   },
   {
@@ -328,7 +318,7 @@
    "refs": [
     23,
     54,
-    59
+    57
    ]
   },
   {
@@ -687,9 +677,9 @@
     "ar": "القصيم (بريدة)"
    },
    "note": {
-    "ko": "10/25 재개 예정(9/1 공식 발표). 12/7~12/21 매일 운항 기록(추적 사이트 기준, 일부 1곳 기준)이 있으나 공식 일정(일·금)과 달라 공식 재개 여부는 확인되지 않음",
-    "en": "Resumption was planned for 25 Oct (official announcement, 1 Sep). There are records of operating every day 7–21 Dec (flight-tracking sites, partly based on one site), but these differ from the official schedule (Sun, Fri), so official resumption is not confirmed",
-    "ar": "كان الاستئناف مقررًا في 25 أكتوبر (إعلان رسمي في 1 سبتمبر). وسُجّل تسيير رحلات يوميًا من 7 إلى 21 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد)، لكنها تختلف عن الجدول الرسمي (الأحد والجمعة)، ولم يتأكّد الاستئناف رسميًا"
+    "ko": "공식 재개 예정일 10/25(9/1 발표). 12/7~12/31 운항 기록(추적 사이트 기준, 일부 1곳 기준·일부 날짜 미확인)이 있으나 공식 일정(일·금)과 달라 공식 재개 여부 미확인",
+    "en": "Official resumption was planned for 25 Oct (announced 1 Sep). There are records of operating 7–31 Dec (flight-tracking sites, partly one site; some dates unconfirmed), but they differ from the official schedule (Sun, Fri), so official resumption is unconfirmed",
+    "ar": "كان الاستئناف الرسمي مقررًا في 25 أكتوبر (أُعلن في 1 سبتمبر). وسُجّل تسيير رحلات من 7 إلى 31 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وبعض الأيام غير مؤكدة)، لكنها تختلف عن الجدول الرسمي (الأحد والجمعة)، فالاستئناف الرسمي غير مؤكد"
    },
    "refs": [
     13,
@@ -1175,9 +1165,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/1 05:45경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 05:45, 1 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 05:45 في 1 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/1 06:45경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:45, 1 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:45 في 1 يناير)"
    },
    "date": "2027-01-01",
    "kind": "항공사 공지",
@@ -1195,12 +1185,12 @@
     "en": "Aviability (QR1173)",
     "ar": "Aviability (QR1173)"
    },
-   "date": "2026-12-21",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1173 리야드→도하: 마지막 운항 기록 11/30, 다음 편은 1/1로 표시",
-    "en": "QR1173 Riyadh→Doha: last operating record 30 Nov; next flight shown as 1 Jan",
-    "ar": "QR1173 الرياض→الدوحة: آخر سجل تسيير في 30 نوفمبر؛ والرحلة التالية معروضة في 1 يناير"
+    "ko": "QR1173 리야드→도하: 마지막 운항 기록 11/30, 1/1 21:25 출발 예정 표시",
+    "en": "QR1173 Riyadh→Doha: last operating record 30 Nov; 1 Jan shown as planned, dep. 21:25",
+    "ar": "QR1173 الرياض→الدوحة: آخر سجل تسيير في 30 نوفمبر؛ ورحلة 1 يناير معروضة كمخطط لها، المغادرة 21:25"
    },
    "url": "https://aviability.com/en/flight/qr1173-qatar-airways/ruh-doh"
   },
@@ -1243,12 +1233,12 @@
     "en": "Aviability (QR1157)",
     "ar": "Aviability (QR1157)"
    },
-   "date": "2026-12-21",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1157 담맘→도하: 12/7~12/14 출도착 미확인, 12/15 결항 표시, 다음 편은 1/1로 표시. 운항 기록 없음",
-    "en": "QR1157 Dammam→Doha: departure and arrival unconfirmed 7–14 Dec, shown as cancelled 15 Dec; next flight shown as 1 Jan. No operating records",
-    "ar": "QR1157 الدمام→الدوحة: المغادرة والوصول غير مؤكدين من 7 إلى 14 ديسمبر، وتظهر ملغاة في 15 ديسمبر؛ والرحلة التالية معروضة في 1 يناير. لا سجلات تسيير"
+    "ko": "QR1157 담맘→도하: 12/15 결항 표시, 1/1 도착 표시",
+    "en": "QR1157 Dammam→Doha: shown as cancelled 15 Dec; shown as arrived 1 Jan",
+    "ar": "QR1157 الدمام→الدوحة: تظهر ملغاة في 15 ديسمبر، وتظهر واصلة في 1 يناير"
    },
    "url": "https://aviability.com/en/flight/qr1157-qatar-airways"
   },
@@ -1339,12 +1329,12 @@
     "en": "Flightradar24 (SV540)",
     "ar": "Flightradar24 (SV540)"
    },
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "kind": "항공편 추적",
    "what": {
-    "ko": "SV540 리야드→도하: 12/12, 12/14, 12/16~12/19, 12/21, 12/23~12/26, 12/28, 12/30 착륙 표시",
-    "en": "SV540 Riyadh→Doha: shown as landed on 12, 14, 16–19, 21, 23–26, 28 and 30 Dec",
-    "ar": "SV540 الرياض→الدوحة: تظهر هابطة في 12 و14 و16–19 و21 و23–26 و28 و30 ديسمبر"
+    "ko": "SV540 리야드→도하: 12/12, 12/14, 12/16~12/19, 12/21, 12/23~12/26, 12/28, 12/30~12/31 착륙 표시",
+    "en": "SV540 Riyadh→Doha: shown as landed on 12, 14, 16–19, 21, 23–26, 28 and 30–31 Dec",
+    "ar": "SV540 الرياض→الدوحة: تظهر هابطة في 12 و14 و16–19 و21 و23–26 و28 و30–31 ديسمبر"
    },
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
@@ -1371,12 +1361,12 @@
     "en": "Flightradar24 (QR1195)",
     "ar": "Flightradar24 (QR1195)"
    },
-   "date": "2026-12-21",
+   "date": "2026-12-31",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1195 카심→도하: 12/14~12/20 매일 착륙 표시 (공식 일정 일·금과 엇갈림)",
-    "en": "QR1195 Qassim→Doha: shown as landed every day 14–20 Dec (conflicts with the official Sun/Fri schedule)",
-    "ar": "QR1195 القصيم→الدوحة: تظهر هابطة يوميًا من 14 إلى 20 ديسمبر (يتعارض مع الجدول الرسمي: الأحد والجمعة)"
+    "ko": "QR1195 카심→도하: 12/14~12/20, 12/25~12/31 매일 착륙 표시 (공식 일정 일·금과 엇갈림)",
+    "en": "QR1195 Qassim→Doha: shown as landed every day 14–20 and 25–31 Dec (conflicts with the official Sun/Fri schedule)",
+    "ar": "QR1195 القصيم→الدوحة: تظهر هابطة يوميًا من 14 إلى 20 ومن 25 إلى 31 ديسمبر (يتعارض مع الجدول الرسمي: الأحد والجمعة)"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
@@ -1435,12 +1425,12 @@
     "en": "Flightradar24 (QR1171)",
     "ar": "Flightradar24 (QR1171)"
    },
-   "date": "2026-12-29",
+   "date": "2026-12-31",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1171 리야드→도하: 12/14~12/29 매일 착륙 표시, 예정 11:45 → 13:15",
-    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–29 Dec; scheduled 11:45 → 13:15",
-    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 29 ديسمبر، والموعد المقرر 11:45 → 13:15"
+    "ko": "QR1171 리야드→도하: 12/14~12/31 매일 착륙 표시, 예정 11:45 → 13:15",
+    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–31 Dec; scheduled 11:45 → 13:15",
+    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 31 ديسمبر، والموعد المقرر 11:45 → 13:15"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
@@ -1470,9 +1460,9 @@
     "ar": "Flightradar24 (QR1151)"
    },
    "what": {
-    "ko": "QR1151 담맘→도하: 12/16~12/29·12/31 착륙 표시(12/30은 출발만 표시)",
-    "en": "QR1151 Dammam→Doha: shown as landed 16–29 Dec and 31 Dec (30 Dec shown as departed only)",
-    "ar": "QR1151 الدمام→الدوحة: تظهر هابطة من 16 إلى 29 ديسمبر وفي 31 ديسمبر (30 ديسمبر تظهر مغادرة فقط)"
+    "ko": "QR1151 담맘→도하: 12/16~12/29·12/31 착륙 표시(12/30은 출발만 표시), 1/1부터 11:40 출발 예정 표시",
+    "en": "QR1151 Dammam→Doha: shown as landed 16–29 and 31 Dec (30 Dec departed only); from 1 Jan scheduled dep. 11:40",
+    "ar": "QR1151 الدمام→الدوحة: تظهر هابطة من 16 إلى 29 ديسمبر وفي 31 ديسمبر (30 ديسمبر مغادرة فقط)؛ والمغادرة المقررة من 1 يناير 11:40"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1151"
   },
@@ -1543,16 +1533,16 @@
   {
    "n": 46,
    "kind": "항공편 추적",
-   "date": "2026-12-30",
+   "date": "2027-01-01",
    "name": {
     "ko": "Aviability (QR1151)",
     "en": "Aviability (QR1151)",
     "ar": "Aviability (QR1151)"
    },
    "what": {
-    "ko": "QR1151 담맘→도하: 12/25~12/29 도착 표시, 12/30 이륙 표시",
-    "en": "QR1151 Dammam→Doha: shown as arrived 25–29 Dec; take-off shown 30 Dec",
-    "ar": "QR1151 الدمام→الدوحة: تظهر واصلة من 25 إلى 29 ديسمبر، ويظهر إقلاعها في 30 ديسمبر"
+    "ko": "QR1151 담맘→도하: 12/25~12/29·12/31 도착 표시(12/30은 이륙만), 1/2 10:50 출발 예정 표시",
+    "en": "QR1151 Dammam→Doha: shown as arrived 25–29 and 31 Dec (30 Dec take-off only); 2 Jan planned dep. 10:50",
+    "ar": "QR1151 الدمام→الدوحة: تظهر واصلة من 25 إلى 29 ديسمبر وفي 31 ديسمبر (30 ديسمبر إقلاع فقط)؛ والمغادرة المخططة في 2 يناير 10:50"
    },
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
@@ -1687,38 +1677,6 @@
   {
    "n": 55,
    "name": {
-    "ko": "로이터 (Reuters, Investing.com 게재, 12/30) — UKMTO, 지잔 아람코 정유소의 유조선 피격 발표",
-    "en": "Reuters (via Investing.com, 30 Dec) — UKMTO says tanker hit at Aramco refinery in Jazan",
-    "ar": "رويترز (عبر Investing.com، 30 ديسمبر) — UKMTO: إصابة ناقلة في مصفاة أرامكو بجازان"
-   },
-   "date": "2026-12-30",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/30 게재: 영국 해사무역기구(UKMTO)가 지잔 아람코 정유소의 유조선이 미확인 발사체에 맞았다고 발표. 선원은 무사하고 환경 피해는 확인되지 않음. 사우디 민방위청은 지잔 경보 몇 분 뒤 위협이 지나갔다고 밝혔으나 피해 시설 여부는 언급하지 않음. 사우디 측 확인 없음. 공항 언급 없음.",
-    "en": "Published 30 Dec: UK Maritime Trade Operations (UKMTO) said an unidentified projectile struck a tanker at the Aramco refinery in Jazan. Crew safe; no environmental impact identified. Saudi Civil Defense said the threat in Jazan had passed minutes after an alert but did not say whether any site was affected. No Saudi confirmation. No mention of airports.",
-    "ar": "نُشر في 30 ديسمبر: أعلنت هيئة عمليات التجارة البحرية البريطانية (UKMTO) أن مقذوفًا مجهولًا أصاب ناقلة في مصفاة أرامكو بجازان. الطاقم بأمان ولم يُرصد أثر بيئي. وقال الدفاع المدني السعودي إن الخطر في جازان زال بعد دقائق من التنبيه، دون أن يذكر ما إذا تضرّر أي موقع. لا تأكيد سعودي. لا ذكر للمطارات."
-   },
-   "url": "https://investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
-  },
-  {
-   "n": 56,
-   "name": {
-    "ko": "AFP 통신 (24 News HD 게재, 12/30) — 지잔 정유소 정박 유조선 발사체 피격",
-    "en": "AFP (via 24 News HD, 30 Dec) — tanker at Jazan refinery hit by projectile",
-    "ar": "وكالة فرانس برس (عبر 24 News HD، 30 ديسمبر) — إصابة ناقلة راسية في مصفاة جازان بمقذوف"
-   },
-   "date": "2026-12-30",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/30 게재: UKMTO 발표 인용, 예멘 국경 북쪽 약 70km 홍해 연안 지잔 아람코 정유소에 정박한 유조선이 미확인 발사체에 맞음. 선원 무사, 환경 피해 미확인. 공격 주체·사우디 확인·공항 언급 없음.",
-    "en": "Published 30 Dec: citing UKMTO, a tanker docked at the Aramco refinery in Jazan, on the Red Sea about 70 km north of the Yemen border, was struck by an unidentified projectile. Crew safe; no environmental impact identified. No attacker named, no Saudi confirmation, no mention of airports.",
-    "ar": "نُشر في 30 ديسمبر: نقلًا عن UKMTO، أصاب مقذوف مجهول ناقلة راسية في مصفاة أرامكو بجازان على البحر الأحمر، على بُعد نحو 70 كم شمال الحدود اليمنية. الطاقم بأمان ولم يُرصد أثر بيئي. لم تُحدَّد الجهة المهاجمة، ولا تأكيد سعودي، ولا ذكر للمطارات."
-   },
-   "url": "https://24newshd.tv/30-Dec-2026/tanker-saudi-refinery-hit-projectile-maritime-agency"
-  },
-  {
-   "n": 57,
-   "name": {
     "ko": "아랍뉴스 (Arab News, 12/30) — 지잔 알마우심에 후티 발사체 낙하",
     "en": "Arab News (30 Dec) — Houthi projectile lands in Jazan's Al-Mawsim area",
     "ar": "عرب نيوز (30 ديسمبر) — سقوط مقذوف حوثي في منطقة الموسم بجازان"
@@ -1733,7 +1691,7 @@
    "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322"
   },
   {
-   "n": 58,
+   "n": 56,
    "name": {
     "ko": "사우디가제트 (Saudi Gazette, 12/30) — 지잔 후티 발사체 낙하, 피해 조사 중",
     "en": "Saudi Gazette (30 Dec) — Houthi projectile lands in Jazan, damage being assessed",
@@ -1749,7 +1707,7 @@
    "url": "https://saudigazette.com.sa/article/667338/saudi-arabia/houthi-projectile-lands-in-jazan-authorities-assessing-damage"
   },
   {
-   "n": 59,
+   "n": 57,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
     "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
@@ -1765,7 +1723,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   },
   {
-   "n": 60,
+   "n": 58,
    "name": {
     "ko": "로이터 (Reuters, Devdiscourse 게재, 12/31) — 후티, 리야드 마즈둘 타워 대피 경고·탄도미사일 요격",
     "en": "Reuters (via Devdiscourse, 31 Dec) — Houthis warn Riyadh's Al Majdoul Tower; ballistic missile intercepted",
@@ -1781,7 +1739,7 @@
    "url": "https://www.devdiscourse.com/article/international/4027292-yemens-houthis-threaten-riyadh-commercial-tower-as-saudi-arabia-intercepts-missile"
   },
   {
-   "n": 61,
+   "n": 59,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티 타워 위협 후 리야드 폭발음",
     "en": "Middle East Eye (30 Dec) — Explosion heard in Riyadh after Houthi tower threat",
@@ -1795,6 +1753,22 @@
     "ar": "نُشر الساعة 23:43 بتوقيت غرينتش في 30 ديسمبر: نقلًا عن فرانس برس، سُمع انفجار في الرياض بعد أن اعتبر الحوثيون برج المجدول هدفًا ودعوا إلى إخلائه. وأصدرت السلطات السعودية تنبيهًا من 'تهديد جوي معادٍ' يدعو إلى البقاء في الداخل بعيدًا عن النوافذ. لا ذكر لأضرار أو إصابات أو مطارات."
    },
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
+  },
+  {
+   "n": 60,
+   "kind": "항공편 추적",
+   "date": "2027-01-01",
+   "name": {
+    "ko": "Flightradar24 (QR1157)",
+    "en": "Flightradar24 (QR1157)",
+    "ar": "Flightradar24 (QR1157)"
+   },
+   "what": {
+    "ko": "QR1157 담맘→도하: 1/1 착륙 표시(12/24~12/31 기록 없음), 예정 04:40 → 05:45",
+    "en": "QR1157 Dammam→Doha: shown as landed 1 Jan (no records 24–31 Dec); scheduled 04:40 → 05:45",
+    "ar": "QR1157 الدمام→الدوحة: تظهر هابطة في 1 يناير (لا سجلات من 24 إلى 31 ديسمبر)، والموعد المقرر 04:40 → 05:45"
+   },
+   "url": "https://www.flightradar24.com/data/flights/qr1157"
   }
  ]
 }

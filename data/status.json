@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:50:00+03:00",
+ "updated_at": "2027-01-02T13:50:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
   {
@@ -1185,16 +1185,16 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 12:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 12:40, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 12:40، 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 13:50경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 13:50, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 13:50، 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
    "what": {
-    "ko": "날짜 없는 '운영 업데이트' 1건: 도하 출발편·하마드공항 지연, 이라크 전 노선·쿠웨이트·바레인·다마스쿠스·암만·베이루트 결항. 사우디 도시는 언급 없음. 아브하·타이프 일시 중단 공지(11/15 갱신)는 1/2 페이지에서 내려갔으나 재개 발표는 없음",
-    "en": "One undated 'operational update': delays on flights from Doha and at Hamad International Airport; all Iraq destinations plus Kuwait, Bahrain, Damascus, Amman and Beirut cancelled. No Saudi cities mentioned. The Abha and Taif temporary suspension notice (updated 15 Nov) was removed from the page on 2 Jan, but no resumption has been announced",
-    "ar": "«تحديث تشغيلي» واحد غير مؤرّخ: تأخيرات في الرحلات المغادرة من الدوحة وفي مطار حمد الدولي، وإلغاء جميع الوجهات في العراق إضافة إلى الكويت والبحرين ودمشق وعمّان وبيروت. لا ذكر لمدن سعودية. وأُزيل إشعار التعليق المؤقت لأبها والطائف (تحديث 15 نوفمبر) من الصفحة في 2 يناير، لكن لم يُعلن أي استئناف"
+    "ko": "날짜 없는 '운영 업데이트' 1건: 도하 출발편 지연, 이라크 전 노선·쿠웨이트·바레인·다마스쿠스·암만·베이루트 결항. 사우디 도시는 언급 없음. 아브하·타이프 일시 중단 공지(11/15 갱신)는 1/2 페이지에서 내려갔으나 재개 발표는 없음",
+    "en": "One undated 'operational update': delays on flights from Doha; all Iraq destinations plus Kuwait, Bahrain, Damascus, Amman and Beirut cancelled. No Saudi cities mentioned. The Abha and Taif temporary suspension notice (updated 15 Nov) was removed from the page on 2 Jan, but no resumption has been announced",
+    "ar": "«تحديث تشغيلي» واحد غير مؤرّخ: تأخيرات في الرحلات المغادرة من الدوحة، وإلغاء جميع الوجهات في العراق إضافة إلى الكويت والبحرين ودمشق وعمّان وبيروت. لا ذكر لمدن سعودية. وأُزيل إشعار التعليق المؤقت لأبها والطائف (تحديث 15 نوفمبر) من الصفحة في 2 يناير، لكن لم يُعلن أي استئناف"
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html?CID=SMALL0678502232000000001105"
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T06:41:00+03:00",
+ "updated_at": "2027-01-02T07:36:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
   {
@@ -1079,12 +1079,12 @@
     "en": "Flightradar24 (QR1183)",
     "ar": "Flightradar24 (QR1183)"
    },
-   "date": "2026-12-31",
+   "date": "2027-01-02",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1183 제다→도하: 12/14~12/31 매일 착륙 표시",
-    "en": "QR1183 Jeddah→Doha: shown as landed every day 14–31 Dec",
-    "ar": "QR1183 جدة→الدوحة: تظهر هابطة يوميًا من 14 إلى 31 ديسمبر"
+    "ko": "QR1183 제다→도하: 12/14~1/2 매일 착륙 표시",
+    "en": "QR1183 Jeddah→Doha: shown as landed every day 14 Dec–2 Jan",
+    "ar": "QR1183 جدة→الدوحة: تظهر هابطة يوميًا من 14 ديسمبر إلى 2 يناير"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1183"
   },

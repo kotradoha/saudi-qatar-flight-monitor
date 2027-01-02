@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:36:00+03:00",
+ "updated_at": "2027-01-02T08:42:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
   {
@@ -26,9 +26,9 @@
     18,
     22,
     28,
-    31,
-    37,
-    43
+    30,
+    36,
+    42
    ]
   },
   {
@@ -42,12 +42,12 @@
     21,
     26,
     27,
-    38,
+    37,
+    39,
     40,
-    41,
-    44,
-    47,
-    48
+    43,
+    46,
+    47
    ]
   },
   {
@@ -63,18 +63,21 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 이란발 탄도미사일 5기가 리야드 남동쪽 알카르즈를 향하다 요격됐고(사우디 국방부 발표, 피해 보도 없음), 같은 날 카타르 국방부도 적대적 공중 공격을 요격 중이라고 밝혔습니다. 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고했고(후티 측 경고), 12/26 리야드에서는 요격된 미사일 파편으로 2명이 숨졌습니다(사우디 민방위청 발표). 영공 폐쇄·결항이 생길 수 있으니(미 대사관 경고) 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of attacks by Iran and the Houthis continues.</span> On 2 Jan five ballistic missiles launched from Iran toward Al-Kharj, southeast of Riyadh, were intercepted (per the Saudi Ministry of Defense; no damage reported), and the same day Qatar's Ministry of Defense said it was intercepting hostile air attacks. The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe (Houthi warning), and on 26 Dec debris from an intercepted missile killed 2 people in Riyadh (per Saudi Civil Defense). Airspace closures and cancellations may occur (per the US Embassy), so always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر هجمات إيران والحوثيين قائمًا.</span> في 2 يناير جرى اعتراض خمسة صواريخ باليستية أُطلقت من إيران نحو محافظة الخرج جنوب شرقي الرياض (وفق وزارة الدفاع السعودية، ولم يُبلَّغ عن أضرار)، وفي اليوم نفسه أعلنت وزارة الدفاع القطرية أنها تعترض هجمات جوية معادية. وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة (تحذير حوثي)، وفي 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين (وفق الدفاع المدني السعودي). وقد تُغلق الأجواء أو تُلغى رحلات (وفق السفارة الأمريكية)، لذا يُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 이란발 탄도미사일 5기가 리야드 남동쪽 알카르즈를 향하다 요격됐고(사우디 국방부 발표, 피해 보도 없음), 같은 날 카타르도 공중 공격을 요격했으며 주거지역 인명·재산 피해는 없다고 밝혔습니다(카타르 내무부 예비 평가). 미 국무부는 1/1 사우디·카타르 여행경보를 최고 단계(여행 금지)로 올렸습니다. 12/26 리야드에서는 요격된 미사일 파편으로 2명이 숨졌습니다(사우디 민방위청 발표). 영공 폐쇄·결항이 생길 수 있으니 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of attacks by Iran and the Houthis continues.</span> On 2 Jan five ballistic missiles launched from Iran toward Al-Kharj, southeast of Riyadh, were intercepted (per the Saudi Ministry of Defense; no damage reported), and the same day Qatar also intercepted air attacks and said there were no casualties or material damage in residential areas (per Qatar's Interior Ministry, preliminary). On 1 Jan the US State Department raised Saudi Arabia and Qatar to its highest advisory level (Do Not Travel). On 26 Dec debris from an intercepted missile killed 2 people in Riyadh (per Saudi Civil Defense). Airspace closures and cancellations may occur, so always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر هجمات إيران والحوثيين قائمًا.</span> في 2 يناير جرى اعتراض خمسة صواريخ باليستية أُطلقت من إيران نحو محافظة الخرج جنوب شرقي الرياض (وفق وزارة الدفاع السعودية، ولم يُبلَّغ عن أضرار)، وفي اليوم نفسه اعترضت قطر أيضًا هجمات جوية وأعلنت عدم وقوع إصابات أو أضرار مادية في المناطق السكنية (وفق تقييم أولي لوزارة الداخلية القطرية). وفي 1 يناير رفعت وزارة الخارجية الأمريكية تحذير السفر إلى السعودية وقطر إلى أعلى مستوى (لا تسافر). وفي 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين (وفق الدفاع المدني السعودي). وقد تُغلق الأجواء أو تُلغى رحلات، لذا يُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
-    30,
+    48,
     49,
-    50,
+    55,
     56,
     57,
-    58
+    58,
+    59,
+    60,
+    61
    ]
   }
  ],
@@ -115,12 +118,12 @@
     21,
     23,
     24,
-    33,
+    32,
+    37,
     38,
     39,
-    40,
-    44,
-    48
+    43,
+    47
    ]
   },
   {
@@ -158,13 +161,13 @@
     25,
     26,
     27,
-    32,
-    34,
+    31,
+    33,
+    40,
     41,
-    42,
+    45,
     46,
-    47,
-    55
+    54
    ]
   },
   {
@@ -203,9 +206,9 @@
     18,
     23,
     28,
-    37,
-    51,
-    52
+    36,
+    50,
+    51
    ]
   },
   {
@@ -232,15 +235,15 @@
     "ar": "QR1175 المغادرة 04:50 والوصول 06:55 (حسب الجدول)"
    },
    "note": {
-    "ko": "11/24~1/1 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating every day from 24 Nov to 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "11/24~1/2 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
+    "en": "Records of operating every day from 24 Nov to 2 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
+    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 2 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
    },
    "refs": [
     22,
     23,
-    31,
-    43
+    30,
+    42
    ]
   },
   {
@@ -274,7 +277,7 @@
    "refs": [
     20,
     23,
-    45
+    44
    ]
   },
   {
@@ -307,8 +310,8 @@
    },
    "refs": [
     23,
-    53,
-    54
+    52,
+    53
    ]
   },
   {
@@ -342,7 +345,7 @@
    "refs": [
     19,
     23,
-    36
+    35
    ]
   }
  ],
@@ -375,9 +378,9 @@
    "refs": [
     23,
     24,
+    37,
     38,
-    39,
-    40
+    39
    ]
   },
   {
@@ -408,7 +411,7 @@
    "refs": [
     17,
     21,
-    33
+    32
    ]
   },
   {
@@ -530,8 +533,8 @@
    "refs": [
     22,
     23,
-    31,
-    43
+    30,
+    42
    ]
   },
   {
@@ -563,8 +566,8 @@
     23,
     25,
     26,
-    32,
-    41
+    31,
+    40
    ]
   },
   {
@@ -595,7 +598,7 @@
    "refs": [
     20,
     23,
-    45
+    44
    ]
   },
   {
@@ -626,7 +629,7 @@
    "refs": [
     19,
     23,
-    36
+    35
    ]
   },
   {
@@ -674,7 +677,7 @@
    "refs": [
     13,
     15,
-    35
+    34
    ]
   },
   {
@@ -795,7 +798,7 @@
     "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 16 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
    },
    "refs": [
-    30
+    29
    ]
   }
  ],
@@ -1155,9 +1158,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 06:50경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 06:50, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:50 في 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 08:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 08:40, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 08:40 في 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
@@ -1250,22 +1253,6 @@
   },
   {
    "n": 29,
-   "date": "2026-12-05",
-   "kind": "언론 보도",
-   "url": "https://www.yahoo.com/news/articles/saudi-arabia-says-destroyed-ballistic-230012285.html",
-   "name": {
-    "ko": "로이터 (Reuters, Yahoo 게재, 12/5 16:14 UTC)",
-    "en": "Reuters (via Yahoo, 16:14 UTC on 5 Dec)",
-    "ar": "رويترز (عبر ياهو، 16:14 بالتوقيت العالمي في 5 ديسمبر)"
-   },
-   "what": {
-    "ko": "12/5(토) 게재: 후티 군 대변인 야흐야 사리가 항공사들에 사우디 영공이 곧 안전하지 않을 것이며 ‘우리 군사 작전의 무대’가 될 것이라고 경고(메카·메디나 상공 제외)하고 리야드 주요 시설을 공격하겠다고 위협. 연합군은 사우디 영토 공격에 대한 ‘단호한 군사 대응’을 시작했다고 발표. 공항 폐쇄·결항 언급 없음.",
-    "en": "Published 5 Dec (Sat): Houthi military spokesman Yahya Saree warned airlines that Saudi airspace would soon be unsafe and become ‘a theatre for our military operations’ (excluding airspace over Makkah and Madinah), and threatened to target major sites in Riyadh. The coalition said it had launched a ‘decisive military response’ to attacks on Saudi territory. No mention of airport closures or cancellations.",
-    "ar": "نُشر يوم السبت 5 ديسمبر: حذّر المتحدث العسكري باسم الحوثيين يحيى سريع شركات الطيران من أن الأجواء السعودية ستصبح قريبًا غير آمنة و«مسرحًا لعملياتنا العسكرية» (باستثناء أجواء مكة المكرمة والمدينة المنورة)، وهدّد باستهداف مواقع رئيسية في الرياض. وأعلن التحالف بدء «رد عسكري حاسم» على الهجمات على الأراضي السعودية. دون ذكر إغلاق مطارات أو إلغاء رحلات."
-   }
-  },
-  {
-   "n": 30,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/16)",
     "en": "US Mission to Saudi Arabia security alert (16 Dec)",
@@ -1281,23 +1268,23 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/"
   },
   {
-   "n": 31,
+   "n": 30,
    "name": {
     "ko": "Planefinder (QR1175)",
     "en": "Planefinder (QR1175)",
     "ar": "Planefinder (QR1175)"
    },
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1175 메디나→도하: 12/10~1/1 매일 실제 출발·도착 시각 표시",
-    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10 Dec–1 Jan",
-    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 ديسمبر إلى 1 يناير"
+    "ko": "QR1175 메디나→도하: 12/10~1/2 매일 실제 출발·도착 시각 표시",
+    "en": "QR1175 Madinah→Doha: actual departure and arrival times shown every day 10 Dec–2 Jan",
+    "ar": "QR1175 المدينة المنورة→الدوحة: تظهر أوقات المغادرة والوصول الفعلية يوميًا من 10 ديسمبر إلى 2 يناير"
    },
    "url": "https://planefinder.net/data/flight/QR1175"
   },
   {
-   "n": 32,
+   "n": 31,
    "date": "2026-12-31",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
@@ -1313,7 +1300,7 @@
    }
   },
   {
-   "n": 33,
+   "n": 32,
    "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
@@ -1329,7 +1316,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 34,
+   "n": 33,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1345,7 +1332,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 35,
+   "n": 34,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1361,7 +1348,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 36,
+   "n": 35,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1377,7 +1364,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 37,
+   "n": 36,
    "name": {
     "ko": "Flightradar24 (QR1185)",
     "en": "Flightradar24 (QR1185)",
@@ -1393,7 +1380,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1185"
   },
   {
-   "n": 38,
+   "n": 37,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1409,23 +1396,23 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 39,
+   "n": 38,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
     "ar": "Flightradar24 (QR1171)"
    },
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "kind": "항공편 추적",
    "what": {
-    "ko": "QR1171 리야드→도하: 12/14~12/31 매일 착륙 표시, 예정 11:45 → 13:15",
-    "en": "QR1171 Riyadh→Doha: shown as landed every day 14–31 Dec; scheduled 11:45 → 13:15",
-    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 إلى 31 ديسمبر، والموعد المقرر 11:45 → 13:15"
+    "ko": "QR1171 리야드→도하: 12/14~1/1 매일 착륙 표시, 예정 11:45 → 13:15",
+    "en": "QR1171 Riyadh→Doha: shown as landed every day 14 Dec–1 Jan; scheduled 11:45 → 13:15",
+    "ar": "QR1171 الرياض→الدوحة: تظهر هابطة يوميًا من 14 ديسمبر إلى 1 يناير، والموعد المقرر 11:45 → 13:15"
    },
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 40,
+   "n": 39,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1441,7 +1428,7 @@
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
   },
   {
-   "n": 41,
+   "n": 40,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1457,7 +1444,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1151"
   },
   {
-   "n": 42,
+   "n": 41,
    "date": "2026-12-24",
    "kind": "언론 보도",
    "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
@@ -1473,7 +1460,7 @@
    }
   },
   {
-   "n": 43,
+   "n": 42,
    "name": {
     "ko": "Flightradar24 (QR1175)",
     "en": "Flightradar24 (QR1175)",
@@ -1489,7 +1476,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1175"
   },
   {
-   "n": 44,
+   "n": 43,
    "name": {
     "ko": "Aviability (QR1171)",
     "en": "Aviability (QR1171)",
@@ -1505,7 +1492,7 @@
    "url": "https://aviability.com/en/flight/qr1171-qatar-airways/ruh-doh"
   },
   {
-   "n": 45,
+   "n": 44,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1521,7 +1508,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 46,
+   "n": 45,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1537,7 +1524,7 @@
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
   {
-   "n": 47,
+   "n": 46,
    "date": "2027-01-01",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh",
@@ -1553,7 +1540,7 @@
    }
   },
   {
-   "n": 48,
+   "n": 47,
    "name": {
     "ko": "Trip.com (QR1239)",
     "en": "Trip.com (QR1239)",
@@ -1569,7 +1556,7 @@
    "url": "https://www.trip.com/flights/status-qr1239/"
   },
   {
-   "n": 49,
+   "n": 48,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856",
@@ -1585,7 +1572,7 @@
    }
   },
   {
-   "n": 50,
+   "n": 49,
    "date": "2026-12-26",
    "kind": "언론 보도",
    "url": "https://www.cp24.com/news/world/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis/",
@@ -1601,7 +1588,7 @@
    }
   },
   {
-   "n": 51,
+   "n": 50,
    "name": {
     "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/27) — 연합군, 후티의 제다 변전소 변압기 공격 발표",
     "en": "Asharq Al-Awsat (27 Dec) — Coalition: Houthis attack power transformer at Jeddah transmission station",
@@ -1617,7 +1604,7 @@
    "url": "https://english.aawsat.com/gulf/5357415-coalition-houthi-militia-attacks-power-transformer-electricity-transmission-station"
   },
   {
-   "n": 52,
+   "n": 51,
    "name": {
     "ko": "Gulf News (12/27) — 제다 변전소 후티 공격, 사우디 단호한 대응 경고",
     "en": "Gulf News (27 Dec) — Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
@@ -1633,7 +1620,7 @@
    "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487"
   },
   {
-   "n": 53,
+   "n": 52,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/30) — 후티, 사우디 에너지 시설·아브하 공항 공격 주장",
     "en": "Al Jazeera (30 Dec) — Houthis claim attacks on Saudi energy sites and Abha airport",
@@ -1649,7 +1636,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
   },
   {
-   "n": 54,
+   "n": 53,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
     "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
@@ -1665,7 +1652,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   },
   {
-   "n": 55,
+   "n": 54,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1681,7 +1668,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1157"
   },
   {
-   "n": 56,
+   "n": 55,
    "name": {
     "ko": "로이터 (Reuters, Khaleej Times 게재, 1/2) — 사우디, 이란발 탄도미사일 5기 요격",
     "en": "Reuters (via Khaleej Times, 2 Jan) — Saudi Arabia intercepts 5 ballistic missiles from Iran",
@@ -1697,7 +1684,7 @@
    "url": "https://www.khaleejtimes.com/world/mena/saudi-arabia-intercepts-iran-missiles-january-2-2027-iran-israel-us"
   },
   {
-   "n": 57,
+   "n": 56,
    "name": {
     "ko": "쿠웨이트타임스 (Kuwait Times, 1/2) — 사우디, 이란발 미사일 5기 요격",
     "en": "Kuwait Times (2 Jan) — Saudi Arabia intercepts five missiles launched from Iran",
@@ -1713,20 +1700,84 @@
    "url": "https://kuwaittimes.com/article/56542/world/saudi-arabia-intercepts-five-missiles-launched-from-iran/"
   },
   {
-   "n": 58,
-   "name": {
-    "ko": "미들이스트아이 (Middle East Eye, 1/2) — 카타르 국방부, 적대적 공중 공격 요격 중",
-    "en": "Middle East Eye (2 Jan) — Qatar's Defense Ministry intercepting hostile air attacks",
-    "ar": "ميدل إيست آي (2 يناير) — وزارة الدفاع القطرية تعترض هجمات جوية معادية"
-   },
+   "n": 57,
    "date": "2027-01-02",
    "kind": "언론 보도",
-   "what": {
-    "ko": "1/2 02:59 GMT 게재: 카타르 국방부가 보안 위협 경고를 낸 뒤 방공망이 '적대적 공중 공격'을 요격 중이라고 발표. 영공·하마드 공항·카타르항공 언급 없음.",
-    "en": "Published 02:59 GMT, 2 Jan: after issuing a public security warning, Qatar's Defense Ministry said its air defenses were 'intercepting hostile air attacks'. No mention of airspace, Hamad airport or Qatar Airways.",
-    "ar": "نُشر الساعة 02:59 بتوقيت غرينتش في 2 يناير: بعد إصدار تحذير أمني عام، أعلنت وزارة الدفاع القطرية أن دفاعاتها الجوية 'تعترض هجمات جوية معادية'. لا ذكر للأجواء أو مطار حمد أو الخطوط الجوية القطرية."
+   "url": "https://www.gulf-times.com/article/741306/qatar/ministry-of-interior-says-attacks-targeting-country-led-to-no-damage-or-casualties",
+   "name": {
+    "ko": "걸프타임스 (Gulf Times, 1/2) — 카타르 내무부, 공격 요격으로 피해·사상자 없음",
+    "en": "Gulf Times (2 Jan) — Qatar's Interior Ministry: no damage or casualties from attacks",
+    "ar": "غلف تايمز (2 يناير) — وزارة الداخلية القطرية: لا أضرار ولا إصابات جراء الهجمات"
    },
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-bahrain-uae-issue-security-warnings-emirates-suspends-check"
+   "what": {
+    "ko": "1/2 07:35(도하) 게재: 카타르 내무부가 공격을 요격해 예비 현장 평가 결과 주거지역에 인명·재산 피해가 없다고 발표. 영공·공항·항공편 언급 없음.",
+    "en": "Published 07:35 (Doha), 2 Jan: Qatar's Interior Ministry said the attacks were intercepted and a preliminary field assessment found no casualties or material damage in residential areas. No mention of airspace, airports or flights.",
+    "ar": "نُشر الساعة 07:35 (بتوقيت الدوحة) في 2 يناير: أعلنت وزارة الداخلية القطرية اعتراض الهجمات، وأن التقييم الميداني الأولي لم يسجّل إصابات أو أضرارًا مادية في المناطق السكنية. لا ذكر للأجواء أو المطارات أو الرحلات."
+   }
+  },
+  {
+   "n": 58,
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "url": "https://thepeninsulaqatar.com/article/02/01/2027/live-updates-us-launches-new-wave-of-strike-on-iran-qatar-issues-security-alert",
+   "name": {
+    "ko": "더페닌슐라 (The Peninsula, 1/2 실시간) — 카타르, 적대적 공중 공격 요격",
+    "en": "The Peninsula (2 Jan live) — Qatar intercepts hostile air attacks",
+    "ar": "ذا بينينسولا (تغطية مباشرة، 2 يناير) — قطر تعترض هجمات جوية معادية"
+   },
+   "what": {
+    "ko": "1/2 06:30(도하) 카타르 국방부가 적대적 공중 공격 요격을 발표, 06:45 내무부가 요격 성공·주거지역 인명·재산 피해 없음(예비 평가)을 발표. 07:10 카타르항공은 상황을 주시 중이라며 운항 여부 확인을 권고. 하마드 공항·영공 언급 없음.",
+    "en": "06:30 (Doha), 2 Jan: Qatar's Defense Ministry announced it was intercepting hostile air attacks; at 06:45 the Interior Ministry said interceptions succeeded with no casualties or material damage in residential areas (preliminary). At 07:10 Qatar Airways said it was monitoring and advised checking flight status. No mention of Hamad airport or airspace.",
+    "ar": "الساعة 06:30 (بتوقيت الدوحة) في 2 يناير: أعلنت وزارة الدفاع القطرية اعتراض هجمات جوية معادية، وفي 06:45 أعلنت وزارة الداخلية نجاح الاعتراض وعدم تسجيل إصابات أو أضرار مادية في المناطق السكنية (تقييم أولي). وفي 07:10 قالت الخطوط الجوية القطرية إنها تتابع الوضع ونصحت بالتحقق من حالة الرحلات. لا ذكر لمطار حمد أو الأجواء."
+   }
+  },
+  {
+   "n": 59,
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "url": "https://www.newspim.com/news/view/20270102000039",
+   "name": {
+    "ko": "뉴스핌 (1/2) — 미 국무부, 사우디·카타르 등 걸프 7개국 여행경보 4단계",
+    "en": "Newspim (2 Jan) — US raises 7 Gulf countries incl. Saudi Arabia and Qatar to Level 4",
+    "ar": "نيوسبيم (2 يناير) — الولايات المتحدة ترفع تحذير السفر إلى المستوى 4 لسبع دول خليجية منها السعودية وقطر"
+   },
+   "what": {
+    "ko": "1/2 10:36(한국) 게재: 미 국무부가 1/1(현지시간) 사우디·UAE·요르단·카타르·오만·쿠웨이트·바레인 여행경보를 3단계에서 최고 단계인 4단계(여행 금지)로 올렸다고 보도. 한국 외교부 조치 언급 없음.",
+    "en": "Published 10:36 (KST), 2 Jan: the US State Department on 1 Jan (local time) raised its advisories for Saudi Arabia, the UAE, Jordan, Qatar, Oman, Kuwait and Bahrain from Level 3 to the highest, Level 4 (Do Not Travel). No mention of Korean Foreign Ministry action.",
+    "ar": "نُشر الساعة 10:36 (بتوقيت كوريا) في 2 يناير: رفعت وزارة الخارجية الأمريكية في 1 يناير (بالتوقيت المحلي) تحذير السفر إلى السعودية والإمارات والأردن وقطر وعُمان والكويت والبحرين من المستوى 3 إلى المستوى الأعلى 4 (لا تسافر). لا ذكر لإجراء من وزارة الخارجية الكورية."
+   }
+  },
+  {
+   "n": 60,
+   "date": "2027-01-02",
+   "kind": "정부 발표",
+   "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
+   "name": {
+    "ko": "미 국무부 카타르 여행경보 (1/1 발령)",
+    "en": "US State Department Qatar Travel Advisory (issued 1 Jan)",
+    "ar": "تحذير السفر إلى قطر من وزارة الخارجية الأمريكية (صدر في 1 يناير)"
+   },
+   "what": {
+    "ko": "1/1 발령: 카타르 여행경보를 3단계에서 4단계(여행 금지)로 상향. 경보·결항·영공 폐쇄·여행 차질 가능성을 경고하고 공항·항공사 운영 상황 확인과 비상 출국 계획을 권고.",
+    "en": "Issued 1 Jan: Qatar raised from Level 3 to Level 4 (Do Not Travel). Warns of possible alerts, flight cancellations, airspace closures and travel disruption; advises monitoring airport and airline operations and having an emergency departure plan.",
+    "ar": "صدر في 1 يناير: رُفع تحذير السفر إلى قطر من المستوى 3 إلى المستوى 4 (لا تسافر). يحذّر من احتمال صدور تنبيهات وإلغاء رحلات وإغلاق الأجواء واضطراب السفر، وينصح بمتابعة عمليات المطارات وشركات الطيران ووضع خطة مغادرة طارئة."
+   }
+  },
+  {
+   "n": 61,
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "url": "https://www.paddleyourownkanoo.com/2027/01/02/us-state-department-issues-do-not-travel-warning-for-dubai-and-other-middle-east-destinations-but-not-israel/",
+   "name": {
+    "ko": "Paddle Your Own Kanoo (1/2) — 미 국무부, 사우디·카타르 등 여행 금지 경보",
+    "en": "Paddle Your Own Kanoo (2 Jan) — US issues Do Not Travel for Saudi Arabia, Qatar and others",
+    "ar": "Paddle Your Own Kanoo (2 يناير) — الولايات المتحدة تصدر تحذير «لا تسافر» للسعودية وقطر ودول أخرى"
+   },
+   "what": {
+    "ko": "1/2 00:44 UTC 게재: 미 국무부가 사우디·카타르·바레인·쿠웨이트·UAE를 4단계(여행 금지)로 지정했다고 보도. 테러·무력 충돌 위험을 이유로 듦. 사우디·카타르 영공 폐쇄나 개별 결항 언급 없음.",
+    "en": "Published 00:44 UTC, 2 Jan: reports the US State Department placed Saudi Arabia, Qatar, Bahrain, Kuwait and the UAE at Level 4 (Do Not Travel), citing terrorism and armed-conflict risk. No mention of Saudi or Qatari airspace closures or specific cancellations.",
+    "ar": "نُشر الساعة 00:44 بالتوقيت العالمي في 2 يناير: أفاد بأن وزارة الخارجية الأمريكية صنّفت السعودية وقطر والبحرين والكويت والإمارات في المستوى 4 (لا تسافر)، بسبب مخاطر الإرهاب والنزاع المسلح. دون ذكر إغلاق الأجواء السعودية أو القطرية أو إلغاء رحلات بعينها."
+   }
   }
  ]
 }

@@ -1,7 +1,18 @@
 {
- "updated_at": "2027-01-02T09:55:00+03:00",
+ "updated_at": "2027-01-02T10:55:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>1/2(토) 사우디아, 도하 등 걸프 5개 노선 운항 중단</b>: 1/3 11시(사우디 시간)까지 (사우디아 발표, 사우디 공항 폐쇄 보도 없음)",
+    "en": "<b>Sat 2 Jan: Saudia suspends flights to Doha and 4 other Gulf cities</b>: until 11:00 Saudi time, 3 Jan (Saudia statement; no reported Saudi airport closure)",
+    "ar": "<b>السبت 2 يناير: الخطوط السعودية تعلّق رحلاتها إلى الدوحة و4 وجهات خليجية أخرى</b>: حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية، ولم يُبلَّغ عن إغلاق مطارات سعودية)"
+   },
+   "refs": [
+    62,
+    63
+   ]
+  },
   {
    "text": {
     "ko": "외교부 여행경보 <b>3단계 출국권고</b> (사우디 전역, 10/11~)",
@@ -33,13 +44,11 @@
   },
   {
    "html": {
-    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 리야드는 카타르항공 QR1171편이 11/28~1/1 매일, 사우디아 SV540편이 12/12~1/1 월·수·목·금·토 운항 기록이 있으나, QR1239편은 12/21~12/23·12/25·12/28 결항으로 표시됩니다. 담맘은 QR1151편은 1/1까지, QR1155편은 1/1까지 운항 기록이 있고, QR1157편은 12월 결항 표시 후 1/1 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
-    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 1 Jan, and Saudia SV540 on Mon, Wed, Thu, Fri and Sat from 12 Dec to 1 Jan, but QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec. From Dammam, QR1151 has records of operating up to 1 Jan and QR1155 up to 1 Jan, and QR1157, shown as cancelled in December, has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement).",
-    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV540 أيام الاثنين والأربعاء والخميس والجمعة والسبت من 12 ديسمبر إلى 1 يناير، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر. ومن الدمام، سُجّل تسيير الرحلة QR1151 حتى 1 يناير والرحلة QR1155 حتى 1 يناير، أما الرحلة QR1157 التي ظهرت ملغاة في ديسمبر فقد سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
+    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 사우디아는 도하 노선을 1/3 11시(사우디 시간)까지 중단했습니다(사우디아 발표). 리야드는 카타르항공 QR1171편이 11/28~1/1 매일 운항 기록이 있으나 QR1239편은 12/21~12/23·12/25·12/28 결항으로 표시됩니다. 담맘은 QR1151·QR1155편이 1/1까지, QR1157편은 12월 결항 표시 후 1/1 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
+    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> Saudia has suspended its Doha flights until 11:00 Saudi time on 3 Jan (Saudia statement). From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 1 Jan, but QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec. From Dammam, QR1151 and QR1155 have records of operating up to 1 Jan, and QR1157, shown as cancelled in December, has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement).",
+    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> علّقت الخطوط السعودية رحلاتها إلى الدوحة حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية). من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 1 يناير، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر. ومن الدمام، سُجّل تسيير الرحلتين QR1151 وQR1155 حتى 1 يناير، أما الرحلة QR1157 التي ظهرت ملغاة في ديسمبر فقد سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
    },
    "refs": [
-    17,
-    21,
     26,
     27,
     37,
@@ -47,14 +56,16 @@
     40,
     43,
     46,
-    47
+    47,
+    62,
+    63
    ]
   },
   {
    "html": {
-    "ko": "<span class='red'>아브하·타이프에서는 도하 직항을 이용할 수 없습니다.</span> 카타르항공이 운항을 중단했고 재개일은 미발표입니다(카타르항공 공지). 직항이 없거나 결항되면 국내선으로 제다를 거치거나 육로를 검토하세요. 육로로 도하까지 리야드는 약 574km·약 6.5시간, 담맘은 약 333km·약 3.4시간입니다(국경 대기 제외).",
-    "en": "<span class='red'>There are no direct flights to Doha from Abha or Taif.</span> Qatar Airways has suspended these routes and has not announced a resumption date (Qatar Airways notice). If there is no direct flight or yours is cancelled, consider a domestic flight via Jeddah or travelling by road. By road to Doha, Riyadh is about 574 km (about 6.5 hours) and Dammam about 333 km (about 3.4 hours), excluding border waiting.",
-    "ar": "<span class='red'>لا تتوفر رحلات مباشرة إلى الدوحة من أبها والطائف.</span> علّقت الخطوط الجوية القطرية رحلاتها ولم تعلن موعدًا للاستئناف (إشعار الخطوط الجوية القطرية). وإذا لم تتوفر رحلة مباشرة أو أُلغيت رحلتكم، فيُنصح بالنظر في التوجّه إلى جدة على متن رحلة داخلية أو السفر برًّا. وتبلغ المسافة البرية إلى الدوحة نحو 574 كم من الرياض (نحو 6.5 ساعات) ونحو 333 كم من الدمام (نحو 3.4 ساعات)، دون احتساب الانتظار عند الحدود."
+    "ko": "<span class='red'>아브하·타이프에서는 도하 직항을 이용할 수 없습니다.</span> 카타르항공이 운항을 중단했고 재개일은 미발표입니다(카타르항공 11/15 갱신 공지, 현재 페이지에서 내려감). 직항이 없거나 결항되면 국내선으로 제다를 거치거나 육로를 검토하세요. 육로로 도하까지 리야드는 약 574km·약 6.5시간, 담맘은 약 333km·약 3.4시간입니다(국경 대기 제외).",
+    "en": "<span class='red'>There are no direct flights to Doha from Abha or Taif.</span> Qatar Airways has suspended these routes and has not announced a resumption date (Qatar Airways notice updated 15 Nov, since removed from its page). If there is no direct flight or yours is cancelled, consider a domestic flight via Jeddah or travelling by road. By road to Doha, Riyadh is about 574 km (about 6.5 hours) and Dammam about 333 km (about 3.4 hours), excluding border waiting.",
+    "ar": "<span class='red'>لا تتوفر رحلات مباشرة إلى الدوحة من أبها والطائف.</span> علّقت الخطوط الجوية القطرية رحلاتها ولم تعلن موعدًا للاستئناف (إشعار الخطوط الجوية القطرية المُحدَّث في 15 نوفمبر، وقد أُزيل لاحقًا من الصفحة). وإذا لم تتوفر رحلة مباشرة أو أُلغيت رحلتكم، فيُنصح بالنظر في التوجّه إلى جدة على متن رحلة داخلية أو السفر برًّا. وتبلغ المسافة البرية إلى الدوحة نحو 574 كم من الرياض (نحو 6.5 ساعات) ونحو 333 كم من الدمام (نحو 3.4 ساعات)، دون احتساب الانتظار عند الحدود."
    },
    "refs": [
     5,
@@ -96,9 +107,9 @@
     "ar": "بعض الرحلات فقط"
    },
    "carriers": {
-    "ko": "카타르항공 (11/13부터 재개 공지) · 사우디아 · 플라이나스 미확인",
-    "en": "Qatar Airways (resumption from 13 Nov announced) · Saudia · flynas not confirmed",
-    "ar": "الخطوط الجوية القطرية (أُعلن الاستئناف اعتبارًا من 13 نوفمبر) · الخطوط السعودية · طيران ناس: غير مؤكد"
+    "ko": "카타르항공 (11/13부터 재개 공지) · 사우디아 1/3 11시까지 중단 · 플라이나스 미확인",
+    "en": "Qatar Airways (resumption from 13 Nov announced) · Saudia suspended until 11:00, 3 Jan · flynas not confirmed",
+    "ar": "الخطوط الجوية القطرية (أُعلن الاستئناف اعتبارًا من 13 نوفمبر) · الخطوط السعودية: معلّقة حتى 11:00 في 3 يناير · طيران ناس: غير مؤكد"
    },
    "times": {
     "ko": "QR1171 11:45 → 13:15 · SV540 12:40 → 14:00 (예정)",
@@ -118,12 +129,13 @@
     21,
     23,
     24,
-    32,
     37,
     38,
     39,
     43,
-    47
+    47,
+    62,
+    63
    ]
   },
   {
@@ -184,9 +196,9 @@
     "ar": "متاحة (بعدد رحلات أقل)"
    },
    "carriers": {
-    "ko": "카타르항공 하루 4회 (10/19 보도) · 사우디아 정기 시간표 미확인",
-    "en": "Qatar Airways 4 a day (19 Oct reports) · Saudia regular schedule not confirmed",
-    "ar": "الخطوط الجوية القطرية 4 رحلات يوميًا (تقارير 19 أكتوبر) · لم يتأكّد الجدول المنتظم للخطوط السعودية"
+    "ko": "카타르항공 하루 4회 (10/19 보도) · 사우디아 1/3 11시까지 중단",
+    "en": "Qatar Airways 4 a day (19 Oct reports) · Saudia suspended until 11:00, 3 Jan",
+    "ar": "الخطوط الجوية القطرية 4 رحلات يوميًا (تقارير 19 أكتوبر) · الخطوط السعودية: معلّقة حتى 11:00 في 3 يناير"
    },
    "times": {
     "ko": "QR1183 04:10 → 06:30 · QR1185 05:10 → 07:30 (예정)",
@@ -194,9 +206,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 사우디아는 1/3 11시(사우디 시간)까지 도하 노선 중단(사우디아 발표). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
+    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Saudia has suspended Doha flights until 11:00 Saudi time on 3 Jan (Saudia statement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وعلّقت الخطوط السعودية رحلاتها إلى الدوحة حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
    },
    "refs": [
     1,
@@ -208,7 +220,9 @@
     28,
     36,
     50,
-    51
+    51,
+    62,
+    63
    ]
   },
   {
@@ -294,9 +308,9 @@
     "ar": "غير متاحة"
    },
    "carriers": {
-    "ko": "카타르항공 운항 중단 (공식 공지)",
-    "en": "Qatar Airways suspended (official notice)",
-    "ar": "الخطوط الجوية القطرية: معلّقة (إشعار رسمي)"
+    "ko": "카타르항공 운항 중단 (11/15 갱신 공지)",
+    "en": "Qatar Airways suspended (notice updated 15 Nov)",
+    "ar": "الخطوط الجوية القطرية: معلّقة (إشعار مُحدَّث في 15 نوفمبر)"
    },
    "times": {
     "ko": "재개일 미발표",
@@ -396,7 +410,7 @@
     "ar": "الخطوط السعودية"
    },
    "status": [
-    "미정",
+    "결항",
     "–",
     "미정",
     "–",
@@ -411,7 +425,9 @@
    "refs": [
     17,
     21,
-    32
+    32,
+    62,
+    63
    ]
   },
   {
@@ -488,7 +504,7 @@
     "ar": "الخطوط السعودية"
    },
    "status": [
-    "미정",
+    "결항",
     "미정",
     "미정",
     "미정",
@@ -502,7 +518,9 @@
    ],
    "refs": [
     1,
-    16
+    16,
+    62,
+    63
    ]
   },
   {
@@ -687,9 +705,9 @@
     "ar": "الطائف"
    },
    "note": {
-    "ko": "10/31 재개 예정이었으나 운항 중단 유지(카타르항공 공지), 재개일 미발표",
-    "en": "Resumption was planned for 31 Oct, but flights remain suspended (Qatar Airways notice); no resumption date announced",
-    "ar": "كان الاستئناف مقررًا في 31 أكتوبر، لكن الرحلات لا تزال معلّقة (إشعار الخطوط الجوية القطرية)، ولم يُعلن موعد للاستئناف"
+    "ko": "10/31 재개 예정이었으나 운항 중단 유지(카타르항공 11/15 갱신 공지), 재개일 미발표",
+    "en": "Resumption was planned for 31 Oct, but flights remain suspended (Qatar Airways notice updated 15 Nov); no resumption date announced",
+    "ar": "كان الاستئناف مقررًا في 31 أكتوبر، لكن الرحلات لا تزال معلّقة (إشعار الخطوط الجوية القطرية المُحدَّث في 15 نوفمبر)، ولم يُعلن موعد للاستئناف"
    },
    "refs": [
     3,
@@ -1158,16 +1176,16 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 09:50경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 09:50, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 09:50 في 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 10:50경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 10:50, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 10:50 في 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
    "what": {
-    "ko": "사우디 노선 중 아브하·타이프만 일시 중단 유지(11/15 갱신, 재개일 미기재). 리야드 11/13·담맘 11/14 재개를 명시한 11/11 공지는 페이지에서 내려감. 1/1~1/2 이란 사태 관련 새 공지 없음",
-    "en": "Of Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov, no resumption date). The 11 Nov notice stating Riyadh resumes 13 Nov and Dammam 14 Nov has been removed from the page. No new notice on the 1–2 Jan Iran escalation",
-    "ar": "من بين الوجهات السعودية، يستمر التعليق المؤقت لأبها والطائف فقط (تحديث 15 نوفمبر، دون موعد للاستئناف). أُزيل من الصفحة إشعار 11 نوفمبر الذي نصّ على استئناف الرياض في 13 نوفمبر والدمام في 14 نوفمبر. لا إشعار جديد بشأن تصعيد إيران في 1 و2 يناير"
+    "ko": "지역 상황을 주시 중이라는 날짜 없는 '운영 업데이트' 공지 1건만 게시(국가·도시·중단 언급 없음). 1/2 09:50경까지 보이던 아브하·타이프 일시 중단 공지(11/15 갱신)는 페이지에서 내려갔으나 재개 발표는 없음",
+    "en": "Only one undated 'operational update' says the airline is monitoring the situation in the region (no countries, cities or suspensions named). The Abha and Taif temporary suspension notice (updated 15 Nov), visible until about 09:50 on 2 Jan, has been removed, but no resumption has been announced",
+    "ar": "لا يظهر سوى إشعار واحد غير مؤرّخ بعنوان «تحديث تشغيلي» يفيد بأن الشركة تتابع الوضع في المنطقة (دون ذكر دول أو مدن أو تعليق). وأُزيل إشعار التعليق المؤقت لأبها والطائف (تحديث 15 نوفمبر) الذي كان ظاهرًا حتى نحو الساعة 09:50 في 2 يناير، لكن لم يُعلن أي استئناف"
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html?CID=SMALL0678502232000000001105"
   },
@@ -1777,6 +1795,38 @@
     "ko": "1/2 00:44 UTC 게재: 미 국무부가 사우디·카타르·바레인·쿠웨이트·UAE를 4단계(여행 금지)로 지정했다고 보도. 테러·무력 충돌 위험을 이유로 듦. 사우디·카타르 영공 폐쇄나 개별 결항 언급 없음.",
     "en": "Published 00:44 UTC, 2 Jan: reports the US State Department placed Saudi Arabia, Qatar, Bahrain, Kuwait and the UAE at Level 4 (Do Not Travel), citing terrorism and armed-conflict risk. No mention of Saudi or Qatari airspace closures or specific cancellations.",
     "ar": "نُشر الساعة 00:44 بالتوقيت العالمي في 2 يناير: أفاد بأن وزارة الخارجية الأمريكية صنّفت السعودية وقطر والبحرين والكويت والإمارات في المستوى 4 (لا تسافر)، بسبب مخاطر الإرهاب والنزاع المسلح. دون ذكر إغلاق الأجواء السعودية أو القطرية أو إلغاء رحلات بعينها."
+   }
+  },
+  {
+   "n": 62,
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "url": "https://gulfnews.com/business/aviation/saudia-cancels-flights-to-dubai-abu-dhabi-and-three-other-gulf-destinations-1.500803148",
+   "name": {
+    "ko": "Gulf News (1/2) — 사우디아, 도하 등 걸프 5개 노선 운항 취소",
+    "en": "Gulf News (2 Jan) — Saudia cancels flights to Doha and four other Gulf destinations",
+    "ar": "غلف نيوز (2 يناير) — الخطوط السعودية تلغي رحلاتها إلى الدوحة وأربع وجهات خليجية أخرى"
+   },
+   "what": {
+    "ko": "1/2 10:40 갱신(시간대 미기재): 사우디아가 X 성명으로 쿠웨이트·아부다비·두바이·도하·바레인 출도착편 전부를 1/3(일) 08:00 GMT(사우디 시간 11:00)까지 취소했다고 보도. 해당 사우디 출발 도시·카타르항공·사우디 공항 언급 없음.",
+    "en": "Updated 10:40, 2 Jan (time zone not stated): Saudia said on X it cancelled all flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 08:00 GMT (11:00 Saudi time) on Sunday 3 Jan. No mention of which Saudi cities, Qatar Airways or Saudi airports.",
+    "ar": "حُدّث الساعة 10:40 في 2 يناير (دون ذكر المنطقة الزمنية): أعلنت الخطوط السعودية عبر منصة X إلغاء جميع رحلاتها من وإلى الكويت وأبوظبي ودبي والدوحة والبحرين حتى الساعة 08:00 بتوقيت غرينتش (11:00 بتوقيت السعودية) يوم الأحد 3 يناير. لا ذكر للمدن السعودية المعنية أو للخطوط الجوية القطرية أو للمطارات السعودية."
+   }
+  },
+  {
+   "n": 63,
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "url": "https://saudigazette.com.sa/article/667395/saudi-arabia/saudia-suspends-flights-to-five-gulf-destinations-amid-us-iran-military-escalation",
+   "name": {
+    "ko": "사우디가제트 (Saudi Gazette, 1/2) — 사우디아, 걸프 5개 노선 운항 중단",
+    "en": "Saudi Gazette (2 Jan) — Saudia suspends flights to five Gulf destinations",
+    "ar": "سعودي جازيت (2 يناير) — الخطوط السعودية تعلّق رحلاتها إلى خمس وجهات خليجية"
+   },
+   "what": {
+    "ko": "1/2 10:01 게재: 사우디아 공식 성명 인용, 쿠웨이트·아부다비·두바이·도하·바레인 출도착편을 1/3(일) 사우디 시간 11:00(08:00 GMT)까지 중단. 해당 승객에게 직접 연락하며 운항 여부 확인 권고. 사우디 공항·영공 폐쇄 언급 없음.",
+    "en": "Published 10:01, 2 Jan: citing an official Saudia statement, flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain are suspended until 11:00 Saudi time (08:00 GMT) on Sunday 3 Jan. Affected passengers will be contacted and should check flight status. No mention of Saudi airport or airspace closures.",
+    "ar": "نُشر الساعة 10:01 في 2 يناير: نقلًا عن بيان رسمي للخطوط السعودية، عُلّقت الرحلات من وإلى الكويت وأبوظبي ودبي والدوحة والبحرين حتى الساعة 11:00 بتوقيت السعودية (08:00 بتوقيت غرينتش) يوم الأحد 3 يناير، وسيُتواصل مع المسافرين المتأثرين مع دعوتهم إلى التحقق من حالة الرحلة. لا ذكر لإغلاق مطارات أو أجواء سعودية."
    }
   }
  ]

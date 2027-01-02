@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T05:50:00+03:00",
+ "updated_at": "2027-01-02T06:41:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
   {
@@ -63,18 +63,18 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>후티의 공격 위협이 계속되고 있습니다.</span> 12/26 리야드에서 요격된 미사일 파편으로 2명이 숨지고 24명이 다쳤습니다(사우디 민방위청 발표). 후티가 리야드 마즈둘 타워 대피를 경고했고, 12/31~1/1 리야드를 향한 미사일 2기·드론 1기가 요격됐습니다(연합군 발표, 피해 보도 없음). 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고했고, 12/29에는 제다 등 홍해 연안 7개 항구의 대피를 촉구했습니다(후티 측 경고). 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of Houthi attacks continues.</span> On 26 Dec debris from an intercepted missile killed 2 people and injured 24 in Riyadh (per Saudi Civil Defense). The Houthis urged evacuation of Riyadh's Al Majdoul Tower, and on 31 Dec–1 Jan two missiles and a drone heading for Riyadh were intercepted (per the coalition; no damage reported). The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe, and on 29 Dec urged the evacuation of seven Red Sea ports including Jeddah (Houthi warnings). Always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر الهجمات الحوثية قائمًا.</span> في 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين وإصابة 24 (وفق الدفاع المدني السعودي). ودعا الحوثيون إلى إخلاء برج المجدول في الرياض، وجرى في 31 ديسمبر و1 يناير اعتراض صاروخين ومسيّرة متجهة إلى الرياض (وفق التحالف، ولم يُبلَّغ عن أضرار). وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة، ودعوا في 29 ديسمبر إلى إخلاء سبعة موانئ على البحر الأحمر من بينها جدة (تحذيرات حوثية). ويُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 이란발 탄도미사일 5기가 리야드 남동쪽 알카르즈를 향하다 요격됐고(사우디 국방부 발표, 피해 보도 없음), 같은 날 카타르 국방부도 적대적 공중 공격을 요격 중이라고 밝혔습니다. 후티는 사우디 영공(메카·메디나 상공 제외)이 곧 안전하지 않을 것이라 경고했고(후티 측 경고), 12/26 리야드에서는 요격된 미사일 파편으로 2명이 숨졌습니다(사우디 민방위청 발표). 영공 폐쇄·결항이 생길 수 있으니(미 대사관 경고) 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
+    "en": "<span class='red'>The threat of attacks by Iran and the Houthis continues.</span> On 2 Jan five ballistic missiles launched from Iran toward Al-Kharj, southeast of Riyadh, were intercepted (per the Saudi Ministry of Defense; no damage reported), and the same day Qatar's Ministry of Defense said it was intercepting hostile air attacks. The Houthis have warned that Saudi airspace (except over Makkah and Madinah) will soon be unsafe (Houthi warning), and on 26 Dec debris from an intercepted missile killed 2 people in Riyadh (per Saudi Civil Defense). Airspace closures and cancellations may occur (per the US Embassy), so always check with the airline before departure that your flight will operate.",
+    "ar": "<span class='red'>لا يزال خطر هجمات إيران والحوثيين قائمًا.</span> في 2 يناير جرى اعتراض خمسة صواريخ باليستية أُطلقت من إيران نحو محافظة الخرج جنوب شرقي الرياض (وفق وزارة الدفاع السعودية، ولم يُبلَّغ عن أضرار)، وفي اليوم نفسه أعلنت وزارة الدفاع القطرية أنها تعترض هجمات جوية معادية. وحذّر الحوثيون من أن الأجواء السعودية (باستثناء أجواء مكة المكرمة والمدينة المنورة) ستصبح قريبًا غير آمنة (تحذير حوثي)، وفي 26 ديسمبر أسفرت شظايا صاروخ تم اعتراضه في الرياض عن مقتل شخصين (وفق الدفاع المدني السعودي). وقد تُغلق الأجواء أو تُلغى رحلات (وفق السفارة الأمريكية)، لذا يُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
    },
    "refs": [
     29,
+    30,
     49,
     50,
-    53,
     56,
     57,
-    59
+    58
    ]
   }
  ],
@@ -164,7 +164,7 @@
     42,
     46,
     47,
-    58
+    55
    ]
   },
   {
@@ -307,8 +307,8 @@
    },
    "refs": [
     23,
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -1155,16 +1155,16 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 04:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 04:40, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 04:40 في 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 06:50경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 06:50, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 06:50 في 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
    "what": {
-    "ko": "사우디 노선 중 아브하·타이프만 일시 중단 유지(11/15 갱신, 재개일 미기재). 리야드 11/13, 담맘 11/14 재개를 명시한 직전 11/11 공지는 현재 페이지에서 내려감",
-    "en": "Of Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov, no resumption date). The earlier 11 Nov notice stating Riyadh resumes 13 Nov and Dammam 14 Nov has been removed from the current page",
-    "ar": "من بين الوجهات السعودية، يستمر التعليق المؤقت لأبها والطائف فقط (تحديث 15 نوفمبر، دون موعد للاستئناف). أُزيل من الصفحة الحالية الإشعار السابق الصادر في 11 نوفمبر الذي نصّ على استئناف الرياض في 13 نوفمبر والدمام في 14 نوفمبر"
+    "ko": "사우디 노선 중 아브하·타이프만 일시 중단 유지(11/15 갱신, 재개일 미기재). 리야드 11/13·담맘 11/14 재개를 명시한 11/11 공지는 페이지에서 내려감. 1/1~1/2 이란 사태 관련 새 공지 없음",
+    "en": "Of Saudi routes, only Abha and Taif remain temporarily suspended (updated 15 Nov, no resumption date). The 11 Nov notice stating Riyadh resumes 13 Nov and Dammam 14 Nov has been removed from the page. No new notice on the 1–2 Jan Iran escalation",
+    "ar": "من بين الوجهات السعودية، يستمر التعليق المؤقت لأبها والطائف فقط (تحديث 15 نوفمبر، دون موعد للاستئناف). أُزيل من الصفحة إشعار 11 نوفمبر الذي نصّ على استئناف الرياض في 13 نوفمبر والدمام في 14 نوفمبر. لا إشعار جديد بشأن تصعيد إيران في 1 و2 يناير"
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html?CID=SMALL0678502232000000001105"
   },
@@ -1635,22 +1635,6 @@
   {
    "n": 53,
    "name": {
-    "ko": "로이터 (Reuters, Yahoo 게재, 12/29) — 후티, 홍해 연안 사우디 7개 항구 대피 촉구·에너지 시설 공격 주장",
-    "en": "Reuters (via Yahoo, 29 Dec) — Houthis urge evacuation of seven Saudi Red Sea ports, claim energy attacks",
-    "ar": "رويترز (عبر Yahoo، 29 ديسمبر) — الحوثيون يدعون إلى إخلاء سبعة موانئ سعودية على البحر الأحمر ويزعمون مهاجمة منشآت طاقة"
-   },
-   "date": "2026-12-29",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/29 23:39 UTC 게재: 후티가 제다·킹압둘라항·얀부·킹파흐드산업항·라비그·지잔·네옴 등 홍해 연안 7개 항구의 대피를 촉구하고 해운사에 운항 취소를 요구. 나즈란·지잔 지역 에너지 시설과 얀부 동쪽 아람코 펌프장 공격도 주장(후티 측 주장). 사우디의 즉각적인 확인 없음. 공항 언급 없음.",
-    "en": "Published 29 Dec 23:39 UTC: the Houthis urged evacuation of seven Red Sea ports (Jeddah, King Abdullah Port, Yanbu, King Fahd Industrial Port, Rabigh, Jazan, NEOM) and told shipping firms to cancel voyages. They also claimed attacks on energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu (Houthi claims). No immediate Saudi confirmation. No airport mentioned.",
-    "ar": "نُشر في 29 ديسمبر 23:39 بتوقيت UTC: دعا الحوثيون إلى إخلاء سبعة موانئ على البحر الأحمر (جدة، وميناء الملك عبدالله، وينبع، وميناء الملك فهد الصناعي، ورابغ، وجازان، ونيوم) وطالبوا شركات الشحن بإلغاء رحلاتها. وزعموا أيضًا مهاجمة منشآت طاقة في نجران وجازان ومحطة ضخ تابعة لأرامكو شرق ينبع (مزاعم حوثية). لم يصدر تأكيد سعودي فوري. لم يُذكر أي مطار."
-   },
-   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-attacked-energy-facilities-233925557.html"
-  },
-  {
-   "n": 54,
-   "name": {
     "ko": "알자지라 (Al Jazeera, 12/30) — 후티, 사우디 에너지 시설·아브하 공항 공격 주장",
     "en": "Al Jazeera (30 Dec) — Houthis claim attacks on Saudi energy sites and Abha airport",
     "ar": "الجزيرة (30 ديسمبر) — الحوثيون يزعمون مهاجمة منشآت طاقة سعودية ومطار أبها"
@@ -1665,7 +1649,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
   },
   {
-   "n": 55,
+   "n": 54,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
     "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
@@ -1681,39 +1665,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   },
   {
-   "n": 56,
-   "name": {
-    "ko": "로이터 (Reuters, Devdiscourse 게재, 12/31) — 후티, 리야드 마즈둘 타워 대피 경고·탄도미사일 요격",
-    "en": "Reuters (via Devdiscourse, 31 Dec) — Houthis warn Riyadh's Al Majdoul Tower; ballistic missile intercepted",
-    "ar": "رويترز (عبر Devdiscourse، 31 ديسمبر) — الحوثيون يحذّرون برج المجدول في الرياض واعتراض صاروخ باليستي"
-   },
-   "date": "2026-12-31",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/31 08:06(IST) 게재: 후티가 리야드 킹파흐드로의 54층 마즈둘 타워를 표적이라며 대피를 촉구. 연합군은 리야드 지역을 향한 후티 탄도미사일을 파괴했다고 발표. 당국이 위험 경보 후 약 10분 뒤 해제. 즉각적인 피해·사상자 보도 없음. 공항 언급 없음.",
-    "en": "Published 08:06 IST, 31 Dec: the Houthis urged evacuation of the 54-storey Al Majdoul Tower on King Fahd Road, Riyadh, calling it a target. The coalition said it destroyed a Houthi ballistic missile launched toward the Riyadh region. Authorities lifted a danger alert about 10 minutes later. No immediate reports of damage or casualties. No mention of airports.",
-    "ar": "نُشر الساعة 08:06 بتوقيت الهند في 31 ديسمبر: دعا الحوثيون إلى إخلاء برج المجدول المؤلف من 54 طابقًا على طريق الملك فهد في الرياض معتبرين إياه هدفًا. وأعلن التحالف تدمير صاروخ باليستي حوثي أُطلق نحو منطقة الرياض. ورفعت السلطات تنبيه الخطر بعد نحو 10 دقائق. لا تقارير فورية عن أضرار أو إصابات. لا ذكر للمطارات."
-   },
-   "url": "https://www.devdiscourse.com/article/international/4027292-yemens-houthis-threaten-riyadh-commercial-tower-as-saudi-arabia-intercepts-missile"
-  },
-  {
-   "n": 57,
-   "name": {
-    "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티 타워 위협 후 리야드 폭발음",
-    "en": "Middle East Eye (30 Dec) — Explosion heard in Riyadh after Houthi tower threat",
-    "ar": "ميدل إيست آي (30 ديسمبر) — سماع انفجار في الرياض بعد تهديد حوثي لبرج تجاري"
-   },
-   "date": "2026-12-30",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/30 23:43 GMT 게재: AFP 인용, 후티가 리야드 마즈둘 타워를 표적이라며 대피를 촉구한 뒤 리야드에서 폭발음. 사우디 당국은 '적대적 공중 위협' 경보로 실내에 머물고 창문에서 떨어지라고 안내. 피해·사상자·공항 언급 없음.",
-    "en": "Published 23:43 GMT, 30 Dec: citing AFP, an explosion was heard in Riyadh after the Houthis called Al Majdoul Tower a target and urged its evacuation. Saudi authorities issued a 'hostile aerial threat' alert telling people to stay indoors away from windows. No mention of damage, casualties or airports.",
-    "ar": "نُشر الساعة 23:43 بتوقيت غرينتش في 30 ديسمبر: نقلًا عن فرانس برس، سُمع انفجار في الرياض بعد أن اعتبر الحوثيون برج المجدول هدفًا ودعوا إلى إخلائه. وأصدرت السلطات السعودية تنبيهًا من 'تهديد جوي معادٍ' يدعو إلى البقاء في الداخل بعيدًا عن النوافذ. لا ذكر لأضرار أو إصابات أو مطارات."
-   },
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
-  },
-  {
-   "n": 58,
+   "n": 55,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1729,20 +1681,52 @@
    "url": "https://www.flightradar24.com/data/flights/qr1157"
   },
   {
-   "n": 59,
+   "n": 56,
    "name": {
-    "ko": "걸프뉴스 (Gulf News, 1/1) — 연합군, 후티 순항미사일·드론 2기·폭발물 보트 요격",
-    "en": "Gulf News (1 Jan) — Coalition intercepts Houthi cruise missile, 2 drones and explosive boat",
-    "ar": "غلف نيوز (1 يناير) — التحالف يعترض صاروخ كروز حوثيًا ومسيّرتين وزورقًا مفخخًا"
+    "ko": "로이터 (Reuters, Khaleej Times 게재, 1/2) — 사우디, 이란발 탄도미사일 5기 요격",
+    "en": "Reuters (via Khaleej Times, 2 Jan) — Saudi Arabia intercepts 5 ballistic missiles from Iran",
+    "ar": "رويترز (عبر خليج تايمز، 2 يناير) — السعودية تعترض 5 صواريخ باليستية من إيران"
    },
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "kind": "언론 보도",
    "what": {
-    "ko": "1/1 04:08 갱신: 연합군 대변인 투르키 알말리키가 1/1(금) 새벽 X 게시로 리야드 지역을 향한 후티 순항미사일, 리야드·서부를 향한 드론 2기, 홍해 남부 폭발물 보트를 요격·파괴했다고 발표. 사상자·피해 즉각 보고 없음. 공항 언급 없음.",
-    "en": "Updated 04:08, 1 Jan: coalition spokesman Turki al-Maliki posted on X early Fri 1 Jan that a Houthi cruise missile toward the Riyadh region, two drones toward Riyadh and the west, and an explosive boat in the southern Red Sea were intercepted or destroyed. No immediate report of casualties or damage. No mention of airports.",
-    "ar": "حُدّث الساعة 04:08 في 1 يناير: أعلن المتحدث باسم التحالف تركي المالكي عبر X فجر الجمعة 1 يناير اعتراض أو تدمير صاروخ كروز حوثي نحو منطقة الرياض، ومسيّرتين نحو الرياض والغرب، وزورق مفخخ في جنوب البحر الأحمر. لم يُبلَّغ فورًا عن إصابات أو أضرار. لا ذكر للمطارات."
+    "ko": "1/2 게재: 사우디 국방부가 이란에서 알카르즈주(리야드 남동쪽)를 향해 발사된 탄도미사일 5기를 요격·파괴했다고 발표. 알카르즈에 두 차례 위험 경보 후 해제. 피해·사상자·공항 언급 없음. 전날(1/1) 미국·이스라엘이 이란을 공격했다고 보도.",
+    "en": "Published 2 Jan: the Saudi Ministry of Defense said it intercepted and destroyed five ballistic missiles launched from Iran toward Al-Kharj governorate (southeast of Riyadh). Two danger alerts in Al-Kharj, later lifted. No mention of damage, casualties or airports. Reports the US and Israel struck Iran the previous day (1 Jan).",
+    "ar": "نُشر في 2 يناير: أعلنت وزارة الدفاع السعودية اعتراض وتدمير خمسة صواريخ باليستية أُطلقت من إيران نحو محافظة الخرج (جنوب شرقي الرياض). صدر تنبيهان بالخطر في الخرج ثم رُفعا. لا ذكر لأضرار أو إصابات أو مطارات. ويفيد بأن الولايات المتحدة وإسرائيل ضربتا إيران في اليوم السابق (1 يناير)."
    },
-   "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130"
+   "url": "https://www.khaleejtimes.com/world/mena/saudi-arabia-intercepts-iran-missiles-january-2-2027-iran-israel-us"
+  },
+  {
+   "n": 57,
+   "name": {
+    "ko": "쿠웨이트타임스 (Kuwait Times, 1/2) — 사우디, 이란발 미사일 5기 요격",
+    "en": "Kuwait Times (2 Jan) — Saudi Arabia intercepts five missiles launched from Iran",
+    "ar": "كويت تايمز (2 يناير) — السعودية تعترض خمسة صواريخ أُطلقت من إيران"
+   },
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "1/2 05:59 게재: 사우디 국방부가 이란에서 알카르즈주를 향해 발사된 탄도미사일 5기를 요격·파괴했다고 발표. 피해·사상자·영공·공항 언급 없음.",
+    "en": "Published 05:59, 2 Jan: the Saudi Ministry of Defense said it intercepted and destroyed five ballistic missiles launched from Iran toward Al-Kharj governorate. No mention of damage, casualties, airspace or airports.",
+    "ar": "نُشر الساعة 05:59 في 2 يناير: أعلنت وزارة الدفاع السعودية اعتراض وتدمير خمسة صواريخ باليستية أُطلقت من إيران نحو محافظة الخرج. لا ذكر لأضرار أو إصابات أو للأجواء أو المطارات."
+   },
+   "url": "https://kuwaittimes.com/article/56542/world/saudi-arabia-intercepts-five-missiles-launched-from-iran/"
+  },
+  {
+   "n": 58,
+   "name": {
+    "ko": "미들이스트아이 (Middle East Eye, 1/2) — 카타르 국방부, 적대적 공중 공격 요격 중",
+    "en": "Middle East Eye (2 Jan) — Qatar's Defense Ministry intercepting hostile air attacks",
+    "ar": "ميدل إيست آي (2 يناير) — وزارة الدفاع القطرية تعترض هجمات جوية معادية"
+   },
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "1/2 02:59 GMT 게재: 카타르 국방부가 보안 위협 경고를 낸 뒤 방공망이 '적대적 공중 공격'을 요격 중이라고 발표. 영공·하마드 공항·카타르항공 언급 없음.",
+    "en": "Published 02:59 GMT, 2 Jan: after issuing a public security warning, Qatar's Defense Ministry said its air defenses were 'intercepting hostile air attacks'. No mention of airspace, Hamad airport or Qatar Airways.",
+    "ar": "نُشر الساعة 02:59 بتوقيت غرينتش في 2 يناير: بعد إصدار تحذير أمني عام، أعلنت وزارة الدفاع القطرية أن دفاعاتها الجوية 'تعترض هجمات جوية معادية'. لا ذكر للأجواء أو مطار حمد أو الخطوط الجوية القطرية."
+   },
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-bahrain-uae-issue-security-warnings-emirates-suspends-check"
   }
  ]
 }

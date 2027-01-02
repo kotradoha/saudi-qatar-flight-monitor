@@ -1,7 +1,18 @@
 {
- "updated_at": "2027-01-02T11:45:00+03:00",
+ "updated_at": "2027-01-02T12:50:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
+  {
+   "text": {
+    "ko": "<b>1/2(토) 리야드 미국대사관 드론 피격</b>: 화재 발생, 사상자 미확인 (AP·AFP 보도, 사우디 발표 없음, 공항 영향 보도 없음)",
+    "en": "<b>Sat 2 Jan: drones hit US Embassy in Riyadh</b>: fire; casualties unconfirmed (AP, AFP; no Saudi statement; no airport impact reported)",
+    "ar": "<b>السبت 2 يناير: مسيّرات تصيب السفارة الأمريكية في الرياض</b>: حريق، ولم يتضح وقوع إصابات (أسوشيتد برس وفرانس برس، دون بيان سعودي، ولم يُبلَّغ عن تأثر المطارات)"
+   },
+   "refs": [
+    59,
+    60
+   ]
+  },
   {
    "text": {
     "ko": "<b>1/2(토) 사우디아, 도하 등 걸프 5개 노선 운항 중단</b>: 1/3 11시(사우디 시간)까지 (사우디아 발표, 사우디 공항 폐쇄 보도 없음)",
@@ -9,8 +20,8 @@
     "ar": "<b>السبت 2 يناير: الخطوط السعودية تعلّق رحلاتها إلى الدوحة و4 وجهات خليجية أخرى</b>: حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية، ولم يُبلَّغ عن إغلاق مطارات سعودية)"
    },
    "refs": [
-    57,
-    58
+    54,
+    55
    ]
   },
   {
@@ -39,7 +50,7 @@
     28,
     30,
     36,
-    42
+    41
    ]
   },
   {
@@ -54,11 +65,11 @@
     37,
     39,
     40,
-    43,
+    42,
+    45,
     46,
-    47,
-    57,
-    58
+    54,
+    55
    ]
   },
   {
@@ -74,20 +85,21 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 이란발 탄도미사일 5기, 이어 2기가 리야드 남동쪽 알카르즈를 향하다 요격됐습니다(사우디 국방부 발표, 피해 보도 없음). 카타르에서는 드론 1기가 와디 아바 살릴 물류지역의 한 시설을 타격해 재산 피해가 났으나 사상자는 없었습니다(카타르 내무부 발표, 발사 주체 미발표). 미 국무부는 1/1 사우디·카타르 여행경보를 최고 단계(여행 금지)로 올렸습니다. 도하 하마드공항은 지연 중입니다(카타르항공 공지). 영공 폐쇄·결항이 생길 수 있으니 출발 전 항공사에 운항 여부를 꼭 확인하세요.",
-    "en": "<span class='red'>The threat of attacks by Iran and the Houthis continues.</span> On 2 Jan five and then two ballistic missiles launched from Iran toward Al-Kharj, southeast of Riyadh, were intercepted (per the Saudi Ministry of Defense; no damage reported). In Qatar a drone struck a facility in the Wadi Aba Saleel logistics area, causing material damage but no casualties (per Qatar's Interior Ministry; origin not stated). On 1 Jan the US State Department raised Saudi Arabia and Qatar to its highest advisory level (Do Not Travel). Hamad International Airport in Doha is experiencing delays (per Qatar Airways). Airspace closures and cancellations may occur, so always check with the airline before departure that your flight will operate.",
-    "ar": "<span class='red'>لا يزال خطر هجمات إيران والحوثيين قائمًا.</span> في 2 يناير جرى اعتراض خمسة صواريخ باليستية ثم صاروخين آخرين، أُطلقت جميعها من إيران نحو محافظة الخرج جنوب شرقي الرياض (وفق وزارة الدفاع السعودية، ولم يُبلَّغ عن أضرار). وأصابت طائرة مسيّرة منشأة في منطقة وادي أبا صليل اللوجستية في قطر، ما أسفر عن أضرار مادية دون إصابات (وفق وزارة الداخلية القطرية، دون تحديد مصدرها). وفي 1 يناير رفعت وزارة الخارجية الأمريكية تحذير السفر إلى السعودية وقطر إلى أعلى مستوى (لا تسافر). ويشهد مطار حمد الدولي في الدوحة تأخيرات (وفق الخطوط الجوية القطرية). وقد تُغلق الأجواء أو تُلغى رحلات، لذا يُرجى التأكد لدى شركة الطيران قبل المغادرة من تسيير الرحلة."
+    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 리야드 미국대사관이 드론에 맞아 불이 났습니다(AP·AFP 보도, 사상자 미확인, 사우디 발표 없음). 같은 날 알카르즈를 향한 이란발 탄도미사일 5기, 이어 2기가 요격됐습니다(사우디 국방부 발표, 피해 보도 없음). 카타르에서는 드론이 와디 아바 살릴의 한 시설을 타격했습니다(카타르 내무부, 사상자 없음, 발사 주체 미발표). 미 국무부는 1/1 사우디·카타르 여행경보를 최고 단계(여행 금지)로 올렸습니다. 출발 전 항공사에 운항 여부를 확인하고, 경보가 나오면 가까운 안전한 곳으로 피하세요(사우디 민방위청).",
+    "en": "<span class='red'>Threats of attacks by Iran and the Houthis continue.</span> On 2 Jan, drones hit the US Embassy in Riyadh, starting a fire (AP, AFP; casualties unconfirmed; no Saudi statement). The same day, five and then two ballistic missiles from Iran heading for Al-Kharj were intercepted (Saudi Ministry of Defense; no damage reported). In Qatar, a drone hit a facility in Wadi Aba Saleel (Qatar Ministry of Interior; no casualties; origin not stated). On 1 Jan the US State Department raised its Saudi Arabia and Qatar advisories to the highest level (Do Not Travel). Check with your airline before departure, and move to the nearest safe place when an alert sounds (Saudi Civil Defence).",
+    "ar": "<span class='red'>تهديدات الهجمات من إيران والحوثيين مستمرة.</span> في 2 يناير أصابت مسيّرات السفارة الأمريكية في الرياض واندلع حريق (أسوشيتد برس وفرانس برس، ولم يتضح وقوع إصابات، ودون بيان سعودي). وفي اليوم نفسه اعتُرضت خمسة صواريخ باليستية ثم صاروخان، أُطلقت جميعها من إيران باتجاه الخرج (وزارة الدفاع السعودية، ولم يُبلَّغ عن أضرار). وفي قطر أصابت مسيّرة منشأة في وادي أبا صليل (وزارة الداخلية القطرية، دون إصابات ودون تحديد مصدرها). ورفعت وزارة الخارجية الأمريكية في 1 يناير تحذير السفر للسعودية وقطر إلى أعلى مستوى (عدم السفر). تأكد من شركة الطيران قبل المغادرة، وتوجه إلى أقرب مكان آمن عند صدور الإنذار (الدفاع المدني السعودي)."
    },
    "refs": [
-    23,
     29,
+    50,
+    51,
+    52,
     53,
-    54,
-    55,
     56,
+    57,
+    58,
     59,
-    60,
-    61
+    60
    ]
   }
  ],
@@ -131,10 +143,10 @@
     37,
     38,
     39,
-    43,
-    47,
-    57,
-    58
+    42,
+    46,
+    54,
+    55
    ]
   },
   {
@@ -161,9 +173,9 @@
     "ar": "QR1151 المغادرة 10:50 أو 11:40 (تختلف المواقع) · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1155는 1/1까지 매일, QR1151은 1/1까지 운항 기록. QR1157은 12월 여러 날짜 결항 표시 후 1/1 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 동부 지역을 향한 공격은 계속됨(12/23 연합군 미사일 요격 발표).",
-    "en": "QR1155 has records of operating every day up to 1 Jan, and QR1151 up to 1 Jan. QR1157 was shown as cancelled on several dates in December and has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). Attacks aimed at the Eastern Province continue (the coalition announced a missile interception on 23 Dec).",
-    "ar": "سُجّل تسيير الرحلة QR1155 يوميًا حتى 1 يناير، والرحلة QR1151 حتى 1 يناير. وظهرت الرحلة QR1157 ملغاة في عدة أيام من ديسمبر، ثم سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وتتواصل الهجمات الموجّهة نحو المنطقة الشرقية (أعلن التحالف اعتراض صاروخ في 23 ديسمبر)."
+    "ko": "QR1155는 1/1까지 매일, QR1151은 1/1까지 운항 기록. QR1157은 12월 여러 날짜 결항 표시 후 1/1 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 1/2 담맘·알코바르에 위험 경보가 나왔다가 해제됨(민방위청).",
+    "en": "QR1155 has records of operating every day up to 1 Jan, and QR1151 up to 1 Jan. QR1157 was shown as cancelled on several dates in December and has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). On 2 Jan a danger alert was issued for Dammam and Al Khobar and later lifted (Civil Defence).",
+    "ar": "سُجّل تسيير الرحلة QR1155 يوميًا حتى 1 يناير، والرحلة QR1151 حتى 1 يناير. وظهرت الرحلة QR1157 ملغاة في عدة أيام من ديسمبر، ثم سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وفي 2 يناير صدر إنذار بالخطر في الدمام والخبر ثم رُفع (الدفاع المدني)."
    },
    "refs": [
     8,
@@ -175,10 +187,10 @@
     31,
     33,
     40,
-    41,
+    44,
     45,
-    46,
-    52
+    49,
+    56
    ]
   },
   {
@@ -205,9 +217,9 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 사우디아는 1/3 11시(사우디 시간)까지 도하 노선 중단(사우디아 발표). 12/27 제다 변전소 변압기가 후티 공격을 받음(연합군 발표, 피해 규모 미발표). 공항 영향 보도 없음.",
-    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Saudia has suspended Doha flights until 11:00 Saudi time on 3 Jan (Saudia statement). On 27 Dec a transformer at a Jeddah power station was attacked by the Houthis (per the coalition; extent of damage not announced). No reported airport impact.",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وعلّقت الخطوط السعودية رحلاتها إلى الدوحة حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية). وفي 27 ديسمبر تعرّض محوّل في محطة كهرباء بجدة لهجوم حوثي (وفق التحالف، ولم يُعلَن حجم الأضرار). ولم يُبلَّغ عن أي تأثير على المطار."
+    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 사우디아는 1/3 11시(사우디 시간)까지 도하 노선 중단(사우디아 발표).",
+    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Saudia has suspended Doha flights until 11:00 Saudi time on 3 Jan (Saudia statement).",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وعلّقت الخطوط السعودية رحلاتها إلى الدوحة حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية)."
    },
    "refs": [
     1,
@@ -218,10 +230,8 @@
     23,
     28,
     36,
-    48,
-    49,
-    57,
-    58
+    54,
+    55
    ]
   },
   {
@@ -256,7 +266,7 @@
     22,
     23,
     30,
-    42
+    41
    ]
   },
   {
@@ -290,7 +300,7 @@
    "refs": [
     20,
     23,
-    44
+    43
    ]
   },
   {
@@ -323,8 +333,8 @@
    },
    "refs": [
     23,
-    50,
-    51
+    47,
+    48
    ]
   },
   {
@@ -425,8 +435,8 @@
     17,
     21,
     32,
-    57,
-    58
+    54,
+    55
    ]
   },
   {
@@ -518,8 +528,8 @@
    "refs": [
     1,
     16,
-    57,
-    58
+    54,
+    55
    ]
   },
   {
@@ -551,7 +561,7 @@
     22,
     23,
     30,
-    42
+    41
    ]
   },
   {
@@ -615,7 +625,7 @@
    "refs": [
     20,
     23,
-    44
+    43
    ]
   },
   {
@@ -1175,9 +1185,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 11:45경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 11:45, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو الساعة 11:45 في 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 12:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 12:40, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 12:40، 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
@@ -1462,22 +1472,6 @@
   },
   {
    "n": 41,
-   "date": "2026-12-24",
-   "kind": "언론 보도",
-   "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
-   "name": {
-    "ko": "사우디가제트 (Saudi Gazette, 12/24 05:02 게재) — 연합군, 후티 탄도미사일 1기·드론 4기 요격",
-    "en": "Saudi Gazette (published 05:02, 24 Dec) — Coalition intercepts Houthi ballistic missile and four drones",
-    "ar": "سعودي جازيت (Saudi Gazette، نُشر 05:02، 24 ديسمبر) — التحالف يعترض صاروخًا باليستيًا حوثيًا وأربع مسيّرات"
-   },
-   "what": {
-    "ko": "연합군 대변인 투르키 알말리키가 수요일(12/23) 저녁, 동부 지역을 향한 후티 탄도미사일 1기와 리야드 지역을 향한 드론 4기를 요격했다고 발표. 떨어진 파편으로 인한 부상자는 없다고 보도. 공항 언급 없음.",
-    "en": "Coalition spokesman Turki Al-Malki announced on Wednesday evening (23 Dec) the interception of a Houthi ballistic missile aimed at the Eastern Province and four drones aimed at the Riyadh region. Reports that falling debris caused no injuries. No airport mentioned.",
-    "ar": "أعلن المتحدث باسم التحالف تركي المالكي مساء الأربعاء (23 ديسمبر) اعتراض صاروخ باليستي حوثي أُطلق باتجاه المنطقة الشرقية وأربع مسيّرات باتجاه منطقة الرياض. وأفادت بأن الشظايا المتساقطة لم تُسفر عن إصابات. لم يُذكر أي مطار."
-   }
-  },
-  {
-   "n": 42,
    "name": {
     "ko": "Flightradar24 (QR1175)",
     "en": "Flightradar24 (QR1175)",
@@ -1493,7 +1487,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1175"
   },
   {
-   "n": 43,
+   "n": 42,
    "name": {
     "ko": "Aviability (QR1171)",
     "en": "Aviability (QR1171)",
@@ -1509,7 +1503,7 @@
    "url": "https://aviability.com/en/flight/qr1171-qatar-airways/ruh-doh"
   },
   {
-   "n": 44,
+   "n": 43,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1525,7 +1519,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 45,
+   "n": 44,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1541,7 +1535,7 @@
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
   {
-   "n": 46,
+   "n": 45,
    "date": "2027-01-01",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh",
@@ -1557,7 +1551,7 @@
    }
   },
   {
-   "n": 47,
+   "n": 46,
    "name": {
     "ko": "Trip.com (QR1239)",
     "en": "Trip.com (QR1239)",
@@ -1573,39 +1567,7 @@
    "url": "https://www.trip.com/flights/status-qr1239/"
   },
   {
-   "n": 48,
-   "name": {
-    "ko": "아샤르크 알아우사트 (Asharq Al-Awsat, 12/27) — 연합군, 후티의 제다 변전소 변압기 공격 발표",
-    "en": "Asharq Al-Awsat (27 Dec) — Coalition: Houthis attack power transformer at Jeddah transmission station",
-    "ar": "الشرق الأوسط (27 ديسمبر) — التحالف: الحوثيون يهاجمون محوّلًا كهربائيًا في محطة نقل بجدة"
-   },
-   "date": "2026-12-27",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/27 게재: 연합군 대변인 투르키 알말리키가 제다 송전 변전소의 변압기 1기가 후티의 공격을 받았다고 발표. 피해 규모·사상자·정전·공항 언급 없음. 같은 날 서부를 향한 드론 2기 요격도 발표.",
-    "en": "Published 27 Dec: coalition spokesman Turki Al-Malki said a transformer at an electricity transmission station in Jeddah was attacked by the Houthis. No mention of extent of damage, casualties, outages or airports. He also announced the interception of 2 drones toward the west that day.",
-    "ar": "نُشر في 27 ديسمبر: أعلن المتحدث باسم التحالف تركي المالكي أن أحد المحوّلات في محطة لنقل الكهرباء في جدة تعرّض لهجوم حوثي، دون ذكر حجم الأضرار أو إصابات أو انقطاع للكهرباء أو المطارات. وأعلن في اليوم نفسه اعتراض مسيّرتين باتجاه الغرب."
-   },
-   "url": "https://english.aawsat.com/gulf/5357415-coalition-houthi-militia-attacks-power-transformer-electricity-transmission-station"
-  },
-  {
-   "n": 49,
-   "name": {
-    "ko": "Gulf News (12/27) — 제다 변전소 후티 공격, 사우디 단호한 대응 경고",
-    "en": "Gulf News (27 Dec) — Saudi Arabia vows firm response after Houthi attack on Jeddah power station",
-    "ar": "غلف نيوز (27 ديسمبر) — السعودية تتوعد برد حازم بعد هجوم حوثي على محطة كهرباء في جدة"
-   },
-   "date": "2026-12-27",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "12/27 갱신: 연합군 대변인 투르키 알말리키 발표 인용, 제다 송전 변전소의 변압기 1기가 후티의 공격을 받음. 피해 규모·사상자·정전·공항 언급 없음.",
-    "en": "Updated 27 Dec: citing coalition spokesman Turki Al-Maliki, one transformer at an electricity transmission station in Jeddah was attacked by the Houthis. No mention of extent of damage, casualties, outages or airports.",
-    "ar": "حُدّث في 27 ديسمبر: نقلًا عن المتحدث باسم التحالف تركي المالكي، تعرّض أحد المحوّلات في محطة لنقل الكهرباء في جدة لهجوم حوثي. لم يُذكر حجم الأضرار أو إصابات أو انقطاع للكهرباء أو المطارات."
-   },
-   "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487"
-  },
-  {
-   "n": 50,
+   "n": 47,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/30) — 후티, 사우디 에너지 시설·아브하 공항 공격 주장",
     "en": "Al Jazeera (30 Dec) — Houthis claim attacks on Saudi energy sites and Abha airport",
@@ -1621,7 +1583,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
   },
   {
-   "n": 51,
+   "n": 48,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
     "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
@@ -1637,7 +1599,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   },
   {
-   "n": 52,
+   "n": 49,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1653,7 +1615,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1157"
   },
   {
-   "n": 53,
+   "n": 50,
    "name": {
     "ko": "로이터 (Reuters, Khaleej Times 게재, 1/2) — 사우디, 이란발 탄도미사일 5기 요격",
     "en": "Reuters (via Khaleej Times, 2 Jan) — Saudi Arabia intercepts 5 ballistic missiles from Iran",
@@ -1669,7 +1631,7 @@
    "url": "https://www.khaleejtimes.com/world/mena/saudi-arabia-intercepts-iran-missiles-january-2-2027-iran-israel-us"
   },
   {
-   "n": 54,
+   "n": 51,
    "name": {
     "ko": "쿠웨이트타임스 (Kuwait Times, 1/2) — 사우디, 이란발 미사일 5기 요격",
     "en": "Kuwait Times (2 Jan) — Saudi Arabia intercepts five missiles launched from Iran",
@@ -1685,7 +1647,7 @@
    "url": "https://kuwaittimes.com/article/56542/world/saudi-arabia-intercepts-five-missiles-launched-from-iran/"
   },
   {
-   "n": 55,
+   "n": 52,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://www.newspim.com/news/view/20270102000039",
@@ -1701,7 +1663,7 @@
    }
   },
   {
-   "n": 56,
+   "n": 53,
    "date": "2027-01-02",
    "kind": "정부 발표",
    "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
@@ -1717,7 +1679,7 @@
    }
   },
   {
-   "n": 57,
+   "n": 54,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/business/aviation/saudia-cancels-flights-to-dubai-abu-dhabi-and-three-other-gulf-destinations-1.500803148",
@@ -1733,7 +1695,7 @@
    }
   },
   {
-   "n": 58,
+   "n": 55,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://saudigazette.com.sa/article/667395/saudi-arabia/saudia-suspends-flights-to-five-gulf-destinations-amid-us-iran-military-escalation",
@@ -1749,7 +1711,7 @@
    }
   },
   {
-   "n": 59,
+   "n": 56,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 1/2) — 사우디, 알카르즈 상공 미사일 2기 추가 요격",
     "en": "Middle East Eye (2 Jan) — Saudi Arabia intercepts two more missiles over Al-Kharj",
@@ -1765,7 +1727,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-two-missiles-intercepted-over-al-kharj"
   },
   {
-   "n": 60,
+   "n": 57,
    "name": {
     "ko": "리포트 (Report.az, 1/2) — 카타르·오만 시설 피해, 사우디 미사일 2기 추가 요격",
     "en": "Report.az (2 Jan) — Oman and Qatar report damage to facilities as Saudi Arabia intercepts two more missiles",
@@ -1781,7 +1743,7 @@
    "url": "https://report.az/en/other-countries/oman-and-qatar-report-damage-to-facilities-as-saudi-arabia-intercepts-two-more-missiles"
   },
   {
-   "n": 61,
+   "n": 58,
    "name": {
     "ko": "사브크 (Sabq, 1/2) — 카타르 내무부, 와디 아바 살릴 시설 드론 피격·부상자 없음",
     "en": "Sabq (2 Jan) — Qatar Interior Ministry: drone targets facility in Wadi Aba Al-Saleel, no injuries",
@@ -1795,6 +1757,38 @@
     "ar": "نُشر في 10:05 (بتوقيت الرياض) في 2 يناير: أعلنت وزارة الداخلية القطرية أن طائرة مسيّرة أصابت منشأة في منطقة وادي أبا صليل اللوجستية، ما أسفر عن أضرار مادية دون إصابات. ودعت السكان إلى البقاء في منازلهم إلا للضرورة وتجنّب الشظايا أو الأجسام المجهولة والإبلاغ عنها على الرقم 999. لا ذكر للمطارات."
    },
    "url": "https://sabq.org/en/article/qatar-interior-ministry-drone-targets-facility-in-wadi-aba-al-saleel-no-injuries"
+  },
+  {
+   "n": 59,
+   "kind": "언론 보도",
+   "date": "2027-01-02",
+   "url": "https://www.business-standard.com/world-news/us-embassy-in-riyadh-hit-at-least-twice-building-catches-fire-officials-127010200345_1.html",
+   "name": {
+    "ko": "AP 통신 (Business Standard 게재, 1/2) — 리야드 미국대사관 피격",
+    "en": "AP (via Business Standard, 2 Jan) — US Embassy in Riyadh hit",
+    "ar": "أسوشيتد برس (عبر Business Standard، 2 يناير) — إصابة السفارة الأمريكية في الرياض"
+   },
+   "what": {
+    "ko": "1/2 14:44(인도 시간) 게재: 미국 관리 2명(익명)을 인용해 리야드 미국대사관이 최소 두 차례 맞았고 건물에 불이 났다고 보도. 공격 수단·주체·피격 시각 미기재, 사상자는 즉시 확인되지 않음. 공항 언급 없음.",
+    "en": "Published 2 Jan, 14:44 (India time): citing two US officials (anonymous), the US Embassy in Riyadh was hit at least twice and the building was on fire. Weapon, attacker and time of strike not given; casualties not immediately clear. No mention of airports.",
+    "ar": "نُشر في 2 يناير الساعة 14:44 (بتوقيت الهند): نقلاً عن مسؤولَين أمريكيَّين (دون ذكر اسميهما)، أُصيبت السفارة الأمريكية في الرياض مرتين على الأقل واشتعلت النار في المبنى. لم تُذكر وسيلة الهجوم ولا الجهة المنفذة ولا توقيته، ولم يتضح فوراً وقوع إصابات. لا ذكر للمطارات."
+   }
+  },
+  {
+   "n": 60,
+   "kind": "언론 보도",
+   "date": "2027-01-02",
+   "url": "https://www.siasat.com/us-embassy-in-riyadh-hit-fire-reported-as-saudi-arabia-issues-alert-3612170/",
+   "name": {
+    "ko": "시아사트 (Siasat, 1/2) — AFP, 리야드 미국대사관 드론 피격",
+    "en": "Siasat (2 Jan) — AFP: drones hit US Embassy in Riyadh",
+    "ar": "سياسات (2 يناير) — فرانس برس: مسيّرات تصيب السفارة الأمريكية في الرياض"
+   },
+   "what": {
+    "ko": "1/2 09:08 UTC 게재: 서방 외교관을 인용한 AFP 보도로 드론이 리야드 미국대사관을 세 차례 타격, 화재·연기 발생. 사상자 소식 없음. 사우디 조기경보 플랫폼이 리야드에 위험 경보를 내고 민방위청이 가까운 안전한 곳으로 피하고 창문·옥상을 피하라고 당부. 공항 차질 보도 없음.",
+    "en": "Published 2 Jan, 09:08 UTC: AFP, citing Western diplomats, reported drones struck the US Embassy in Riyadh three times, with fire and smoke. No word on casualties. Saudi Arabia's early warning platform issued a danger alert for Riyadh; Civil Defence urged people to move to the nearest safe place and avoid windows and rooftops. No airport disruption reported.",
+    "ar": "نُشر في 2 يناير الساعة 09:08 بالتوقيت العالمي: نقلت فرانس برس عن دبلوماسيين غربيين أن مسيّرات أصابت السفارة الأمريكية في الرياض ثلاث مرات، مع اندلاع حريق وتصاعد الدخان. لا أنباء عن إصابات. أطلقت المنصة الوطنية للإنذار المبكر تنبيهاً بالخطر في الرياض، ودعا الدفاع المدني إلى التوجه لأقرب مكان آمن وتجنب النوافذ والأسطح. لم تُذكر اضطرابات في المطارات."
+   }
   }
  ]
 }

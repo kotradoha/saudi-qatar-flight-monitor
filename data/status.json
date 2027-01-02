@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T15:36:00+03:00",
+ "updated_at": "2027-01-02T16:36:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
   {
@@ -9,8 +9,8 @@
     "ar": "<b>السبت 2 يناير: سقوط شظايا صواريخ معترضة جنوب الرياض</b>: 12 قتيلاً و13 جريحاً وأضرار في منشآت مدنية (الدفاع المدني السعودي، ولم يُبلَّغ عن تأثر المطارات)"
    },
    "refs": [
-    58,
-    59
+    57,
+    58
    ]
   },
   {
@@ -20,19 +20,20 @@
     "ar": "<b>السبت 2 يناير: مسيّرات من إيران تصيب السفارة الأمريكية في الرياض</b>: حريق صغير وأضرار طفيفة دون إصابات (وزارة الدفاع السعودية، ولم يُبلَّغ عن تأثر المطارات)"
    },
    "refs": [
-    55,
-    60
+    54,
+    59
    ]
   },
   {
    "text": {
-    "ko": "<b>1/2(토) 사우디아, 도하 등 걸프 5개 노선 운항 중단</b>: 1/3 11시(사우디 시간)까지 (사우디아 발표, 사우디 공항 폐쇄 보도 없음)",
-    "en": "<b>Sat 2 Jan: Saudia suspends flights to Doha and 4 other Gulf cities</b>: until 11:00 Saudi time, 3 Jan (Saudia statement; no reported Saudi airport closure)",
-    "ar": "<b>السبت 2 يناير: الخطوط السعودية تعلّق رحلاتها إلى الدوحة و4 وجهات خليجية أخرى</b>: حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية، ولم يُبلَّغ عن إغلاق مطارات سعودية)"
+    "ko": "<b>1/2(토) 카타르항공·사우디아 도하행 중단</b>: 카타르항공 1/2 남은 도하행 결항(예외에 사우디 없음), 사우디아 1/3 11시까지 (항공사 발표, 사우디 공항 폐쇄 보도 없음)",
+    "en": "<b>Sat 2 Jan: Qatar Airways and Saudia halt flights to Doha</b>: Qatar Airways cancels remaining flights to Doha on 2 Jan (Saudi Arabia not among exceptions); Saudia until 11:00, 3 Jan (airline statements; no reported Saudi airport closure)",
+    "ar": "<b>السبت 2 يناير: الخطوط الجوية القطرية والخطوط السعودية توقفان الرحلات إلى الدوحة</b>: القطرية تلغي رحلاتها المتبقية إلى الدوحة في 2 يناير (ولا تشمل الاستثناءات السعودية)، والسعودية حتى الساعة 11:00 في 3 يناير (بيانات شركتي الطيران، ولم يُبلَّغ عن إغلاق مطارات سعودية)"
    },
    "refs": [
-    52,
-    53
+    22,
+    51,
+    52
    ]
   },
   {
@@ -49,38 +50,38 @@
  "key_points": [
   {
    "html": {
-    "ko": "<span class='grn'>도하행은 제다·메디나가 가장 안정적입니다.</span> 제다 QR1185·QR1183편과 메디나 QR1175편은 11/24~1/1 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 제다 노선은 하루 7회에서 4회로 줄었습니다(10/19 보도).",
-    "en": "<span class='grn'>Jeddah and Madinah are the most stable options for Doha.</span> Flights QR1185 and QR1183 from Jeddah and QR1175 from Madinah have records of operating every day from 24 Nov to 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The Jeddah route has been cut from seven to four flights a day (19 Oct reports).",
-    "ar": "<span class='grn'>جدة والمدينة المنورة هما الخياران الأكثر استقرارًا للسفر إلى الدوحة.</span> سُجّل تسيير الرحلتين QR1185 وQR1183 من جدة والرحلة QR1175 من المدينة المنورة يوميًا من 24 نوفمبر إلى 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وخُفّضت رحلات خط جدة من سبع إلى أربع رحلات يوميًا (تقارير 19 أكتوبر)."
+    "ko": "<span class='red'>1/2 남은 시간에는 카타르항공·사우디아 도하행 직항이 없습니다.</span> 카타르항공은 1/2 남은 도하행 전편을 결항했고 1/3 일정은 추후 발표합니다(카타르항공 공지). 사우디아는 1/3 11시(사우디 시간)까지 중단했습니다(사우디아 발표). 평소에는 제다·메디나가 가장 안정적이며, QR1185·QR1183·QR1175편은 11/24~1/1 매일 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
+    "en": "<span class='red'>For the rest of 2 Jan there are no Qatar Airways or Saudia direct flights to Doha.</span> Qatar Airways has cancelled all remaining flights to Doha on 2 Jan and will publish its 3 Jan schedule later (Qatar Airways notice). Saudia has suspended flights until 11:00 Saudi time on 3 Jan (Saudia statement). Normally Jeddah and Madinah are the most stable: QR1185, QR1183 and QR1175 have records of operating every day from 24 Nov to 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement).",
+    "ar": "<span class='red'>لا توجد رحلات مباشرة للخطوط الجوية القطرية أو الخطوط السعودية إلى الدوحة في ما تبقّى من 2 يناير.</span> ألغت الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في 2 يناير، وستعلن جدول 3 يناير لاحقًا (إشعار الخطوط الجوية القطرية). وعلّقت الخطوط السعودية رحلاتها حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية). وفي الظروف المعتادة تكون جدة والمدينة المنورة الأكثر استقرارًا، إذ سُجّل تسيير الرحلات QR1185 وQR1183 وQR1175 يوميًا من 24 نوفمبر إلى 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
    },
    "refs": [
-    6,
-    14,
-    18,
+    13,
+    17,
+    21,
     22,
-    28,
-    30,
-    36,
-    41
+    27,
+    29,
+    35,
+    40,
+    51,
+    52
    ]
   },
   {
    "html": {
-    "ko": "<span class='amb'>리야드와 담맘은 일부 편만 운항합니다.</span> 사우디아는 도하 노선을 1/3 11시(사우디 시간)까지 중단했습니다(사우디아 발표). 리야드는 카타르항공 QR1171편이 11/28~1/1 매일 운항 기록이 있으나 QR1239편은 12/21~12/23·12/25·12/28 결항으로 표시됩니다. 담맘은 QR1151·QR1155편이 1/1까지, QR1157편은 12월 결항 표시 후 1/1 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
-    "en": "<span class='amb'>Only some flights from Riyadh and Dammam are operating.</span> Saudia has suspended its Doha flights until 11:00 Saudi time on 3 Jan (Saudia statement). From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 1 Jan, but QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec. From Dammam, QR1151 and QR1155 have records of operating up to 1 Jan, and QR1157, shown as cancelled in December, has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement).",
-    "ar": "<span class='amb'>لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> علّقت الخطوط السعودية رحلاتها إلى الدوحة حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية). من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 1 يناير، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر. ومن الدمام، سُجّل تسيير الرحلتين QR1151 وQR1155 حتى 1 يناير، أما الرحلة QR1157 التي ظهرت ملغاة في ديسمبر فقد سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
+    "ko": "<span class='amb'>리야드와 담맘은 평소에도 일부 편만 운항합니다.</span> 리야드는 카타르항공 QR1171편이 11/28~1/1 매일 운항 기록이 있으나 QR1239편은 12/21~12/23·12/25·12/28 결항으로 표시됩니다. 담맘은 QR1151·QR1155편이 1/1까지, QR1157편은 12월 결항 표시 후 1/1 운항 기록이 있습니다(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님).",
+    "en": "<span class='amb'>Even normally, only some flights from Riyadh and Dammam operate.</span> From Riyadh, Qatar Airways QR1171 has records of operating every day from 28 Nov to 1 Jan, but QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec. From Dammam, QR1151 and QR1155 have records of operating up to 1 Jan, and QR1157, shown as cancelled in December, has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement).",
+    "ar": "<span class='amb'>حتى في الظروف المعتادة، لا يُسيَّر من الرياض والدمام سوى بعض الرحلات.</span> من الرياض، سُجّل تسيير رحلة الخطوط الجوية القطرية QR1171 يوميًا من 28 نوفمبر إلى 1 يناير، لكن تظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر. ومن الدمام، سُجّل تسيير الرحلتين QR1151 وQR1155 حتى 1 يناير، أما الرحلة QR1157 التي ظهرت ملغاة في ديسمبر فقد سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا)."
    },
    "refs": [
+    25,
     26,
-    27,
-    37,
+    36,
+    38,
     39,
-    40,
-    42,
-    45,
-    46,
-    52,
-    53
+    41,
+    44,
+    45
    ]
   },
   {
@@ -91,7 +92,7 @@
    },
    "refs": [
     5,
-    23
+    22
    ]
   },
   {
@@ -101,15 +102,15 @@
     "ar": "<span class='red'>تهديدات الهجمات من إيران والحوثيين مستمرة.</span> في 2 يناير سقطت شظايا صواريخ باليستية إيرانية جرى اعتراضها جنوب الرياض، ما أسفر عن مقتل 12 وإصابة 13 (الدفاع المدني السعودي). وفي اليوم نفسه أصابت مسيّرتان من إيران السفارة الأمريكية في الرياض واندلع حريق (وزارة الدفاع السعودية، دون إصابات). وفي قطر أصابت مسيّرات السفارة الأمريكية في الدوحة ومنشأة أخرى (وزارة الداخلية القطرية، دون إصابات ودون تحديد مصدرها). ورفعت وزارة الخارجية الأمريكية في 1 يناير تحذير السفر للسعودية وقطر إلى أعلى مستوى (عدم السفر). تأكد من شركة الطيران قبل المغادرة، وتوجه إلى أقرب مكان آمن عند صدور الإنذار (الدفاع المدني السعودي)."
    },
    "refs": [
-    47,
+    46,
+    49,
     50,
-    51,
+    54,
     55,
     56,
     57,
     58,
-    59,
-    60
+    59
    ]
   }
  ],
@@ -123,9 +124,9 @@
    },
    "iata": "RUH",
    "verdict": {
-    "ko": "일부 편만 운항",
-    "en": "Some flights only",
-    "ar": "بعض الرحلات فقط"
+    "ko": "1/3 운항 미정",
+    "en": "3 Jan flights unconfirmed",
+    "ar": "رحلات 3 يناير غير مؤكدة"
    },
    "carriers": {
     "ko": "카타르항공 (11/13부터 재개 공지) · 사우디아 1/3 11시까지 중단 · 플라이나스 미확인",
@@ -138,25 +139,24 @@
     "ar": "QR1171 المغادرة 11:45 والوصول 13:15 · SV540 المغادرة 12:40 والوصول 14:00 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1171은 1/1까지 매일, SV540은 1/1까지 운항 기록. QR1239는 12/21~12/23·12/25·12/28 결항 표시, QR1173은 12/1 이후 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/25 부분 재개 발표(현재 운영 범위는 확인되지 않음). 후티는 이 공항을 ‘군사 목표’로 지칭(후티 측 주장).",
-    "en": "QR1171 has records of operating every day up to 1 Jan, and SV540 has records up to 1 Jan. QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec, and QR1173 has no operating records since 1 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct (current scope unconfirmed). The Houthis have called this airport a ‘military target’ (Houthi claim).",
-    "ar": "سُجّل تسيير الرحلة QR1171 يوميًا حتى 1 يناير والرحلة SV540 حتى 1 يناير. وتظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر، ولا توجد سجلات لتسيير الرحلة QR1173 منذ 1 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر (ولم يتأكّد نطاق التشغيل الحالي). ووصف الحوثيون هذا المطار بأنه ‘هدف عسكري’ (ادعاء حوثي)."
+    "ko": "QR1171은 1/1까지 매일, SV540은 1/1까지 운항 기록. QR1239는 12/21~12/23·12/25·12/28 결항 표시, QR1173은 12/1 이후 운항 기록 없음(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/25 부분 재개 발표(현재 운영 범위는 확인되지 않음). 카타르항공은 1/2 남은 도하행 전편 결항, 1/3 일정 미발표(카타르항공 공지).",
+    "en": "QR1171 has records of operating every day up to 1 Jan, and SV540 has records up to 1 Jan. QR1239 is shown as cancelled from 21 to 23 Dec and on 25 and 28 Dec, and QR1173 has no operating records since 1 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). The airport announced a partial reopening from 25 Oct (current scope unconfirmed). Qatar Airways has cancelled all remaining flights to Doha on 2 Jan; 3 Jan schedule not yet published (Qatar Airways notice).",
+    "ar": "سُجّل تسيير الرحلة QR1171 يوميًا حتى 1 يناير والرحلة SV540 حتى 1 يناير. وتظهر الرحلة QR1239 ملغاة من 21 إلى 23 ديسمبر وفي 25 و28 ديسمبر، ولا توجد سجلات لتسيير الرحلة QR1173 منذ 1 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وأعلن المطار إعادة فتح جزئية اعتبارًا من 25 أكتوبر (ولم يتأكّد نطاق التشغيل الحالي). وألغت الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في 2 يناير، ولم يُنشر جدول 3 يناير بعد (إشعار الخطوط الجوية القطرية)."
    },
    "refs": [
     10,
     11,
-    12,
-    17,
-    21,
+    16,
+    20,
+    22,
     23,
-    24,
+    36,
     37,
     38,
-    39,
-    42,
-    46,
-    52,
-    53
+    41,
+    45,
+    51,
+    52
    ]
   },
   {
@@ -168,9 +168,9 @@
    },
    "iata": "DMM",
    "verdict": {
-    "ko": "일부 편만 운항",
-    "en": "Some flights only",
-    "ar": "بعض الرحلات فقط"
+    "ko": "1/3 운항 미정",
+    "en": "3 Jan flights unconfirmed",
+    "ar": "رحلات 3 يناير غير مؤكدة"
    },
    "carriers": {
     "ko": "카타르항공 (11/14부터 재개 공지)",
@@ -183,28 +183,28 @@
     "ar": "QR1151 المغادرة 10:50 أو 11:40 (تختلف المواقع) · QR1155 المغادرة 19:00 والوصول 20:05 (حسب الجدول)"
    },
    "note": {
-    "ko": "QR1155는 1/1까지 매일, QR1151은 1/1까지 운항 기록. QR1157은 12월 여러 날짜 결항 표시 후 1/1 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 1/2 담맘·알코바르에 위험 경보가 나왔다가 해제됨(민방위청).",
-    "en": "QR1155 has records of operating every day up to 1 Jan, and QR1151 up to 1 Jan. QR1157 was shown as cancelled on several dates in December and has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). On 2 Jan a danger alert was issued for Dammam and Al Khobar and later lifted (Civil Defence).",
-    "ar": "سُجّل تسيير الرحلة QR1155 يوميًا حتى 1 يناير، والرحلة QR1151 حتى 1 يناير. وظهرت الرحلة QR1157 ملغاة في عدة أيام من ديسمبر، ثم سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وفي 2 يناير صدر إنذار بالخطر في الدمام والخبر ثم رُفع (الدفاع المدني)."
+    "ko": "QR1155는 1/1까지 매일, QR1151은 1/1까지 운항 기록. QR1157은 12월 여러 날짜 결항 표시 후 1/1 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 공항은 10/21 피격 후 10/22 운영 재개(GACA 발표). 1/2 담맘·알코바르에 위험 경보가 나왔다가 해제됨(민방위청). 카타르항공은 1/2 남은 도하행 전편 결항, 1/3 일정 미발표(카타르항공 공지).",
+    "en": "QR1155 has records of operating every day up to 1 Jan, and QR1151 up to 1 Jan. QR1157 was shown as cancelled on several dates in December and has a record of operating on 1 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). The airport resumed operations on 22 Oct after the 21 Oct attack (GACA statement). On 2 Jan a danger alert was issued for Dammam and Al Khobar and later lifted (Civil Defence). Qatar Airways has cancelled all remaining flights to Doha on 2 Jan; 3 Jan schedule not yet published (Qatar Airways notice).",
+    "ar": "سُجّل تسيير الرحلة QR1155 يوميًا حتى 1 يناير، والرحلة QR1151 حتى 1 يناير. وظهرت الرحلة QR1157 ملغاة في عدة أيام من ديسمبر، ثم سُجّل تسييرها في 1 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). واستأنف المطار عمله في 22 أكتوبر بعد هجوم 21 أكتوبر (بيان الهيئة العامة للطيران المدني GACA). وفي 2 يناير صدر إنذار بالخطر في الدمام والخبر ثم رُفع (الدفاع المدني). وألغت الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في 2 يناير، ولم يُنشر جدول 3 يناير بعد (إشعار الخطوط الجوية القطرية)."
    },
    "refs": [
     8,
     9,
-    23,
+    22,
+    24,
     25,
     26,
-    27,
-    31,
-    33,
-    40,
+    30,
+    32,
+    39,
+    43,
     44,
-    45,
-    49,
-    54
+    48,
+    53
    ]
   },
   {
-   "cls": "ok",
+   "cls": "part",
    "city": {
     "ko": "제다",
     "en": "Jeddah",
@@ -212,9 +212,9 @@
    },
    "iata": "JED",
    "verdict": {
-    "ko": "이용 가능 (감편)",
-    "en": "Available (fewer flights)",
-    "ar": "متاحة (بعدد رحلات أقل)"
+    "ko": "1/3 운항 미정",
+    "en": "3 Jan flights unconfirmed",
+    "ar": "رحلات 3 يناير غير مؤكدة"
    },
    "carriers": {
     "ko": "카타르항공 하루 4회 (10/19 보도) · 사우디아 1/3 11시까지 중단",
@@ -227,25 +227,25 @@
     "ar": "QR1183 المغادرة 04:10 والوصول 06:30 · QR1185 المغادرة 05:10 والوصول 07:30 (حسب الجدول)"
    },
    "note": {
-    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 사우디아는 1/3 11시(사우디 시간)까지 도하 노선 중단(사우디아 발표).",
-    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Saudia has suspended Doha flights until 11:00 Saudi time on 3 Jan (Saudia statement).",
-    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وعلّقت الخطوط السعودية رحلاتها إلى الدوحة حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية)."
+    "ko": "두 편 모두 11/24~1/1 매일, 사우디아 SV542는 12/20~12/23·12/27~12/30 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공은 1/2 남은 도하행 전편 결항, 1/3 일정 미발표(카타르항공 공지).",
+    "en": "Both flights have records of operating every day from 24 Nov to 1 Jan, and Saudia SV542 from 20 to 23 Dec and from 27 to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Qatar Airways has cancelled all remaining flights to Doha on 2 Jan; 3 Jan schedule not yet published (Qatar Airways notice).",
+    "ar": "سُجّل تسيير الرحلتين يوميًا من 24 نوفمبر إلى 1 يناير، ورحلة الخطوط السعودية SV542 من 20 إلى 23 ديسمبر ومن 27 إلى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وألغت الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في 2 يناير، ولم يُنشر جدول 3 يناير بعد (إشعار الخطوط الجوية القطرية)."
    },
    "refs": [
     1,
     6,
-    14,
-    16,
-    18,
-    23,
-    28,
-    36,
-    52,
-    53
+    13,
+    15,
+    17,
+    22,
+    27,
+    35,
+    51,
+    52
    ]
   },
   {
-   "cls": "ok",
+   "cls": "part",
    "city": {
     "ko": "메디나",
     "en": "Madinah",
@@ -253,9 +253,9 @@
    },
    "iata": "MED",
    "verdict": {
-    "ko": "이용 가능",
-    "en": "Flights available",
-    "ar": "الرحلات متاحة"
+    "ko": "1/3 운항 미정",
+    "en": "3 Jan flights unconfirmed",
+    "ar": "رحلات 3 يناير غير مؤكدة"
    },
    "carriers": {
     "ko": "카타르항공 매일 (QR1175)",
@@ -268,19 +268,19 @@
     "ar": "QR1175 المغادرة 04:50 والوصول 06:55 (حسب الجدول)"
    },
    "note": {
-    "ko": "11/24~1/2 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating every day from 24 Nov to 2 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 2 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "11/24~1/2 매일 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공은 1/2 남은 도하행 전편 결항, 1/3 일정 미발표(카타르항공 공지).",
+    "en": "Records of operating every day from 24 Nov to 2 Jan (according to flight-tracking sites, partly based on one site; not an official announcement). Qatar Airways has cancelled all remaining flights to Doha on 2 Jan; 3 Jan schedule not yet published (Qatar Airways notice).",
+    "ar": "سُجّل تسييرها يوميًا من 24 نوفمبر إلى 2 يناير (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وألغت الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في 2 يناير، ولم يُنشر جدول 3 يناير بعد (إشعار الخطوط الجوية القطرية)."
    },
    "refs": [
+    21,
     22,
-    23,
-    30,
-    41
+    29,
+    40
    ]
   },
   {
-   "cls": "ok",
+   "cls": "part",
    "city": {
     "ko": "하일",
     "en": "Hail",
@@ -288,9 +288,9 @@
    },
    "iata": "HAS",
    "verdict": {
-    "ko": "이용 가능 (주 3회)",
-    "en": "Flights available (3 a week)",
-    "ar": "الرحلات متاحة (3 رحلات أسبوعيًا)"
+    "ko": "1/2 결항",
+    "en": "Cancelled 2 Jan",
+    "ar": "ملغاة في 2 يناير"
    },
    "carriers": {
     "ko": "카타르항공 월·목·토",
@@ -303,14 +303,14 @@
     "ar": "QR1229 المغادرة 17:35 والوصول 19:25 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/28까지 매회 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Records of operating on every scheduled day up to 28 Dec (according to flight-tracking sites, some dates from only one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 28 ديسمبر (وفق مواقع تتبّع الرحلات، وبعض التواريخ وفق موقع واحد فقط، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/28까지 매회 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 1/2 편은 카타르항공의 남은 도하행 전편 결항에 해당, 다음 편(1/4) 운항 여부 미발표(카타르항공 공지).",
+    "en": "Records of operating on every scheduled day up to 28 Dec (according to flight-tracking sites, some dates from only one site; not an official announcement). The 2 Jan flight falls under Qatar Airways' cancellation of all remaining flights to Doha that day; the next flight (4 Jan) is unconfirmed (Qatar Airways notice).",
+    "ar": "سُجّل تسييرها في كل موعد مجدول حتى 28 ديسمبر (وفق مواقع تتبّع الرحلات، وبعض التواريخ وفق موقع واحد فقط، وليس إعلانًا رسميًا). وتدخل رحلة 2 يناير ضمن إلغاء الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في ذلك اليوم، ولم يُعلن بعد عن تسيير الرحلة التالية (4 يناير) (إشعار الخطوط الجوية القطرية)."
    },
    "refs": [
-    20,
-    23,
-    43
+    19,
+    22,
+    42
    ]
   },
   {
@@ -342,13 +342,13 @@
     "ar": "زعم الحوثيون مهاجمة مطار أبها في بيان ليل 29 ديسمبر ثم مجددًا في 30 ديسمبر (مزاعم حوثية، دون تأكيد سعودي). ولم يُبلَّغ عن أضرار أو تأثير على المطار."
    },
    "refs": [
-    23,
-    47,
-    48
+    22,
+    46,
+    47
    ]
   },
   {
-   "cls": "ok",
+   "cls": "part",
    "city": {
     "ko": "알울라",
     "en": "AlUla",
@@ -356,9 +356,9 @@
    },
    "iata": "ULH",
    "verdict": {
-    "ko": "이용 가능 (주 2~3회)",
-    "en": "Flights available (2–3 a week)",
-    "ar": "الرحلات متاحة (2–3 رحلات أسبوعيًا)"
+    "ko": "다음 편 미정",
+    "en": "Next flight unconfirmed",
+    "ar": "الرحلة التالية غير مؤكدة"
    },
    "carriers": {
     "ko": "카타르항공 금·일 (수요일 추가편 운항 기록)",
@@ -371,14 +371,14 @@
     "ar": "QR1203 المغادرة 11:30 والوصول 13:40 (حسب الجدول)"
    },
    "note": {
-    "ko": "12/30까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공의 운항 중단 공지 없음.",
-    "en": "Operating records up to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). No suspension notice from Qatar Airways.",
-    "ar": "سجلات تسيير حتى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). ولا يوجد إشعار تعليق من الخطوط الجوية القطرية."
+    "ko": "12/30까지 운항 기록(항공편 추적 사이트 기준, 일부 1곳 기준, 공식 발표 아님). 카타르항공은 1/2 남은 도하행 전편 결항, 1/3 일정 미발표(카타르항공 공지).",
+    "en": "Operating records up to 30 Dec (according to flight-tracking sites, partly based on one site; not an official announcement). Qatar Airways has cancelled all remaining flights to Doha on 2 Jan; 3 Jan schedule not yet published (Qatar Airways notice).",
+    "ar": "سجلات تسيير حتى 30 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وليس إعلانًا رسميًا). وألغت الخطوط الجوية القطرية جميع رحلاتها المتبقية إلى الدوحة في 2 يناير، ولم يُنشر جدول 3 يناير بعد (إشعار الخطوط الجوية القطرية)."
    },
    "refs": [
-    19,
-    23,
-    35
+    18,
+    22,
+    34
    ]
   }
  ],
@@ -397,7 +397,7 @@
    },
    "status": [
     "일부결항",
-    "일부결항",
+    "미정",
     "일부결항",
     "일부결항",
     "일부결항",
@@ -409,11 +409,11 @@
     "일부결항"
    ],
    "refs": [
+    22,
     23,
-    24,
+    36,
     37,
-    38,
-    39
+    38
    ]
   },
   {
@@ -442,11 +442,11 @@
     "–"
    ],
    "refs": [
-    17,
-    21,
-    32,
-    52,
-    53
+    16,
+    20,
+    31,
+    51,
+    52
    ]
   },
   {
@@ -493,7 +493,7 @@
    },
    "status": [
     "일부결항",
-    "일부결항",
+    "미정",
     "일부결항",
     "일부결항",
     "일부결항",
@@ -506,8 +506,9 @@
    ],
    "refs": [
     6,
-    14,
-    28
+    13,
+    22,
+    27
    ]
   },
   {
@@ -537,9 +538,9 @@
    ],
    "refs": [
     1,
-    16,
-    52,
-    53
+    15,
+    51,
+    52
    ]
   },
   {
@@ -555,8 +556,8 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "예정",
-    "예정",
+    "운항",
+    "미정",
     "예정",
     "예정",
     "예정",
@@ -568,10 +569,10 @@
     "예정"
    ],
    "refs": [
+    21,
     22,
-    23,
-    30,
-    41
+    29,
+    40
    ]
   },
   {
@@ -588,7 +589,7 @@
    },
    "status": [
     "일부결항",
-    "일부결항",
+    "미정",
     "일부결항",
     "일부결항",
     "일부결항",
@@ -600,11 +601,11 @@
     "일부결항"
    ],
    "refs": [
-    23,
+    22,
+    24,
     25,
-    26,
-    31,
-    40
+    30,
+    39
    ]
   },
   {
@@ -620,7 +621,7 @@
     "ar": "الخطوط الجوية القطرية"
    },
    "status": [
-    "예정",
+    "결항",
     "–",
     "예정",
     "–",
@@ -633,9 +634,9 @@
     "–"
    ],
    "refs": [
-    20,
-    23,
-    43
+    19,
+    22,
+    42
    ]
   },
   {
@@ -652,7 +653,7 @@
    },
    "status": [
     "–",
-    "예정",
+    "미정",
     "–",
     "–",
     "미정",
@@ -664,9 +665,9 @@
     "–"
    ],
    "refs": [
-    19,
-    23,
-    35
+    18,
+    22,
+    34
    ]
   },
   {
@@ -695,7 +696,7 @@
     "–"
    ],
    "refs": [
-    23
+    22
    ]
   }
  ],
@@ -712,9 +713,9 @@
     "ar": "كان الاستئناف الرسمي مقررًا في 25 أكتوبر (أُعلن في 1 سبتمبر). وسُجّل تسيير رحلات من 7 إلى 31 ديسمبر (وفق مواقع تتبّع الرحلات، وبعضها وفق موقع واحد، وبعض الأيام غير مؤكدة)، لكنها تختلف عن الجدول الرسمي (الأحد والجمعة)، فالاستئناف الرسمي غير مؤكد"
    },
    "refs": [
-    13,
-    15,
-    34
+    12,
+    14,
+    33
    ]
   },
   {
@@ -730,7 +731,7 @@
    },
    "refs": [
     3,
-    23
+    22
    ]
   },
   {
@@ -835,7 +836,7 @@
     "ar": "لا تشمل وقت الانتظار عند الحدود. جميع المنافذ الحدودية البرية تعمل (السفارة الأمريكية في السعودية، 16 ديسمبر)، لكن منفذ سلوى لم يُذكر بالاسم ولم يتأكّد وضعه"
    },
    "refs": [
-    29
+    28
    ]
   }
  ],
@@ -1003,22 +1004,6 @@
   {
    "n": 11,
    "name": {
-    "ko": "ANI 통신 (10/25)",
-    "en": "ANI (25 Oct)",
-    "ar": "وكالة ANI (25 أكتوبر)"
-   },
-   "date": "2026-10-25",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "사레아가 리야드 킹칼리드 공항·담맘 킹파흐드 국제공항·나즈란 공항·카미스 무샤이트 공군기지 등 공격을 주장하고, 리야드 킹칼리드 공항을 ‘군사 목표’로 지칭하며 항공사·근로자·여행객에게 이용하지 말라는 경고를 되풀이 (후티 측 주장, 10/24 22:17 UTC 게재)",
-    "en": "Saree claimed attacks on targets including King Khalid Airport in Riyadh, King Fahd International Airport in Dammam, Najran airport and Khamis Mushait air base, and, calling King Khalid Airport in Riyadh a “military target”, renewed his warning to airlines, workers and travellers not to use it (Houthi claim; published 22:17 UTC, 24 Oct)",
-    "ar": "ادّعى سريع مهاجمة أهداف منها مطار الملك خالد في الرياض، ومطار الملك فهد الدولي في الدمام، ومطار نجران، وقاعدة خميس مشيط الجوية، ووصف مطار الملك خالد في الرياض بأنه «هدف عسكري»، وجدّد تحذيره لشركات الطيران والعاملين والمسافرين من استخدامه (ادعاء حوثي؛ نُشر الساعة 22:17 بتوقيت UTC يوم 24 أكتوبر)"
-   },
-   "url": "https://aninews.in/news/world/middle-east/houthis-targeted-airports-refineries-across-saudi-arabia-military-spokesperson-yahya-saree-warns-airlines-against-resuming-operations20261025034726/"
-  },
-  {
-   "n": 12,
-   "name": {
     "ko": "주사우디 미국대사관 보안 경보 (10/25)",
     "en": "US Embassy in Saudi Arabia security alert (25 Oct)",
     "ar": "تنبيه أمني من السفارة الأمريكية في السعودية (25 أكتوبر)"
@@ -1033,7 +1018,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-october-25-2026/"
   },
   {
-   "n": 13,
+   "n": 12,
    "name": {
     "ko": "카타르항공 보도자료 (9/1)",
     "en": "Qatar Airways press release (1 Sep)",
@@ -1049,7 +1034,7 @@
    "url": "https://www.qatarairways.com/press-releases/en-WW/269934-qatar-airways-resumes-flights-to-qassim-taif-tabuk-and-yanbu-in-saudi-arabia/"
   },
   {
-   "n": 14,
+   "n": 13,
    "name": {
     "ko": "Aviability (QR1183)",
     "en": "Aviability (QR1183)",
@@ -1065,7 +1050,7 @@
    "url": "https://aviability.com/en/flight/qr1183-qatar-airways"
   },
   {
-   "n": 15,
+   "n": 14,
    "name": {
     "ko": "Aviability (QR1195)",
     "en": "Aviability (QR1195)",
@@ -1081,7 +1066,7 @@
    "url": "https://aviability.com/en/flight/qr1195-qatar-airways"
   },
   {
-   "n": 16,
+   "n": 15,
    "name": {
     "ko": "Aviability (SV542)",
     "en": "Aviability (SV542)",
@@ -1097,7 +1082,7 @@
    "url": "https://aviability.com/en/flight/sv542-saudia/jed-doh"
   },
   {
-   "n": 17,
+   "n": 16,
    "name": {
     "ko": "Aviability (SV540)",
     "en": "Aviability (SV540)",
@@ -1113,7 +1098,7 @@
    "url": "https://aviability.com/en/flight/sv540-saudia/ruh-doh"
   },
   {
-   "n": 18,
+   "n": 17,
    "name": {
     "ko": "Flightradar24 (QR1183)",
     "en": "Flightradar24 (QR1183)",
@@ -1129,7 +1114,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1183"
   },
   {
-   "n": 19,
+   "n": 18,
    "name": {
     "ko": "Aviability (QR1203)",
     "en": "Aviability (QR1203)",
@@ -1145,7 +1130,7 @@
    "url": "https://aviability.com/flight-number/flight-qr1203-qatar-airways"
   },
   {
-   "n": 20,
+   "n": 19,
    "name": {
     "ko": "Planefinder (QR1229)",
     "en": "Planefinder (QR1229)",
@@ -1161,7 +1146,7 @@
    "url": "https://planefinder.net/data/flight/QR1229/history/5-61397245"
   },
   {
-   "n": 21,
+   "n": 20,
    "name": {
     "ko": "Planefinder (SV540)",
     "en": "Planefinder (SV540)",
@@ -1177,7 +1162,7 @@
    "url": "https://planefinder.net/data/flight/SV540"
   },
   {
-   "n": 22,
+   "n": 21,
    "name": {
     "ko": "Aviability (QR1175)",
     "en": "Aviability (QR1175)",
@@ -1193,23 +1178,23 @@
    "url": "https://aviability.com/en/flight/qr1175-qatar-airways"
   },
   {
-   "n": 23,
+   "n": 22,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 14:40경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 14:40, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 14:40، 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 16:36경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 16:36, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 16:36، 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
    "what": {
-    "ko": "날짜 없는 '운영 업데이트' 1건: 도하 출발편 지연, 이라크 전 노선·쿠웨이트·바레인·다마스쿠스·암만·베이루트 결항. 사우디 도시는 언급 없음. 아브하·타이프 일시 중단 공지(11/15 갱신)는 1/2 페이지에서 내려갔으나 재개 발표는 없음",
-    "en": "One undated 'operational update': delays on flights from Doha; all Iraq destinations plus Kuwait, Bahrain, Damascus, Amman and Beirut cancelled. No Saudi cities mentioned. The Abha and Taif temporary suspension notice (updated 15 Nov) was removed from the page on 2 Jan, but no resumption has been announced",
-    "ar": "«تحديث تشغيلي» واحد غير مؤرّخ: تأخيرات في الرحلات المغادرة من الدوحة، وإلغاء جميع الوجهات في العراق إضافة إلى الكويت والبحرين ودمشق وعمّان وبيروت. لا ذكر لمدن سعودية. وأُزيل إشعار التعليق المؤقت لأبها والطائف (تحديث 15 نوفمبر) من الصفحة في 2 يناير، لكن لم يُعلن أي استئناف"
+    "ko": "날짜 없는 '운영 업데이트': 1/2 남은 도하행 전편 결항(런던 히스로·방콕·카사블랑카·카이로·이스탄불·파리 제외, QR108은 결항), 1/3 일정은 추후 발표. 사우디 도시는 따로 언급 없음. 아브하·타이프 중단 공지(11/15 갱신)는 페이지에서 내려갔으나 재개 발표 없음",
+    "en": "Undated 'operational update': all remaining flights to Doha on 2 Jan cancelled (except London Heathrow, Bangkok, Casablanca, Cairo, Istanbul and Paris; QR108 cancelled); 3 Jan schedule to be published later. No Saudi city named. The Abha and Taif suspension notice (updated 15 Nov) was removed from the page, but no resumption announced",
+    "ar": "«تحديث تشغيلي» غير مؤرّخ: إلغاء جميع الرحلات المتبقية إلى الدوحة في 2 يناير (باستثناء لندن هيثرو وبانكوك والدار البيضاء والقاهرة وإسطنبول وباريس، مع إلغاء QR108)، وسيُنشر جدول 3 يناير لاحقًا. لا ذكر لأي مدينة سعودية بالاسم. وأُزيل إشعار تعليق أبها والطائف (تحديث 15 نوفمبر) من الصفحة، لكن لم يُعلن أي استئناف"
    },
    "url": "https://www.qatarairways.com/en/travel-alerts.html?CID=SMALL0678502232000000001105"
   },
   {
-   "n": 24,
+   "n": 23,
    "name": {
     "ko": "Aviability (QR1173)",
     "en": "Aviability (QR1173)",
@@ -1225,7 +1210,7 @@
    "url": "https://aviability.com/en/flight/qr1173-qatar-airways/ruh-doh"
   },
   {
-   "n": 25,
+   "n": 24,
    "name": {
     "ko": "Trip.com (QR1151)",
     "en": "Trip.com (QR1151)",
@@ -1241,7 +1226,7 @@
    "url": "https://www.trip.com/flights/status-qr1151/"
   },
   {
-   "n": 26,
+   "n": 25,
    "name": {
     "ko": "Trip.com (QR1157)",
     "en": "Trip.com (QR1157)",
@@ -1257,7 +1242,7 @@
    "url": "https://www.trip.com/flights/status-qr1157/"
   },
   {
-   "n": 27,
+   "n": 26,
    "name": {
     "ko": "Aviability (QR1157)",
     "en": "Aviability (QR1157)",
@@ -1273,7 +1258,7 @@
    "url": "https://aviability.com/en/flight/qr1157-qatar-airways"
   },
   {
-   "n": 28,
+   "n": 27,
    "date": "2027-01-01",
    "kind": "항공편 추적",
    "url": "https://aviability.com/flight-number/flight-qr1185-qatar-airways",
@@ -1289,7 +1274,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 28,
    "name": {
     "ko": "주사우디 미국대사관 보안 경보 (12/16)",
     "en": "US Mission to Saudi Arabia security alert (16 Dec)",
@@ -1305,7 +1290,7 @@
    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-16-2026/"
   },
   {
-   "n": 30,
+   "n": 29,
    "name": {
     "ko": "Planefinder (QR1175)",
     "en": "Planefinder (QR1175)",
@@ -1321,7 +1306,7 @@
    "url": "https://planefinder.net/data/flight/QR1175"
   },
   {
-   "n": 31,
+   "n": 30,
    "date": "2026-12-31",
    "kind": "항공편 추적",
    "url": "https://planefinder.net/data/flight/QR1155",
@@ -1337,7 +1322,7 @@
    }
   },
   {
-   "n": 32,
+   "n": 31,
    "name": {
     "ko": "Flightradar24 (SV540)",
     "en": "Flightradar24 (SV540)",
@@ -1353,7 +1338,7 @@
    "url": "https://www.flightradar24.com/data/flights/sv540"
   },
   {
-   "n": 33,
+   "n": 32,
    "name": {
     "ko": "Flightradar24 (QR1155)",
     "en": "Flightradar24 (QR1155)",
@@ -1369,7 +1354,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1155"
   },
   {
-   "n": 34,
+   "n": 33,
    "name": {
     "ko": "Flightradar24 (QR1195)",
     "en": "Flightradar24 (QR1195)",
@@ -1385,7 +1370,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1195"
   },
   {
-   "n": 35,
+   "n": 34,
    "name": {
     "ko": "Flightradar24 (QR1203)",
     "en": "Flightradar24 (QR1203)",
@@ -1401,7 +1386,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1203"
   },
   {
-   "n": 36,
+   "n": 35,
    "name": {
     "ko": "Flightradar24 (QR1185)",
     "en": "Flightradar24 (QR1185)",
@@ -1417,7 +1402,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1185"
   },
   {
-   "n": 37,
+   "n": 36,
    "name": {
     "ko": "Planefinder (QR1171)",
     "en": "Planefinder (QR1171)",
@@ -1433,7 +1418,7 @@
    "url": "https://planefinder.net/data/flight/QR1171"
   },
   {
-   "n": 38,
+   "n": 37,
    "name": {
     "ko": "Flightradar24 (QR1171)",
     "en": "Flightradar24 (QR1171)",
@@ -1449,7 +1434,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1171"
   },
   {
-   "n": 39,
+   "n": 38,
    "name": {
     "ko": "Aviability (QR1239)",
     "en": "Aviability (QR1239)",
@@ -1465,7 +1450,7 @@
    "url": "https://aviability.com/en/flight/qr1239-qatar-airways"
   },
   {
-   "n": 40,
+   "n": 39,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1481,7 +1466,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1151"
   },
   {
-   "n": 41,
+   "n": 40,
    "name": {
     "ko": "Flightradar24 (QR1175)",
     "en": "Flightradar24 (QR1175)",
@@ -1497,7 +1482,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1175"
   },
   {
-   "n": 42,
+   "n": 41,
    "name": {
     "ko": "Aviability (QR1171)",
     "en": "Aviability (QR1171)",
@@ -1513,7 +1498,7 @@
    "url": "https://aviability.com/en/flight/qr1171-qatar-airways/ruh-doh"
   },
   {
-   "n": 43,
+   "n": 42,
    "name": {
     "ko": "Flightradar24 (QR1229)",
     "en": "Flightradar24 (QR1229)",
@@ -1529,7 +1514,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1229"
   },
   {
-   "n": 44,
+   "n": 43,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1545,7 +1530,7 @@
    "url": "https://aviability.com/en/flight/qr1151-qatar-airways/dmm-doh"
   },
   {
-   "n": 45,
+   "n": 44,
    "date": "2027-01-01",
    "kind": "항공편 추적",
    "url": "https://aviability.com/en/flight/qr1155-qatar-airways/dmm-doh",
@@ -1561,7 +1546,7 @@
    }
   },
   {
-   "n": 46,
+   "n": 45,
    "name": {
     "ko": "Trip.com (QR1239)",
     "en": "Trip.com (QR1239)",
@@ -1577,7 +1562,7 @@
    "url": "https://www.trip.com/flights/status-qr1239/"
   },
   {
-   "n": 47,
+   "n": 46,
    "name": {
     "ko": "알자지라 (Al Jazeera, 12/30) — 후티, 사우디 에너지 시설·아브하 공항 공격 주장",
     "en": "Al Jazeera (30 Dec) — Houthis claim attacks on Saudi energy sites and Abha airport",
@@ -1593,7 +1578,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
   },
   {
-   "n": 48,
+   "n": 47,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 12/30) — 후티, 사우디 4곳 공격 주장",
     "en": "Middle East Eye (30 Dec) — Houthis say they attacked four sites in Saudi Arabia",
@@ -1609,7 +1594,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
   },
   {
-   "n": 49,
+   "n": 48,
    "kind": "항공편 추적",
    "date": "2027-01-01",
    "name": {
@@ -1625,7 +1610,7 @@
    "url": "https://www.flightradar24.com/data/flights/qr1157"
   },
   {
-   "n": 50,
+   "n": 49,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://www.newspim.com/news/view/20270102000039",
@@ -1641,7 +1626,7 @@
    }
   },
   {
-   "n": 51,
+   "n": 50,
    "date": "2027-01-02",
    "kind": "정부 발표",
    "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
@@ -1657,7 +1642,7 @@
    }
   },
   {
-   "n": 52,
+   "n": 51,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/business/aviation/saudia-cancels-flights-to-dubai-abu-dhabi-and-three-other-gulf-destinations-1.500803148",
@@ -1673,7 +1658,7 @@
    }
   },
   {
-   "n": 53,
+   "n": 52,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://saudigazette.com.sa/article/667395/saudi-arabia/saudia-suspends-flights-to-five-gulf-destinations-amid-us-iran-military-escalation",
@@ -1689,7 +1674,7 @@
    }
   },
   {
-   "n": 54,
+   "n": 53,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 1/2) — 사우디, 알카르즈 상공 미사일 2기 추가 요격",
     "en": "Middle East Eye (2 Jan) — Saudi Arabia intercepts two more missiles over Al-Kharj",
@@ -1705,7 +1690,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-two-missiles-intercepted-over-al-kharj"
   },
   {
-   "n": 55,
+   "n": 54,
    "kind": "언론 보도",
    "date": "2027-01-02",
    "url": "https://www.siasat.com/us-embassy-in-riyadh-hit-fire-reported-as-saudi-arabia-issues-alert-3612170/",
@@ -1721,7 +1706,7 @@
    }
   },
   {
-   "n": 56,
+   "n": 55,
    "name": {
     "ko": "AP 통신 (ABC7 게재, 1/2) — 도하 미국대사관 드론 피해",
     "en": "AP (via ABC7, 2 Jan) — US Embassy in Doha damaged in drone attack",
@@ -1737,7 +1722,7 @@
    "url": "https://abc7chicago.com/post/us-iran-news-today-embassy-doha-damaged-drone-attack-conflict-spreads-gulf-region/20222028/"
   },
   {
-   "n": 57,
+   "n": 56,
    "name": {
     "ko": "더페닌슐라 (The Peninsula, 1/2) — 실시간 업데이트",
     "en": "The Peninsula (2 Jan) — live updates",
@@ -1753,7 +1738,7 @@
    "url": "https://thepeninsulaqatar.com/article/02/01/2027/live-updates-us-launches-new-wave-of-strike-on-iran-qatar-issues-security-alert"
   },
   {
-   "n": 58,
+   "n": 57,
    "kind": "언론 보도",
    "date": "2027-01-02",
    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959",
@@ -1769,7 +1754,7 @@
    }
   },
   {
-   "n": 59,
+   "n": 58,
    "kind": "언론 보도",
    "date": "2027-01-02",
    "url": "https://saudigazette.com.sa/article/667401/saudi-arabia/12-killed-13-injured-by-debris-from-intercepted-iranian-missiles-in-riyadh",
@@ -1785,7 +1770,7 @@
    }
   },
   {
-   "n": 60,
+   "n": 59,
    "kind": "언론 보도",
    "date": "2027-01-02",
    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-says-us-embassy-in-riyadh-attacked-by-drones-launched-from-iran-3018571",

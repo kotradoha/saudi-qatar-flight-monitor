@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T13:50:00+03:00",
+ "updated_at": "2027-01-02T14:41:00+03:00",
  "window_start": "2027-01-02",
  "pills": [
   {
@@ -9,8 +9,8 @@
     "ar": "<b>السبت 2 يناير: مسيّرات تصيب السفارة الأمريكية في الرياض</b>: حريق، ولم يتضح وقوع إصابات (أسوشيتد برس وفرانس برس، دون بيان سعودي، ولم يُبلَّغ عن تأثر المطارات)"
    },
    "refs": [
-    59,
-    60
+    57,
+    58
    ]
   },
   {
@@ -20,8 +20,8 @@
     "ar": "<b>السبت 2 يناير: الخطوط السعودية تعلّق رحلاتها إلى الدوحة و4 وجهات خليجية أخرى</b>: حتى الساعة 11:00 بتوقيت السعودية في 3 يناير (بيان الخطوط السعودية، ولم يُبلَّغ عن إغلاق مطارات سعودية)"
    },
    "refs": [
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -68,8 +68,8 @@
     42,
     45,
     46,
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -85,21 +85,21 @@
   },
   {
    "html": {
-    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 리야드 미국대사관이 드론에 맞아 불이 났습니다(AP·AFP 보도, 사상자 미확인, 사우디 발표 없음). 같은 날 알카르즈를 향한 이란발 탄도미사일 5기, 이어 2기가 요격됐습니다(사우디 국방부 발표, 피해 보도 없음). 카타르에서는 드론이 와디 아바 살릴의 한 시설을 타격했습니다(카타르 내무부, 사상자 없음, 발사 주체 미발표). 미 국무부는 1/1 사우디·카타르 여행경보를 최고 단계(여행 금지)로 올렸습니다. 출발 전 항공사에 운항 여부를 확인하고, 경보가 나오면 가까운 안전한 곳으로 피하세요(사우디 민방위청).",
-    "en": "<span class='red'>Threats of attacks by Iran and the Houthis continue.</span> On 2 Jan, drones hit the US Embassy in Riyadh, starting a fire (AP, AFP; casualties unconfirmed; no Saudi statement). The same day, five and then two ballistic missiles from Iran heading for Al-Kharj were intercepted (Saudi Ministry of Defense; no damage reported). In Qatar, a drone hit a facility in Wadi Aba Saleel (Qatar Ministry of Interior; no casualties; origin not stated). On 1 Jan the US State Department raised its Saudi Arabia and Qatar advisories to the highest level (Do Not Travel). Check with your airline before departure, and move to the nearest safe place when an alert sounds (Saudi Civil Defence).",
-    "ar": "<span class='red'>تهديدات الهجمات من إيران والحوثيين مستمرة.</span> في 2 يناير أصابت مسيّرات السفارة الأمريكية في الرياض واندلع حريق (أسوشيتد برس وفرانس برس، ولم يتضح وقوع إصابات، ودون بيان سعودي). وفي اليوم نفسه اعتُرضت خمسة صواريخ باليستية ثم صاروخان، أُطلقت جميعها من إيران باتجاه الخرج (وزارة الدفاع السعودية، ولم يُبلَّغ عن أضرار). وفي قطر أصابت مسيّرة منشأة في وادي أبا صليل (وزارة الداخلية القطرية، دون إصابات ودون تحديد مصدرها). ورفعت وزارة الخارجية الأمريكية في 1 يناير تحذير السفر للسعودية وقطر إلى أعلى مستوى (عدم السفر). تأكد من شركة الطيران قبل المغادرة، وتوجه إلى أقرب مكان آمن عند صدور الإنذار (الدفاع المدني السعودي)."
+    "ko": "<span class='red'>이란과 후티의 공격 위협이 계속되고 있습니다.</span> 1/2 리야드 미국대사관이 드론에 맞아 불이 났고(AP·AFP 보도, 사상자 미확인, 사우디 발표 없음), 알카르즈·리야드를 향한 이란발 탄도미사일 9기가 요격됐습니다(사우디 국방부, 아랍뉴스 집계, 피해 보도 없음). 카타르에서는 드론이 도하 미국대사관과 와디 아바 살릴 시설을 타격했습니다(카타르 내무부, 사상자 없음, 발사 주체 미발표). 미 국무부는 1/1 사우디·카타르 여행경보를 최고 단계(여행 금지)로 올렸습니다. 출발 전 항공사에 운항을 확인하고, 경보가 나오면 가까운 안전한 곳으로 피하세요(사우디 민방위청).",
+    "en": "<span class='red'>Threats of attacks by Iran and the Houthis continue.</span> On 2 Jan, drones hit the US Embassy in Riyadh, starting a fire (AP, AFP; casualties unconfirmed; no Saudi statement), and nine ballistic missiles from Iran heading for Al-Kharj and Riyadh were intercepted (Saudi Ministry of Defense; Arab News tally; no damage reported). In Qatar, drones hit the US Embassy in Doha and a facility in Wadi Aba Saleel (Qatar Ministry of Interior; no casualties; origin not stated). On 1 Jan the US State Department raised its Saudi Arabia and Qatar advisories to the highest level (Do Not Travel). Check with your airline before departure, and move to the nearest safe place when an alert sounds (Saudi Civil Defence).",
+    "ar": "<span class='red'>تهديدات الهجمات من إيران والحوثيين مستمرة.</span> في 2 يناير أصابت مسيّرات السفارة الأمريكية في الرياض واندلع حريق (أسوشيتد برس وفرانس برس، ولم يتضح وقوع إصابات، ودون بيان سعودي)، واعتُرضت تسعة صواريخ باليستية أُطلقت من إيران باتجاه الخرج والرياض (وزارة الدفاع السعودية، وفق حصيلة عرب نيوز، ولم يُبلَّغ عن أضرار). وفي قطر أصابت مسيّرات السفارة الأمريكية في الدوحة ومنشأة في وادي أبا صليل (وزارة الداخلية القطرية، دون إصابات ودون تحديد مصدرها). ورفعت وزارة الخارجية الأمريكية في 1 يناير تحذير السفر للسعودية وقطر إلى أعلى مستوى (عدم السفر). تأكد من شركة الطيران قبل المغادرة، وتوجه إلى أقرب مكان آمن عند صدور الإنذار (الدفاع المدني السعودي)."
    },
    "refs": [
-    29,
     50,
     51,
     52,
-    53,
+    55,
     56,
     57,
     58,
     59,
-    60
+    60,
+    61
    ]
   }
  ],
@@ -145,8 +145,8 @@
     39,
     42,
     46,
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -190,7 +190,7 @@
     44,
     45,
     49,
-    56
+    55
    ]
   },
   {
@@ -230,8 +230,8 @@
     23,
     28,
     36,
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -435,8 +435,8 @@
     17,
     21,
     32,
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -528,8 +528,8 @@
    "refs": [
     1,
     16,
-    54,
-    55
+    53,
+    54
    ]
   },
   {
@@ -1185,9 +1185,9 @@
   {
    "n": 23,
    "name": {
-    "ko": "카타르항공 Travel Alerts (1/2 13:50경 확인)",
-    "en": "Qatar Airways Travel Alerts (checked around 13:50, 2 Jan)",
-    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 13:50، 2 يناير)"
+    "ko": "카타르항공 Travel Alerts (1/2 14:40경 확인)",
+    "en": "Qatar Airways Travel Alerts (checked around 14:40, 2 Jan)",
+    "ar": "تنبيهات السفر من الخطوط الجوية القطرية (تم التحقق نحو 14:40، 2 يناير)"
    },
    "date": "2027-01-02",
    "kind": "항공사 공지",
@@ -1632,22 +1632,6 @@
   },
   {
    "n": 51,
-   "name": {
-    "ko": "쿠웨이트타임스 (Kuwait Times, 1/2) — 사우디, 이란발 미사일 5기 요격",
-    "en": "Kuwait Times (2 Jan) — Saudi Arabia intercepts five missiles launched from Iran",
-    "ar": "كويت تايمز (2 يناير) — السعودية تعترض خمسة صواريخ أُطلقت من إيران"
-   },
-   "date": "2027-01-02",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "1/2 05:59 게재: 사우디 국방부가 이란에서 알카르즈주를 향해 발사된 탄도미사일 5기를 요격·파괴했다고 발표. 피해·사상자·영공·공항 언급 없음.",
-    "en": "Published 05:59, 2 Jan: the Saudi Ministry of Defense said it intercepted and destroyed five ballistic missiles launched from Iran toward Al-Kharj governorate. No mention of damage, casualties, airspace or airports.",
-    "ar": "نُشر الساعة 05:59 في 2 يناير: أعلنت وزارة الدفاع السعودية اعتراض وتدمير خمسة صواريخ باليستية أُطلقت من إيران نحو محافظة الخرج. لا ذكر لأضرار أو إصابات أو للأجواء أو المطارات."
-   },
-   "url": "https://kuwaittimes.com/article/56542/world/saudi-arabia-intercepts-five-missiles-launched-from-iran/"
-  },
-  {
-   "n": 52,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://www.newspim.com/news/view/20270102000039",
@@ -1663,7 +1647,7 @@
    }
   },
   {
-   "n": 53,
+   "n": 52,
    "date": "2027-01-02",
    "kind": "정부 발표",
    "url": "https://travel.state.gov/en/international-travel/travel-advisories/qatar.html",
@@ -1679,7 +1663,7 @@
    }
   },
   {
-   "n": 54,
+   "n": 53,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://gulfnews.com/business/aviation/saudia-cancels-flights-to-dubai-abu-dhabi-and-three-other-gulf-destinations-1.500803148",
@@ -1695,7 +1679,7 @@
    }
   },
   {
-   "n": 55,
+   "n": 54,
    "date": "2027-01-02",
    "kind": "언론 보도",
    "url": "https://saudigazette.com.sa/article/667395/saudi-arabia/saudia-suspends-flights-to-five-gulf-destinations-amid-us-iran-military-escalation",
@@ -1711,7 +1695,7 @@
    }
   },
   {
-   "n": 56,
+   "n": 55,
    "name": {
     "ko": "미들이스트아이 (Middle East Eye, 1/2) — 사우디, 알카르즈 상공 미사일 2기 추가 요격",
     "en": "Middle East Eye (2 Jan) — Saudi Arabia intercepts two more missiles over Al-Kharj",
@@ -1727,23 +1711,7 @@
    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-two-missiles-intercepted-over-al-kharj"
   },
   {
-   "n": 57,
-   "name": {
-    "ko": "리포트 (Report.az, 1/2) — 카타르·오만 시설 피해, 사우디 미사일 2기 추가 요격",
-    "en": "Report.az (2 Jan) — Oman and Qatar report damage to facilities as Saudi Arabia intercepts two more missiles",
-    "ar": "ريبورت (Report.az، 2 يناير) — أضرار في منشآت بعُمان وقطر واعتراض السعودية صاروخين آخرين"
-   },
-   "date": "2027-01-02",
-   "kind": "언론 보도",
-   "what": {
-    "ko": "1/2 12:10(UTC+4) 게재: 사우디 국방부가 알카르즈를 향한 이란발 탄도미사일 2기를 요격·파괴했다고 발표(같은 날 아침 5기 요격에 이어). 카타르 내무부는 드론 1기가 와디 아바 살릴 물류지역 시설을 타격해 재산 피해가 났고 사상자는 없다고 발표(발사 지점 미기재). 공항·영공 언급 없음.",
-    "en": "Published 12:10 (UTC+4), 2 Jan: the Saudi Ministry of Defense said it intercepted and destroyed two ballistic missiles from Iran aimed at Al-Kharj, after five that morning. Qatar's Interior Ministry said a drone struck a facility in the Wadi Aba Saleel logistics area, causing material damage and no casualties (origin not stated). No mention of airports or airspace.",
-    "ar": "نُشر في 12:10 (UTC+4) في 2 يناير: أعلنت وزارة الدفاع السعودية اعتراض وتدمير صاروخين باليستيين من إيران استهدفا الخرج، بعد خمسة صواريخ صباح اليوم نفسه. وأعلنت وزارة الداخلية القطرية أن طائرة مسيّرة أصابت منشأة في منطقة وادي أبا صليل اللوجستية، ما أسفر عن أضرار مادية دون إصابات (دون ذكر مصدر الإطلاق). لا ذكر للمطارات أو الأجواء."
-   },
-   "url": "https://report.az/en/other-countries/oman-and-qatar-report-damage-to-facilities-as-saudi-arabia-intercepts-two-more-missiles"
-  },
-  {
-   "n": 58,
+   "n": 56,
    "name": {
     "ko": "사브크 (Sabq, 1/2) — 카타르 내무부, 와디 아바 살릴 시설 드론 피격·부상자 없음",
     "en": "Sabq (2 Jan) — Qatar Interior Ministry: drone targets facility in Wadi Aba Al-Saleel, no injuries",
@@ -1759,7 +1727,7 @@
    "url": "https://sabq.org/en/article/qatar-interior-ministry-drone-targets-facility-in-wadi-aba-al-saleel-no-injuries"
   },
   {
-   "n": 59,
+   "n": 57,
    "kind": "언론 보도",
    "date": "2027-01-02",
    "url": "https://www.business-standard.com/world-news/us-embassy-in-riyadh-hit-at-least-twice-building-catches-fire-officials-127010200345_1.html",
@@ -1775,7 +1743,7 @@
    }
   },
   {
-   "n": 60,
+   "n": 58,
    "kind": "언론 보도",
    "date": "2027-01-02",
    "url": "https://www.siasat.com/us-embassy-in-riyadh-hit-fire-reported-as-saudi-arabia-issues-alert-3612170/",
@@ -1789,6 +1757,54 @@
     "en": "Published 2 Jan, 09:08 UTC: AFP, citing Western diplomats, reported drones struck the US Embassy in Riyadh three times, with fire and smoke. No word on casualties. Saudi Arabia's early warning platform issued a danger alert for Riyadh; Civil Defence urged people to move to the nearest safe place and avoid windows and rooftops. No airport disruption reported.",
     "ar": "نُشر في 2 يناير الساعة 09:08 بالتوقيت العالمي: نقلت فرانس برس عن دبلوماسيين غربيين أن مسيّرات أصابت السفارة الأمريكية في الرياض ثلاث مرات، مع اندلاع حريق وتصاعد الدخان. لا أنباء عن إصابات. أطلقت المنصة الوطنية للإنذار المبكر تنبيهاً بالخطر في الرياض، ودعا الدفاع المدني إلى التوجه لأقرب مكان آمن وتجنب النوافذ والأسطح. لم تُذكر اضطرابات في المطارات."
    }
+  },
+  {
+   "n": 59,
+   "name": {
+    "ko": "아랍뉴스 (Arab News, 1/2) — 사우디, 이란발 탄도미사일 9기 요격",
+    "en": "Arab News (2 Jan) — Saudi Arabia intercepts nine ballistic missiles from Iran",
+    "ar": "عرب نيوز (2 يناير) — السعودية تعترض تسعة صواريخ باليستية من إيران"
+   },
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "1/2 05:18(리야드) 게재, 14:21 갱신: 사우디 방공망이 알카르즈주와 리야드를 향해 이란이 발사한 탄도미사일 9기를 요격. 민방위청이 알카르즈·리야드에 경보를 냈다가 해제. 사우디 내 피해·사상자·공항 언급 없음. 사우디 국방부 대변인이 공격을 국제법 위반이라고 비난.",
+    "en": "Published 05:18 (Riyadh), updated 14:21, 2 Jan: Saudi air defences intercepted nine ballistic missiles launched by Iran toward Al-Kharj governorate and Riyadh. Civil Defense issued and then lifted alerts for Al-Kharj and Riyadh. No damage, casualties or airport impact in Saudi Arabia mentioned. The Saudi defense ministry spokesman called the attack a violation of international law.",
+    "ar": "نُشر الساعة 05:18 (بتوقيت الرياض) وحُدّث الساعة 14:21 في 2 يناير: اعترضت الدفاعات الجوية السعودية تسعة صواريخ باليستية أطلقتها إيران باتجاه محافظة الخرج والرياض. وأصدر الدفاع المدني إنذارات للخرج والرياض ثم رفعها. لا ذكر لأضرار أو إصابات أو تأثر المطارات في السعودية. ووصف المتحدث باسم وزارة الدفاع السعودية الهجوم بأنه انتهاك للقانون الدولي."
+   },
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-uae-and-kuwait-deal-with-missile-threats-after-us-israel-attack-iran-3018543"
+  },
+  {
+   "n": 60,
+   "name": {
+    "ko": "AP 통신 (ABC7 게재, 1/2) — 도하 미국대사관 드론 피해",
+    "en": "AP (via ABC7, 2 Jan) — US Embassy in Doha damaged in drone attack",
+    "ar": "أسوشيتد برس (عبر ABC7، 2 يناير) — أضرار في السفارة الأمريكية بالدوحة جراء هجوم بمسيّرة"
+   },
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "1/2 11:34 UTC 갱신: 카타르 내무부 발표를 인용해 드론이 도하 미국대사관을 타격해 재산 피해가 났고 부상자는 없다고 보도. 리야드 미국대사관 피격도 전하며 피해·사상자 정보는 없다고 함. 사우디·카타르 공항 언급 없음.",
+    "en": "Updated 11:34 UTC, 2 Jan: citing Qatar's Interior Ministry, reported that a drone targeted the US Embassy in Doha, causing material damage and no reported injuries. Also reported the US Embassy in Riyadh was hit, with no details on damage or casualties. No mention of Saudi or Qatari airports.",
+    "ar": "حُدّث الساعة 11:34 بتوقيت UTC في 2 يناير: نقلاً عن وزارة الداخلية القطرية، أفاد بأن مسيّرة استهدفت السفارة الأمريكية في الدوحة مسببةً أضراراً مادية دون إصابات. وأشار أيضاً إلى إصابة السفارة الأمريكية في الرياض دون تفاصيل عن الأضرار أو الإصابات. لا ذكر للمطارات السعودية أو القطرية."
+   },
+   "url": "https://abc7chicago.com/post/us-iran-news-today-embassy-doha-damaged-drone-attack-conflict-spreads-gulf-region/20222028/"
+  },
+  {
+   "n": 61,
+   "name": {
+    "ko": "더페닌슐라 (The Peninsula, 1/2) — 실시간 업데이트",
+    "en": "The Peninsula (2 Jan) — live updates",
+    "ar": "ذا بينينسولا (2 يناير) — تحديثات مباشرة"
+   },
+   "date": "2027-01-02",
+   "kind": "언론 보도",
+   "what": {
+    "ko": "1/2 실시간 업데이트: 카타르 내무부 발표로 드론이 와디 아바 살릴 물류지역(09:50)과 도하 미국대사관(14:05)을 타격, 재산 피해·부상자 없음. 카타르항공은 이라크·쿠웨이트·바레인·시리아·요르단·레바논 노선과 일부 편 결항(사우디 노선 언급 없음). 하마드공항·카타르 영공 상태 언급 없음.",
+    "en": "Live updates, 2 Jan: per Qatar's Interior Ministry, drones struck the Wadi Aba Saleel logistics area (09:50) and the US Embassy in Doha (14:05), causing material damage and no injuries. Qatar Airways cancelled flights to Iraq, Kuwait, Bahrain, Syria, Jordan and Lebanon and some other flights (no Saudi routes mentioned). No mention of Hamad airport or Qatari airspace status.",
+    "ar": "تحديثات مباشرة في 2 يناير: وفق وزارة الداخلية القطرية، أصابت مسيّرات منطقة وادي أبا صليل اللوجستية (09:50) والسفارة الأمريكية في الدوحة (14:05) مسببةً أضراراً مادية دون إصابات. وألغت الخطوط الجوية القطرية رحلاتها إلى العراق والكويت والبحرين وسوريا والأردن ولبنان وبعض الرحلات الأخرى (دون ذكر خطوط سعودية). لا ذكر لحالة مطار حمد أو الأجواء القطرية."
+   },
+   "url": "https://thepeninsulaqatar.com/article/02/01/2027/live-updates-us-launches-new-wave-of-strike-on-iran-qatar-issues-security-alert"
   }
  ]
 }
